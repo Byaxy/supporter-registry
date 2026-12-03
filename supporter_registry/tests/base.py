@@ -38,6 +38,43 @@ class SupporterRegistryTestCase(IntegrationTestCase):
 		if frappe.db.exists("User", user):
 			frappe.delete_doc("User", user, force=True)
 
+	def create_area(
+		self,
+		area_name: str,
+		unit_type: str,
+		parent: str | None = None,
+		status: str = "Active",
+		valid_to: str | None = None,
+	):
+		code = f"T-{frappe.generate_hash(length=10)}"
+		doc = frappe.get_doc(
+			{
+				"doctype": "Admin Area",
+				"code": code,
+				"area_name": area_name,
+				"parent_admin_area": parent,
+				"unit_type": unit_type,
+				"status": status,
+				"valid_to": valid_to,
+			}
+		)
+		doc.insert()
+		return doc
+
+	def create_hierarchy(self):
+		district = self.create_area("Test District", "District")
+		county = self.create_area("Test County", "County", district.name)
+		sub_county = self.create_area("Test Sub-county", "Sub-county", county.name)
+		parish = self.create_area("Test Parish", "Parish", sub_county.name)
+		village = self.create_area("Test Village", "Village", parish.name)
+		return {
+			"district": district,
+			"county": county,
+			"sub_county": sub_county,
+			"parish": parish,
+			"village": village,
+		}
+
 	@contextmanager
 	def request_path(self, path: str):
 		original = getattr(frappe.local, "request", None)

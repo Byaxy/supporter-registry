@@ -289,6 +289,15 @@ after_install = "supporter_registry.setup.after_install"
 # --------
 fixtures = [
 	{
+		"dt": "Admin Area",
+	},
+	{
+		"dt": "Polling Station",
+	},
+	{
+		"dt": "Consent Text",
+	},
+	{
 		"dt": "Role",
 		"filters": [
 			[

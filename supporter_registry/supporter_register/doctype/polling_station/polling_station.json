@@ -1,0 +1,97 @@
+{
+ "allow_import": 1,
+ "allow_rename": 0,
+ "autoname": "field:code",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "station_name",
+  "code",
+  "parish",
+  "village",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "station_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Station Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "parish",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Parish",
+   "options": "Admin Area",
+   "reqd": 1
+  },
+  {
+   "fieldname": "village",
+   "fieldtype": "Link",
+   "label": "Village",
+   "options": "Admin Area"
+  },
+  {
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nRetired",
+   "reqd": 1
+  }
+ ],
+ "module": "Supporter Register",
+ "name": "Polling Station",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "import": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "import": 1,
+   "read": 1,
+   "role": "Registry Admin",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Campaign Manager"
+  },
+  {
+   "read": 1,
+   "role": "Area Coordinator"
+  },
+  {
+   "read": 1,
+   "role": "Principal"
+  },
+  {
+   "read": 1,
+   "role": "Analyst"
+  }
+ ],
+ "search_fields": "station_name,code",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "title_field": "station_name",
+ "track_changes": 1
+}
