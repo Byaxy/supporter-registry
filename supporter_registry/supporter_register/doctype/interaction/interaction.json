@@ -1,0 +1,108 @@
+{
+ "allow_rename": 0,
+ "autoname": "hash",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "supporter",
+  "interaction_type",
+  "channel",
+  "occurred_at",
+  "outcome",
+  "notes",
+  "follow_up_due",
+  "status",
+  "client_uuid"
+ ],
+ "fields": [
+  {
+   "fieldname": "supporter",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Supporter",
+   "options": "Supporter",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "interaction_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Interaction Type",
+   "options": "\nCall\nSMS\nWhatsApp\nVisit\nMeeting\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "channel",
+   "fieldtype": "Select",
+   "label": "Channel",
+   "options": "\nPhone\nSMS\nWhatsApp\nIn person\nOther",
+   "reqd": 1
+  },
+  {
+   "default": "Now",
+   "fieldname": "occurred_at",
+   "fieldtype": "Datetime",
+   "label": "Occurred At",
+   "reqd": 1
+  },
+  {
+   "fieldname": "outcome",
+   "fieldtype": "Select",
+   "label": "Outcome",
+   "options": "\nConnected\nNo answer\nCall back\nRefused\nFollow-up needed\nOther"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "follow_up_due",
+   "fieldtype": "Datetime",
+   "label": "Follow-up Due"
+  },
+  {
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Open\nDone\nCancelled",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "client_uuid",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Client UUID",
+   "read_only": 1,
+   "unique": 1
+  }
+ ],
+ "module": "Supporter Register",
+ "name": "Interaction",
+ "naming_rule": "Random",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "Registry Admin",
+   "write": 1
+  }
+ ],
+ "search_fields": "supporter,interaction_type,status",
+ "sort_field": "occurred_at",
+ "sort_order": "DESC",
+ "title_field": "interaction_type",
+ "track_changes": 1
+}

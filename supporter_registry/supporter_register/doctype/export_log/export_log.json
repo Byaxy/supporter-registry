@@ -1,0 +1,98 @@
+{
+ "allow_rename": 0,
+ "autoname": "hash",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user",
+  "export_type",
+  "export_format",
+  "filters",
+  "row_count",
+  "file",
+  "ip",
+  "purpose",
+  "timestamp"
+ ],
+ "fields": [
+  {
+   "default": "__user",
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "User",
+   "options": "User",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "export_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Export Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "export_format",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Export Format",
+   "options": "\nExcel\nPDF",
+   "reqd": 1
+  },
+  {
+   "fieldname": "filters",
+   "fieldtype": "Long Text",
+   "label": "Filters"
+  },
+  {
+   "fieldname": "row_count",
+   "fieldtype": "Int",
+   "label": "Row Count"
+  },
+  {
+   "fieldname": "file",
+   "fieldtype": "Data",
+   "label": "File"
+  },
+  {
+   "fieldname": "ip",
+   "fieldtype": "Data",
+   "label": "IP",
+   "read_only": 1
+  },
+  {
+   "fieldname": "purpose",
+   "fieldtype": "Small Text",
+   "label": "Purpose",
+   "reqd": 1
+  },
+  {
+   "default": "Now",
+   "fieldname": "timestamp",
+   "fieldtype": "Datetime",
+   "label": "Timestamp",
+   "read_only": 1
+  }
+ ],
+ "module": "Supporter Register",
+ "name": "Export Log",
+ "naming_rule": "Random",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager"
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Registry Admin"
+  }
+ ],
+ "search_fields": "user,export_type,export_format",
+ "sort_field": "timestamp",
+ "sort_order": "DESC",
+ "title_field": "export_type",
+ "track_changes": 0
+}

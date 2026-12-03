@@ -45,7 +45,7 @@
    "fieldtype": "Select",
    "in_list_view": 1,
    "label": "Unit Type",
-   "options": "District\nConstituency\nCounty\nSub-county\nTown Council\nParish\nWard\nVillage\nZone",
+   "options": "\nDistrict\nConstituency\nCounty\nSub-county\nTown Council\nParish\nWard\nVillage\nZone",
    "reqd": 1
   },
   {

@@ -1,0 +1,447 @@
+{
+ "allow_rename": 0,
+ "autoname": "format:SUP-{#####}",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "consent_section",
+  "consent_given",
+  "consent_method",
+  "consent_text_version",
+  "consent_captured_at",
+  "consent_withdrawn_at",
+  "withdrawal_method",
+  "withdrawal_note",
+  "identity_section",
+  "full_name",
+  "sex",
+  "age_bracket",
+  "date_of_birth",
+  "phone",
+  "phone_key",
+  "alt_phone",
+  "location_section",
+  "village",
+  "parish",
+  "sub_county",
+  "constituency",
+  "district",
+  "polling_station",
+  "residence_note",
+  "profile_section",
+  "occupation",
+  "education_level",
+  "contact_language",
+  "community_role",
+  "views_section",
+  "registered_voter",
+  "voter_card_seen",
+  "support_level",
+  "top_issues",
+  "willing_volunteer",
+  "willing_polling_agent",
+  "preferred_channel",
+  "system_section",
+  "client_uuid",
+  "captured_by",
+  "captured_at",
+  "capture_mode",
+  "synced_at",
+  "gps_lat",
+  "gps_lng",
+  "app_version",
+  "device_id",
+  "review_section",
+  "status",
+  "duplicate_of",
+  "duplicate_score",
+  "verification_note",
+  "verified_by",
+  "verified_at",
+  "anonymized_at"
+ ],
+ "fields": [
+  {
+   "fieldname": "consent_section",
+   "fieldtype": "Section Break",
+   "label": "Consent"
+  },
+  {
+   "default": "0",
+   "fieldname": "consent_given",
+   "fieldtype": "Check",
+   "label": "Consent Given",
+   "reqd": 1
+  },
+  {
+   "fieldname": "consent_method",
+   "fieldtype": "Select",
+   "label": "Consent Method",
+   "options": "\nVerbal\nWritten\nDigital",
+   "reqd": 1
+  },
+  {
+   "fieldname": "consent_text_version",
+   "fieldtype": "Link",
+   "label": "Consent Text Version",
+   "options": "Consent Text",
+   "reqd": 1
+  },
+  {
+   "default": "Now",
+   "fieldname": "consent_captured_at",
+   "fieldtype": "Datetime",
+   "label": "Consent Captured At",
+   "read_only": 1
+  },
+  {
+   "fieldname": "consent_withdrawn_at",
+   "fieldtype": "Datetime",
+   "label": "Consent Withdrawn At",
+   "read_only": 1
+  },
+  {
+   "fieldname": "withdrawal_method",
+   "fieldtype": "Select",
+   "label": "Withdrawal Method",
+   "options": "\nVerbal\nWritten\nDigital\nAdmin"
+  },
+  {
+   "fieldname": "withdrawal_note",
+   "fieldtype": "Small Text",
+   "label": "Withdrawal Note"
+  },
+  {
+   "fieldname": "identity_section",
+   "fieldtype": "Section Break",
+   "label": "Identity"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Full Name",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "sex",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Sex",
+   "options": "\nFemale\nMale\nOther\nPrefer not to say",
+   "reqd": 1
+  },
+  {
+   "fieldname": "age_bracket",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Age Bracket",
+   "options": "\n18-24\n25-34\n35-44\n45-54\n55-64\n65+",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Phone",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "phone_key",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Phone Key",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "alt_phone",
+   "fieldtype": "Data",
+   "label": "Alternate Phone"
+  },
+  {
+   "fieldname": "location_section",
+   "fieldtype": "Section Break",
+   "label": "Location"
+  },
+  {
+   "fieldname": "village",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Village",
+   "options": "Admin Area",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "parish",
+   "fieldtype": "Link",
+   "label": "Parish",
+   "options": "Admin Area",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "sub_county",
+   "fieldtype": "Link",
+   "label": "Sub-county",
+   "options": "Admin Area",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "constituency",
+   "fieldtype": "Link",
+   "label": "Constituency",
+   "options": "Admin Area",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "Admin Area",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "polling_station",
+   "fieldtype": "Link",
+   "label": "Polling Station",
+   "options": "Polling Station",
+   "search_index": 1
+  },
+  {
+   "fieldname": "residence_note",
+   "fieldtype": "Small Text",
+   "label": "Residence Note"
+  },
+  {
+   "fieldname": "profile_section",
+   "fieldtype": "Section Break",
+   "label": "Profile"
+  },
+  {
+   "fieldname": "occupation",
+   "fieldtype": "Data",
+   "label": "Occupation"
+  },
+  {
+   "fieldname": "education_level",
+   "fieldtype": "Select",
+   "label": "Education Level",
+   "options": "\nNone\nPrimary\nSecondary\nCertificate\nDiploma\nDegree\nPostgraduate"
+  },
+  {
+   "fieldname": "contact_language",
+   "fieldtype": "Select",
+   "label": "Contact Language",
+   "options": "\nEnglish\nLuganda\nRunyankole\nSwahili\nOther"
+  },
+  {
+   "fieldname": "community_role",
+   "fieldtype": "Data",
+   "label": "Community Role"
+  },
+  {
+   "fieldname": "views_section",
+   "fieldtype": "Section Break",
+   "label": "Views"
+  },
+  {
+   "default": "Unknown",
+   "fieldname": "registered_voter",
+   "fieldtype": "Select",
+   "label": "Registered Voter",
+   "options": "Yes\nNo\nUnknown"
+  },
+  {
+   "default": "Unknown",
+   "fieldname": "voter_card_seen",
+   "fieldtype": "Select",
+   "label": "Voter Card Seen",
+   "options": "Yes\nNo\nUnknown"
+  },
+  {
+   "fieldname": "support_level",
+   "fieldtype": "Select",
+   "label": "Support Level",
+   "options": "\nStrong\nLeaning\nUndecided\nOpposed\nUnknown",
+   "reqd": 1
+  },
+  {
+   "fieldname": "top_issues",
+   "fieldtype": "Table",
+   "label": "Top Issues",
+   "options": "Supporter Issue"
+  },
+  {
+   "default": "0",
+   "fieldname": "willing_volunteer",
+   "fieldtype": "Check",
+   "label": "Willing Volunteer"
+  },
+  {
+   "default": "0",
+   "fieldname": "willing_polling_agent",
+   "fieldtype": "Check",
+   "label": "Willing Polling Agent"
+  },
+  {
+   "fieldname": "preferred_channel",
+   "fieldtype": "Select",
+   "label": "Preferred Channel",
+   "options": "\nPhone call\nSMS\nWhatsApp\nIn person"
+  },
+  {
+   "fieldname": "system_section",
+   "fieldtype": "Section Break",
+   "label": "System"
+  },
+  {
+   "fieldname": "client_uuid",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Client UUID",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "default": "__user",
+   "fieldname": "captured_by",
+   "fieldtype": "Link",
+   "label": "Captured By",
+   "options": "User",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "Now",
+   "fieldname": "captured_at",
+   "fieldtype": "Datetime",
+   "label": "Captured At",
+   "read_only": 1
+  },
+  {
+   "default": "Online",
+   "fieldname": "capture_mode",
+   "fieldtype": "Select",
+   "label": "Capture Mode",
+   "options": "Online\nPaper",
+   "reqd": 1
+  },
+  {
+   "fieldname": "synced_at",
+   "fieldtype": "Datetime",
+   "label": "Synced At",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gps_lat",
+   "fieldtype": "Float",
+   "label": "GPS Latitude",
+   "precision": "6"
+  },
+  {
+   "fieldname": "gps_lng",
+   "fieldtype": "Float",
+   "label": "GPS Longitude",
+   "precision": "6"
+  },
+  {
+   "fieldname": "app_version",
+   "fieldtype": "Data",
+   "label": "App Version"
+  },
+  {
+   "fieldname": "device_id",
+   "fieldtype": "Data",
+   "label": "Device ID"
+  },
+  {
+   "fieldname": "review_section",
+   "fieldtype": "Section Break",
+   "label": "Review"
+  },
+  {
+   "default": "Pending Review",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Pending Review\nVerified\nDuplicate\nWithdrawn",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "duplicate_of",
+   "fieldtype": "Link",
+   "label": "Duplicate Of",
+   "options": "Supporter"
+  },
+  {
+   "fieldname": "duplicate_score",
+   "fieldtype": "Float",
+   "label": "Duplicate Score",
+   "precision": "3"
+  },
+  {
+   "fieldname": "verification_note",
+   "fieldtype": "Small Text",
+   "label": "Verification Note"
+  },
+  {
+   "fieldname": "verified_by",
+   "fieldtype": "Link",
+   "label": "Verified By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "verified_at",
+   "fieldtype": "Datetime",
+   "label": "Verified At",
+   "read_only": 1
+  },
+  {
+   "fieldname": "anonymized_at",
+   "fieldtype": "Datetime",
+   "label": "Anonymized At",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "module": "Supporter Register",
+ "name": "Supporter",
+ "naming_rule": "Expression",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "Registry Admin",
+   "write": 1
+  }
+ ],
+ "search_fields": "full_name,phone,phone_key,client_uuid",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "title_field": "full_name",
+ "track_changes": 1
+}

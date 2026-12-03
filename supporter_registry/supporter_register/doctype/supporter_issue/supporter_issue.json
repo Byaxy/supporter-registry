@@ -1,0 +1,26 @@
+{
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "fields": [
+  {
+   "fieldname": "issue",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Issue",
+   "options": "Issue",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rank",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Rank"
+  }
+ ],
+ "istable": 1,
+ "module": "Supporter Register",
+ "name": "Supporter Issue",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

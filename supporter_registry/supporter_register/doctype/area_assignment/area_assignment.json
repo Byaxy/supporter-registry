@@ -1,0 +1,86 @@
+{
+ "allow_rename": 0,
+ "autoname": "hash",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user",
+  "admin_area",
+  "scope_role",
+  "active_from",
+  "active_to",
+  "assigned_by"
+ ],
+ "fields": [
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "User",
+   "options": "User",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "admin_area",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Admin Area",
+   "options": "Admin Area",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "scope_role",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Scope Role",
+   "options": "\nRegistry Admin\nPrincipal\nCampaign Manager\nArea Coordinator\nField Agent\nAnalyst\nResults Officer",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "active_from",
+   "fieldtype": "Date",
+   "label": "Active From",
+   "reqd": 1
+  },
+  {
+   "fieldname": "active_to",
+   "fieldtype": "Date",
+   "label": "Active To"
+  },
+  {
+   "default": "__user",
+   "fieldname": "assigned_by",
+   "fieldtype": "Link",
+   "label": "Assigned By",
+   "options": "User",
+   "read_only": 1
+  }
+ ],
+ "module": "Supporter Register",
+ "name": "Area Assignment",
+ "naming_rule": "Random",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "Registry Admin",
+   "write": 1
+  }
+ ],
+ "search_fields": "user,admin_area,scope_role",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "title_field": "scope_role",
+ "track_changes": 1
+}
