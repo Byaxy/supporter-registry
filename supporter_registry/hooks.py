@@ -280,3 +280,51 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+
+# Installation
+# ------------
+after_install = "supporter_registry.setup.after_install"
+
+# Fixtures
+# --------
+fixtures = [
+	{
+		"dt": "Role",
+		"filters": [
+			[
+				"name",
+				"in",
+				[
+					"Registry Admin",
+					"Principal",
+					"Campaign Manager",
+					"Area Coordinator",
+					"Field Agent",
+					"Analyst",
+					"Results Officer",
+				],
+			]
+		],
+	},
+	{
+		"dt": "Custom Field",
+		"filters": [
+			["dt", "=", "User"],
+			[
+				"fieldname",
+				"in",
+				["sr_email_is_placeholder", "sr_must_change_password"],
+			],
+		],
+	},
+]
+
+# Authentication
+# --------------
+before_request = ["supporter_registry.auth.enforce_password_change"]
+after_request = ["supporter_registry.auth.redirect_password_change"]
+before_login = ["supporter_registry.auth.reject_placeholder_email_login"]
+override_whitelisted_methods = {
+	"frappe.core.doctype.user.user.update_password": "supporter_registry.auth.update_password",
+	"frappe.core.doctype.user.user.reset_password": "supporter_registry.auth.reset_password",
+}

@@ -1,0 +1,28 @@
+[
+ {
+  "default": "0",
+  "doctype": "Custom Field",
+  "dt": "User",
+  "fieldname": "sr_email_is_placeholder",
+  "fieldtype": "Check",
+  "hidden": 1,
+  "insert_after": "email",
+  "label": "Email Is Placeholder",
+  "name": "User-sr_email_is_placeholder",
+  "no_copy": 1,
+  "read_only": 1
+ },
+ {
+  "default": "0",
+  "doctype": "Custom Field",
+  "dt": "User",
+  "fieldname": "sr_must_change_password",
+  "fieldtype": "Check",
+  "hidden": 1,
+  "insert_after": "last_password_reset_date",
+  "label": "Must Change Password",
+  "name": "User-sr_must_change_password",
+  "no_copy": 1,
+  "read_only": 1
+ }
+]

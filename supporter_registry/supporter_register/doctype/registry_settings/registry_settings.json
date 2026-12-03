@@ -1,0 +1,65 @@
+{
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "min_aggregate_count",
+  "duplicate_name_threshold",
+  "app_min_version",
+  "data_controller_name",
+  "dpo_contact"
+ ],
+ "fields": [
+  {
+   "default": "5",
+   "fieldname": "min_aggregate_count",
+   "fieldtype": "Int",
+   "label": "Minimum Aggregate Count",
+   "reqd": 1
+  },
+  {
+   "default": "0.85",
+   "fieldname": "duplicate_name_threshold",
+   "fieldtype": "Float",
+   "label": "Duplicate Name Threshold",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "app_min_version",
+   "fieldtype": "Data",
+   "label": "App Minimum Version"
+  },
+  {
+   "fieldname": "data_controller_name",
+   "fieldtype": "Data",
+   "label": "Data Controller Name"
+  },
+  {
+   "fieldname": "dpo_contact",
+   "fieldtype": "Data",
+   "label": "DPO Contact"
+  }
+ ],
+ "issingle": 1,
+ "module": "Supporter Register",
+ "name": "Registry Settings",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "Registry Admin",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}
