@@ -1,0 +1,17 @@
+{
+ "app_home": "page-58e36ebc",
+ "app_name": "supporter_registry_ui",
+ "app_title": "Supporter Registry",
+ "creation": "2026-12-03 13:00:40.721960",
+ "docstatus": 0,
+ "doctype": "Studio App",
+ "frappe_app": "supporter_registry",
+ "idx": 0,
+ "is_standard": 1,
+ "modified": "2026-12-03 13:00:41.095468",
+ "modified_by": "Administrator",
+ "name": "supporter_registry_ui",
+ "owner": "Administrator",
+ "route": "registry",
+ "show_on_desktop": 0
+}

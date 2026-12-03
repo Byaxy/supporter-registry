@@ -1,7 +1,9 @@
 app_name = "supporter_registry"
 app_title = "Supporter Register"
 app_publisher = "Charles Byakutaga"
-app_description = "Supporter registry for Nakasongola with consent, area scoping, review, follow-ups, and dashboards."
+app_description = (
+	"Supporter registry for Nakasongola with consent, area scoping, review, follow-ups, and dashboards."
+)
 app_email = "charlesbyaxy@gmail.com"
 app_license = "mit"
 
@@ -278,4 +280,3 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
-
