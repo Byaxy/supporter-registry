@@ -134,6 +134,20 @@ class TestAuthLifecycle(frappe.tests.IntegrationTestCase):
 			with self.request_path("/update-password"):
 				enforce_password_change()
 
+	def test_first_login_guard_allows_password_cmd(self):
+		agent = self.create_agent()
+		frappe.local.flags.sr_password_change_redirect = None
+		original_form_dict = frappe.local.form_dict
+		try:
+			with self.set_user(agent["user"]):
+				frappe.local.form_dict = frappe._dict(cmd="frappe.core.doctype.user.user.update_password")
+				with self.request_path("/"):
+					enforce_password_change()
+		finally:
+			frappe.local.form_dict = original_form_dict
+
+		self.assertFalse(frappe.local.flags.get("sr_password_change_redirect"))
+
 	def test_first_login_guard_blocks_api(self):
 		agent = self.create_agent()
 		with self.set_user(agent["user"]):
@@ -143,12 +157,14 @@ class TestAuthLifecycle(frappe.tests.IntegrationTestCase):
 
 	def test_password_change_clears_flag(self):
 		agent = self.create_agent()
+		frappe.cache.hset("redirect_after_login", agent["user"], "/registry")
 		with self.set_user(agent["user"]):
-			update_password(
+			result = update_password(
 				new_password="Changed-43A1W",
 				old_password="TempPass-43A1W",
 				logout_all_sessions=0,
 			)
 
+		self.assertEqual(result, "/registry")
 		self.assertFalse(frappe.db.get_value("User", agent["user"], "sr_must_change_password"))
 		self.assertTrue(check_password(agent["user"], "Changed-43A1W"))

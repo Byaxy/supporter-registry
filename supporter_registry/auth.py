@@ -24,6 +24,12 @@ CHANGE_PASSWORD_PATHS = {
 	"/api/method/frappe.auth.get_logged_user",
 	"/api/method/frappe.core.doctype.user.user.test_password_strength",
 	"/api/method/frappe.core.doctype.user.user.update_password",
+	"/website_script.js",
+	"/favicon.ico",
+}
+CHANGE_PASSWORD_COMMANDS = {
+	"frappe.core.doctype.user.user.test_password_strength",
+	"frappe.core.doctype.user.user.update_password",
 }
 CHANGE_PASSWORD_PREFIXES = ("/assets/", "/files/")
 
@@ -96,7 +102,12 @@ def enforce_password_change() -> None:
 		return
 
 	path = frappe.local.request.path
-	if path in CHANGE_PASSWORD_PATHS or path.startswith(CHANGE_PASSWORD_PREFIXES):
+	command = (getattr(frappe.local, "form_dict", {}) or {}).get("cmd")
+	if (
+		path in CHANGE_PASSWORD_PATHS
+		or path.startswith(CHANGE_PASSWORD_PREFIXES)
+		or command in CHANGE_PASSWORD_COMMANDS
+	):
 		return
 	if path.startswith("/api/"):
 		frappe.throw(
@@ -105,7 +116,11 @@ def enforce_password_change() -> None:
 			title=_("Password change required"),
 		)
 
-	frappe.cache.hset("redirect_after_login", user, path)
+	headers = getattr(frappe.local.request, "headers", None)
+	accept = headers.get("Accept", "") if headers else ""
+	if "text/html" in accept:
+		frappe.cache.hset("redirect_after_login", user, path)
+
 	frappe.local.flags.sr_password_change_redirect = True
 	frappe.local.flags.redirect_location = "/update-password?first_login=1"
 
@@ -127,6 +142,9 @@ def update_password(
 ):
 	from frappe.core.doctype.user.user import update_password as _update_password
 
+	user = frappe.session.user
+	redirect_to = frappe.cache.hget("redirect_after_login", user) if user != "Guest" else None
+
 	result = _update_password(
 		new_password=new_password,
 		logout_all_sessions=logout_all_sessions,
@@ -138,6 +156,7 @@ def update_password(
 	if user != "Guest" and frappe.db.get_value("User", user, "sr_must_change_password"):
 		frappe.db.set_value("User", user, "sr_must_change_password", 0)
 		frappe.clear_cache(user=user)
+		return redirect_to or "/registry"
 
 	return result
 
