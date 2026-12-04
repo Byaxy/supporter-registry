@@ -27,7 +27,7 @@ EDITABLE_FIELDS = {
 }
 
 
-@frappe.whitelist(methods=["GET"])
+@frappe.whitelist(methods=["GET", "POST"])
 def list_interactions(
 	page: int = 1,
 	page_size: int = 20,
@@ -107,3 +107,6 @@ def update(name: str, payload: str | dict) -> dict:
 
 	doc.save()
 	return doc_response(doc)
+
+
+list = list_interactions

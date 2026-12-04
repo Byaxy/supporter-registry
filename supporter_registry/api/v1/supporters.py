@@ -78,7 +78,7 @@ REVIEW_FIELDS = [
 ]
 
 
-@frappe.whitelist(methods=["GET"])
+@frappe.whitelist(methods=["GET", "POST"])
 def list_supporters(
 	page: int = 1,
 	page_size: int = 20,
@@ -117,7 +117,7 @@ def list_supporters(
 	return {"rows": rows, "page": page, "page_size": page_size}
 
 
-@frappe.whitelist(methods=["GET"])
+@frappe.whitelist(methods=["GET", "POST"])
 def get(name: str) -> dict:
 	require_login()
 	doc = frappe.get_doc("Supporter", name)
@@ -250,3 +250,6 @@ def _sanitise_result(result: dict) -> dict:
 	if isinstance(result.get("doc"), dict):
 		result["doc"] = _serialise_dict(result["doc"])
 	return result
+
+
+list = list_supporters

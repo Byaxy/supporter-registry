@@ -26,6 +26,10 @@ function canOpen(pageName: string | undefined, boot: any) {
 	const roles = boot.roles || []
 	if (!pageName || PUBLIC_PAGES.includes(pageName)) return true
 	if (pageName === "Field Home") return isAdmin(roles) || hasRole(roles, "Field Agent")
+	if (pageName === "New Supporter") return Boolean(boot.can_create_supporter)
+	if (["My Supporters", "Supporter", "Follow Ups"].includes(pageName)) {
+		return isAdmin(roles) || hasRole(roles, "Field Agent") || Boolean(boot.can_review)
+	}
 	if (pageName === "Review Home") return Boolean(boot.can_review)
 	if (pageName === "Dashboard") return Boolean(boot.can_view_dashboards)
 	return true

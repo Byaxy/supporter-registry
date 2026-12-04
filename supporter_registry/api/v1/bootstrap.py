@@ -28,6 +28,10 @@ def get() -> dict:
 		order_by="modified desc",
 		ignore_permissions=True,
 	)
+	for assignment in assignments:
+		assignment["active_from"] = str(assignment.active_from) if assignment.active_from else None
+		assignment["active_to"] = str(assignment.active_to) if assignment.active_to else None
+
 	consent = get_active_consent_text()
 	issues = frappe.get_all(
 		"Issue",

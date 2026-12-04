@@ -5,12 +5,12 @@ from supporter_registry.api.v1.common import require_login
 from supporter_registry.permissions import get_allowed_area_names
 
 
-@frappe.whitelist(methods=["GET"])
+@frappe.whitelist(methods=["GET", "POST"])
 def tree(include_retired: int = 0) -> dict:
 	return {"areas": _area_rows(include_retired=bool(int(include_retired)))}
 
 
-@frappe.whitelist(methods=["GET"])
+@frappe.whitelist(methods=["GET", "POST"])
 def search(q: str | None = None, include_retired: int = 0) -> dict:
 	text = (q or "").strip().casefold()
 	rows = _area_rows(include_retired=bool(int(include_retired)))
@@ -74,3 +74,37 @@ def _area_rows(include_retired: bool = False) -> list[dict]:
 			}
 		)
 	return result
+
+
+@frappe.whitelist(methods=["GET", "POST"])
+def stations(village: str | None = None) -> dict:
+	user = require_login()
+	allowed = get_allowed_area_names(user)
+	if allowed is not None and not allowed:
+		return {"stations": []}
+
+	rows = frappe.get_all(
+		"Polling Station",
+		filters={"status": "Active"},
+		fields=["name", "station_name", "code", "parish", "village"],
+		order_by="station_name asc",
+		ignore_permissions=True,
+	)
+
+	if village:
+		area = frappe.db.get_value(
+			"Admin Area", village, ["parent_admin_area", "level", "unit_type"], as_dict=True
+		)
+		if not area or area.level != 5 or area.unit_type not in ("Village", "Zone"):
+			frappe.throw(_("Select a valid village."), frappe.ValidationError)
+		if allowed is not None and village not in allowed:
+			frappe.throw(_("You do not have access to this village."), frappe.PermissionError)
+		rows = [
+			row
+			for row in rows
+			if row.village == village or (not row.village and row.parish == area.parent_admin_area)
+		]
+	elif allowed is not None:
+		rows = [row for row in rows if row.parish in allowed or row.village in allowed]
+
+	return {"stations": rows}

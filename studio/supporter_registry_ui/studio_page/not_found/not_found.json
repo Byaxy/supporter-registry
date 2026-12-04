@@ -70,6 +70,36 @@
          "visibilityCondition": "boot.roles.includes('Field Agent') || boot.roles.includes('Registry Admin') || boot.roles.includes('System Manager')"
         },
         {
+         "componentId": "SidebarItem-new-supporter",
+         "componentName": "SidebarItem",
+         "componentProps": {
+          "icon": "lucide-user-plus",
+          "label": "New supporter",
+          "route": "/supporters/new"
+         },
+         "visibilityCondition": "boot.can_create_supporter"
+        },
+        {
+         "componentId": "SidebarItem-supporters",
+         "componentName": "SidebarItem",
+         "componentProps": {
+          "icon": "lucide-users",
+          "label": "My supporters",
+          "route": "/supporters"
+         },
+         "visibilityCondition": "boot.roles.includes('Field Agent') || boot.can_review || boot.roles.includes('Registry Admin') || boot.roles.includes('System Manager')"
+        },
+        {
+         "componentId": "SidebarItem-followups",
+         "componentName": "SidebarItem",
+         "componentProps": {
+          "icon": "lucide-calendar-clock",
+          "label": "Follow-ups",
+          "route": "/follow-ups"
+         },
+         "visibilityCondition": "boot.roles.includes('Field Agent') || boot.can_review || boot.roles.includes('Registry Admin') || boot.roles.includes('System Manager')"
+        },
+        {
          "componentId": "SidebarItem-review",
          "componentName": "SidebarItem",
          "componentProps": {
@@ -248,7 +278,7 @@
  "frappe_app": "supporter_registry",
  "idx": 0,
  "is_standard": 1,
- "modified": "2026-12-04 19:33:42.167336",
+ "modified": "2026-12-04 20:04:12.461346",
  "modified_by": "Administrator",
  "name": "not_found",
  "owner": "Administrator",
