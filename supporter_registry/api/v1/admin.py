@@ -107,3 +107,10 @@ def reset_password(user: str, temporary_password: str | None = None) -> dict:
 		"user": user_id,
 		"temporary_password": password,
 	}
+
+
+@frappe.whitelist(methods=["POST"])
+def export_supporters(payload: str | dict) -> dict:
+	from supporter_registry.api.v1.exports import export_supporters as _export_supporters
+
+	return _export_supporters(payload)

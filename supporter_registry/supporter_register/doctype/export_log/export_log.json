@@ -88,6 +88,10 @@
    "create": 1,
    "read": 1,
    "role": "Registry Admin"
+  },
+  {
+   "read": 1,
+   "role": "Campaign Manager"
   }
  ],
  "search_fields": "user,export_type,export_format",

@@ -337,3 +337,27 @@ override_whitelisted_methods = {
 	"frappe.core.doctype.user.user.update_password": "supporter_registry.auth.update_password",
 	"frappe.core.doctype.user.user.reset_password": "supporter_registry.auth.reset_password",
 }
+
+# Permissions
+# -----------
+permission_query_conditions = {
+	"Supporter": "supporter_registry.permissions.supporter_query_conditions",
+	"Interaction": "supporter_registry.permissions.interaction_query_conditions",
+	"Polling Station": "supporter_registry.permissions.polling_station_query_conditions",
+	"Admin Area": "supporter_registry.permissions.admin_area_query_conditions",
+	"Area Assignment": "supporter_registry.permissions.area_assignment_query_conditions",
+}
+
+has_permission = {
+	"Supporter": "supporter_registry.permissions.supporter_has_permission",
+	"Interaction": "supporter_registry.permissions.interaction_has_permission",
+	"Polling Station": "supporter_registry.permissions.polling_station_has_permission",
+	"Admin Area": "supporter_registry.permissions.admin_area_has_permission",
+	"Area Assignment": "supporter_registry.permissions.area_assignment_has_permission",
+}
+
+scheduler_events = {
+	"daily": [
+		"supporter_registry.permissions.sync_expired_area_permissions",
+	],
+}

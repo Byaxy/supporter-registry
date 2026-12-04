@@ -93,6 +93,15 @@ class TestAdminArea(SupporterRegistryTestCase):
 	def test_campaign_manager_can_only_add_leaf(self):
 		data = self.create_hierarchy()
 		manager = self.create_agent(role="Campaign Manager")
+		frappe.get_doc(
+			{
+				"doctype": "Area Assignment",
+				"user": manager["user"],
+				"admin_area": data["sub_county"].name,
+				"scope_role": "Campaign Manager",
+				"active_from": today(),
+			}
+		).insert()
 
 		with self.set_user(manager["user"]):
 			leaf = self.create_area("Agent Village", "Village", data["parish"].name)

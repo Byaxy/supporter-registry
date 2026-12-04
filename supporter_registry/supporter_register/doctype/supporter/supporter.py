@@ -4,6 +4,7 @@ from frappe.model.document import Document
 from frappe.utils import getdate, now_datetime, today
 
 from supporter_registry.auth import normalise_phone
+from supporter_registry.permissions import REVIEW_ROLES
 from supporter_registry.registry import (
 	get_active_consent_text,
 	get_area_ancestors,
@@ -124,6 +125,9 @@ class Supporter(Document):
 
 		previous = self.get_doc_before_save()
 		if previous and previous.status != self.status:
+			roles = frappe.get_roles()
+			if "Field Agent" in roles and not REVIEW_ROLES.intersection(roles) and self.status != "Withdrawn":
+				frappe.throw(_("Field Agents cannot change supporter status."), frappe.PermissionError)
 			if self.status not in ALLOWED_TRANSITIONS.get(previous.status, set()):
 				frappe.throw(
 					_("Cannot change status from {0} to {1}.").format(previous.status, self.status),

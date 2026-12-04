@@ -98,6 +98,29 @@
    "read": 1,
    "role": "Registry Admin",
    "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Principal"
+  },
+  {
+   "read": 1,
+   "role": "Campaign Manager",
+   "write": 1,
+   "create": 1
+  },
+  {
+   "read": 1,
+   "role": "Area Coordinator",
+   "write": 1,
+   "create": 1
+  },
+  {
+   "create": 1,
+   "if_owner": 1,
+   "read": 1,
+   "role": "Field Agent",
+   "write": 1
   }
  ],
  "search_fields": "supporter,interaction_type,status",

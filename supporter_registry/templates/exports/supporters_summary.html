@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<style>
+		body { font-family: sans-serif; color: #1f2937; font-size: 12px; }
+		h1 { font-size: 20px; margin-bottom: 4px; }
+		.meta { color: #6b7280; margin-bottom: 18px; }
+		table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+		th, td { border-bottom: 1px solid #e5e7eb; padding: 7px 8px; text-align: left; }
+		th { background: #f3f4f6; }
+		pre { background: #f3f4f6; padding: 10px; white-space: pre-wrap; }
+	</style>
+</head>
+<body>
+	<h1>Supporter Registry Export Summary</h1>
+	<div class="meta">
+		Generated {{ generated_at }} by {{ generated_by }}<br>
+		Purpose: {{ purpose }}<br>
+		Rows: {{ row_count }}
+	</div>
+
+	<h2>Status Summary</h2>
+	<table>
+		<thead><tr><th>Status</th><th>Count</th></tr></thead>
+		<tbody>
+		{% for row in status_counts %}
+			<tr><td>{{ row.status }}</td><td>{{ row.count }}</td></tr>
+		{% endfor %}
+		</tbody>
+	</table>
+
+	<h2>Filters</h2>
+	<pre>{{ filters }}</pre>
+</body>
+</html>

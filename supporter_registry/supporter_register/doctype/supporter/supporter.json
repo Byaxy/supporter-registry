@@ -186,7 +186,8 @@
    "label": "Parish",
    "options": "Admin Area",
    "read_only": 1,
-   "search_index": 1
+   "search_index": 1,
+   "ignore_user_permissions": 1
   },
   {
    "fieldname": "sub_county",
@@ -194,7 +195,8 @@
    "label": "Sub-county",
    "options": "Admin Area",
    "read_only": 1,
-   "search_index": 1
+   "search_index": 1,
+   "ignore_user_permissions": 1
   },
   {
    "fieldname": "constituency",
@@ -202,7 +204,8 @@
    "label": "Constituency",
    "options": "Admin Area",
    "read_only": 1,
-   "search_index": 1
+   "search_index": 1,
+   "ignore_user_permissions": 1
   },
   {
    "fieldname": "district",
@@ -210,7 +213,8 @@
    "label": "District",
    "options": "Admin Area",
    "read_only": 1,
-   "search_index": 1
+   "search_index": 1,
+   "ignore_user_permissions": 1
   },
   {
    "fieldname": "polling_station",
@@ -385,37 +389,43 @@
    "fieldname": "duplicate_of",
    "fieldtype": "Link",
    "label": "Duplicate Of",
-   "options": "Supporter"
+   "options": "Supporter",
+   "permlevel": 1
   },
   {
    "fieldname": "duplicate_score",
    "fieldtype": "Float",
    "label": "Duplicate Score",
-   "precision": "3"
+   "precision": "3",
+   "permlevel": 1
   },
   {
    "fieldname": "verification_note",
    "fieldtype": "Small Text",
-   "label": "Verification Note"
+   "label": "Verification Note",
+   "permlevel": 1
   },
   {
    "fieldname": "verified_by",
    "fieldtype": "Link",
    "label": "Verified By",
    "options": "User",
-   "read_only": 1
+   "read_only": 1,
+   "permlevel": 1
   },
   {
    "fieldname": "verified_at",
    "fieldtype": "Datetime",
    "label": "Verified At",
-   "read_only": 1
+   "read_only": 1,
+   "permlevel": 1
   },
   {
    "fieldname": "anonymized_at",
    "fieldtype": "Datetime",
    "label": "Anonymized At",
-   "read_only": 1
+   "read_only": 1,
+   "permlevel": 1
   }
  ],
  "index_web_pages_for_search": 1,
@@ -436,6 +446,53 @@
    "read": 1,
    "role": "Registry Admin",
    "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Principal"
+  },
+  {
+   "read": 1,
+   "role": "Campaign Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Area Coordinator",
+   "write": 1,
+   "create": 1
+  },
+  {
+   "create": 1,
+   "if_owner": 1,
+   "read": 1,
+   "role": "Field Agent",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Registry Admin",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Campaign Manager",
+   "write": 1
+  },
+  {
+   "permlevel": 1,
+   "read": 1,
+   "role": "Area Coordinator",
+   "write": 1,
+   "create": 1
   }
  ],
  "search_fields": "full_name,phone,phone_key,client_uuid",
