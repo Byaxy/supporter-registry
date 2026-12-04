@@ -1,5 +1,5 @@
 {
- "app_home": "page-58e36ebc",
+ "app_home": "page-bf5c0595",
  "app_name": "supporter_registry_ui",
  "app_title": "Supporter Registry",
  "creation": "2026-12-03 13:00:40.721960",
@@ -8,7 +8,7 @@
  "frappe_app": "supporter_registry",
  "idx": 0,
  "is_standard": 1,
- "modified": "2026-12-03 13:00:41.095468",
+ "modified": "2026-12-04 19:33:42.174664",
  "modified_by": "Administrator",
  "name": "supporter_registry_ui",
  "owner": "Administrator",

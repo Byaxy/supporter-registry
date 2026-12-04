@@ -1,0 +1,263 @@
+{
+ "allow_guest": 0,
+ "blocks": [
+  {
+   "baseStyles": {
+    "backgroundColor": "var(--surface-base)",
+    "display": "flex",
+    "flexDirection": "row",
+    "height": "100%",
+    "overflowX": "hidden",
+    "width": "inherit"
+   },
+   "blockName": "body",
+   "children": [
+    {
+     "baseStyles": {
+      "backgroundColor": "var(--surface-gray-1)",
+      "borderColor": "var(--outline-gray-1)",
+      "borderStyle": "solid",
+      "borderWidth": "0px 1px 0px 0px",
+      "flexShrink": 0,
+      "height": "100%",
+      "width": "224px"
+     },
+     "children": [
+      {
+       "componentId": "SidebarHeader-shell",
+       "componentName": "SidebarHeader",
+       "componentProps": {
+        "subtitle": "{{ boot.user.full_name }}",
+        "title": "Supporter Registry"
+       }
+      },
+      {
+       "baseStyles": {
+        "display": "flex",
+        "flex": "1",
+        "flexDirection": "column",
+        "minHeight": "0px",
+        "overflowY": "auto",
+        "padding": "4px 8px"
+       },
+       "children": [
+        {
+         "children": [
+          {
+           "baseStyles": {
+            "color": "var(--ink-gray-5)"
+           },
+           "componentId": "TextBlock-975d286c",
+           "componentName": "TextBlock",
+           "componentProps": {
+            "fontSize": "text-sm",
+            "tag": "span",
+            "text": "Navigation"
+           }
+          }
+         ],
+         "componentId": "SidebarLabel-nav",
+         "componentName": "SidebarLabel"
+        },
+        {
+         "componentId": "SidebarItem-field",
+         "componentName": "SidebarItem",
+         "componentProps": {
+          "icon": "lucide-map-pin",
+          "label": "Field Home",
+          "route": "/field"
+         },
+         "visibilityCondition": "boot.roles.includes('Field Agent') || boot.roles.includes('Registry Admin') || boot.roles.includes('System Manager')"
+        },
+        {
+         "componentId": "SidebarItem-review",
+         "componentName": "SidebarItem",
+         "componentProps": {
+          "icon": "lucide-clipboard-check",
+          "label": "Review",
+          "route": "/review"
+         },
+         "visibilityCondition": "boot.can_review"
+        },
+        {
+         "componentId": "SidebarItem-dashboard",
+         "componentName": "SidebarItem",
+         "componentProps": {
+          "icon": "lucide-chart-no-axes-column-increasing",
+          "label": "Dashboard",
+          "route": "/dashboard"
+         },
+         "visibilityCondition": "boot.can_view_dashboards"
+        },
+        {
+         "componentId": "SidebarItem-profile",
+         "componentName": "SidebarItem",
+         "componentProps": {
+          "icon": "lucide-user-pen",
+          "label": "Profile",
+          "route": "/profile"
+         }
+        }
+       ],
+       "componentId": "div-sidebar-nav",
+       "componentName": "div",
+       "originalElement": "div"
+      },
+      {
+       "baseStyles": {
+        "marginTop": "auto",
+        "padding": "0px 8px 8px"
+       },
+       "children": [
+        {
+         "componentId": "SidebarCollapseToggle-shell",
+         "componentName": "SidebarCollapseToggle"
+        }
+       ],
+       "componentId": "div-sidebar-footer",
+       "componentName": "div",
+       "originalElement": "div"
+      }
+     ],
+     "componentId": "Sidebar-shell",
+     "componentName": "Sidebar",
+     "componentProps": {
+      "collapsible": true
+     },
+     "mobileStyles": {
+      "borderWidth": "0px 0px 1px 0px",
+      "height": "auto",
+      "width": "100%"
+     }
+    },
+    {
+     "baseStyles": {
+      "display": "flex",
+      "flex": "1",
+      "flexDirection": "column",
+      "height": "100%",
+      "minWidth": "0px"
+     },
+     "children": [
+      {
+       "baseStyles": {
+        "alignItems": "center",
+        "backgroundColor": "var(--surface-base)",
+        "borderColor": "var(--outline-gray-1)",
+        "borderStyle": "solid",
+        "borderWidth": "0px 0px 1px 0px",
+        "display": "flex",
+        "minHeight": "48px",
+        "padding": "0px 20px"
+       },
+       "children": [
+        {
+         "baseStyles": {
+          "color": "var(--ink-gray-9)"
+         },
+         "componentId": "TextBlock-e8b430fb",
+         "componentName": "TextBlock",
+         "componentProps": {
+          "fontSize": "text-2xl",
+          "tag": "h1",
+          "text": "Field home"
+         }
+        }
+       ],
+       "componentId": "div-header",
+       "componentName": "div",
+       "mobileStyles": {
+        "padding": "0px 12px"
+       },
+       "originalElement": "div"
+      },
+      {
+       "baseStyles": {
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "16px",
+        "maxWidth": "940px",
+        "padding": "20px",
+        "width": "100%"
+       },
+       "children": [
+        {
+         "baseStyles": {
+          "color": "var(--ink-gray-9)"
+         },
+         "componentId": "TextBlock-02d451ac",
+         "componentName": "TextBlock",
+         "componentProps": {
+          "fontSize": "text-xl",
+          "tag": "h2",
+          "text": "Welcome, {{ boot.user.full_name }}"
+         }
+        },
+        {
+         "baseStyles": {
+          "color": "var(--ink-gray-7)"
+         },
+         "componentId": "TextBlock-14823286",
+         "componentName": "TextBlock",
+         "componentProps": {
+          "fontSize": "text-base",
+          "tag": "p",
+          "text": "Assigned areas: {{ boot.assignments.length }}"
+         }
+        },
+        {
+         "baseStyles": {
+          "color": "var(--ink-gray-5)"
+         },
+         "componentId": "TextBlock-4537e67a",
+         "componentName": "TextBlock",
+         "componentProps": {
+          "fontSize": "text-base",
+          "tag": "p",
+          "text": "Capture and follow-up tools will be added in the next plan."
+         }
+        }
+       ],
+       "componentId": "div-content",
+       "componentName": "div",
+       "mobileStyles": {
+        "padding": "12px",
+        "paddingBottom": "40px"
+       },
+       "originalElement": "div"
+      }
+     ],
+     "componentId": "div-main",
+     "componentName": "div",
+     "mobileStyles": {
+      "height": "auto"
+     },
+     "originalElement": "div"
+    }
+   ],
+   "componentId": "root",
+   "componentName": "div",
+   "mobileStyles": {
+    "flexDirection": "column",
+    "height": "auto",
+    "minHeight": "100%"
+   },
+   "originalElement": "body"
+  }
+ ],
+ "creation": "2026-12-04 19:33:42.133919",
+ "docstatus": 0,
+ "doctype": "Studio Page",
+ "frappe_app": "supporter_registry",
+ "idx": 0,
+ "is_standard": 1,
+ "modified": "2026-12-04 19:33:42.133919",
+ "modified_by": "Administrator",
+ "name": "field_home",
+ "owner": "Administrator",
+ "page_name": "page-d401bd63",
+ "page_title": "Field Home",
+ "published": 1,
+ "route": "/field",
+ "studio_app": "supporter_registry_ui"
+}

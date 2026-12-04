@@ -36,6 +36,8 @@ def get() -> dict:
 		order_by="sort_order asc, issue_name asc",
 	)
 
+	roles = [role for role in frappe.get_roles(user) if role not in ("All", "Guest")]
+
 	return {
 		"user": {
 			"name": user_doc.name,
@@ -43,7 +45,7 @@ def get() -> dict:
 			"user_type": user_doc.user_type,
 			"mobile_no": user_doc.mobile_no,
 		},
-		"roles": frappe.get_roles(user),
+		"roles": roles,
 		"assignments": assignments,
 		"app_version": __version__,
 		"consent_text": (

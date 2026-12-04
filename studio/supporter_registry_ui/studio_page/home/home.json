@@ -1,0 +1,48 @@
+{
+ "allow_guest": 0,
+ "blocks": [
+  {
+   "baseStyles": {
+    "alignItems": "center",
+    "backgroundColor": "var(--surface-base)",
+    "display": "flex",
+    "height": "100%",
+    "justifyContent": "center",
+    "width": "inherit"
+   },
+   "blockName": "body",
+   "children": [
+    {
+     "baseStyles": {
+      "color": "var(--ink-gray-5)"
+     },
+     "componentId": "TextBlock-0dc75b65",
+     "componentName": "TextBlock",
+     "componentProps": {
+      "fontSize": "text-base",
+      "tag": "p",
+      "text": "Redirecting to your home..."
+     }
+    }
+   ],
+   "componentId": "root",
+   "componentName": "div",
+   "originalElement": "body"
+  }
+ ],
+ "creation": "2026-12-04 19:33:42.127284",
+ "docstatus": 0,
+ "doctype": "Studio Page",
+ "frappe_app": "supporter_registry",
+ "idx": 0,
+ "is_standard": 1,
+ "modified": "2026-12-04 19:33:42.127284",
+ "modified_by": "Administrator",
+ "name": "home",
+ "owner": "Administrator",
+ "page_name": "page-bf5c0595",
+ "page_title": "Home",
+ "published": 1,
+ "route": "/",
+ "studio_app": "supporter_registry_ui"
+}

@@ -338,6 +338,11 @@ override_whitelisted_methods = {
 	"frappe.core.doctype.user.user.reset_password": "supporter_registry.auth.reset_password",
 }
 
+# Studio app boot
+studio_app_boot = {
+	"supporter_registry_ui": "supporter_registry.api.v1.bootstrap.get",
+}
+
 # Permissions
 # -----------
 permission_query_conditions = {
