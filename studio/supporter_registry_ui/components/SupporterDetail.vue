@@ -9,13 +9,51 @@
 					{{ supporter?.phone || "" }}
 				</p>
 			</div>
-			<button
-				class="rounded-md px-3 py-2 text-sm"
-				style="border: 1px solid var(--outline-gray-2); color: var(--ink-gray-8)"
-				@click="router.push({ name: 'My Supporters' })"
-			>
-				Back to list
-			</button>
+			<div class="flex flex-wrap items-center gap-2">
+				<button
+					v-if="canReview && supporter?.status === 'Pending Review'"
+					class="rounded-md px-3 py-2 text-sm font-medium"
+					style="background: var(--surface-green-2); color: var(--ink-green-8)"
+					:disabled="reviewLoading"
+					@click="verifySupporter"
+				>
+					Verify
+				</button>
+				<button
+					v-if="canReview && ['Pending Review', 'Duplicate'].includes(supporter?.status)"
+					class="rounded-md px-3 py-2 text-sm"
+					style="border: 1px solid var(--outline-gray-2); color: var(--ink-gray-8)"
+					:disabled="reviewLoading"
+					@click="mergeOpen = true"
+				>
+					{{ supporter?.status === "Duplicate" ? "Merge" : "Duplicate" }}
+				</button>
+				<button
+					v-if="canWithdraw"
+					class="rounded-md px-3 py-2 text-sm"
+					style="color: var(--ink-red-7)"
+					:disabled="reviewLoading"
+					@click="withdrawOpen = true"
+				>
+					Withdraw consent
+				</button>
+				<button
+					v-if="canAnonymize"
+					class="rounded-md px-3 py-2 text-sm"
+					style="background: var(--surface-red-2); color: var(--ink-red-8)"
+					:disabled="reviewLoading"
+					@click="anonymizeOpen = true"
+				>
+					Anonymise
+				</button>
+				<button
+					class="rounded-md px-3 py-2 text-sm"
+					style="border: 1px solid var(--outline-gray-2); color: var(--ink-gray-8)"
+					@click="router.push({ name: 'My Supporters' })"
+				>
+					Back to list
+				</button>
+			</div>
 		</div>
 
 		<p
@@ -24,6 +62,13 @@
 			style="background: var(--surface-red-2); color: var(--ink-red-8)"
 		>
 			{{ error }}
+		</p>
+		<p
+			v-if="reviewError"
+			class="rounded-md px-3 py-2 text-sm"
+			style="background: var(--surface-red-2); color: var(--ink-red-8)"
+		>
+			{{ reviewError }}
 		</p>
 		<p v-if="loading" class="text-sm" style="color: var(--ink-gray-5)">Loading supporter...</p>
 
@@ -66,6 +111,12 @@
 					<p class="text-xs" style="color: var(--ink-gray-5)">Capture mode</p>
 					<p class="mt-1 text-sm" style="color: var(--ink-gray-8)">
 						{{ supporter.capture_mode || "—" }}
+					</p>
+				</div>
+				<div v-if="supporter.anonymized_at">
+					<p class="text-xs" style="color: var(--ink-gray-5)">Anonymised</p>
+					<p class="mt-1 text-sm" style="color: var(--ink-gray-8)">
+						{{ formatDate(supporter.anonymized_at) }}
 					</p>
 				</div>
 				<div class="md:col-span-2">
@@ -191,6 +242,26 @@
 				</div>
 			</section>
 		</template>
+
+		<ReviewMergeDialog
+			:open="mergeOpen"
+			:source="supporter"
+			@close="mergeOpen = false"
+			@merged="onMerged"
+		/>
+		<WithdrawDialog
+			:open="withdrawOpen"
+			:source="supporter"
+			:allow-admin="Boolean(appBoot.can_anonymize)"
+			@close="withdrawOpen = false"
+			@withdrawn="onWithdrawn"
+		/>
+		<AnonymiseDialog
+			:open="anonymizeOpen"
+			:source="supporter"
+			@close="anonymizeOpen = false"
+			@anonymised="onAnonymised"
+		/>
 	</div>
 </template>
 
@@ -199,8 +270,20 @@ import { call } from "frappe-ui";
 import { computed, onMounted, reactive, ref } from "vue";
 import { useRoute, useRouter } from "vue-router";
 
+import AnonymiseDialog from "./AnonymiseDialog.vue";
+import ReviewMergeDialog from "./ReviewMergeDialog.vue";
+import WithdrawDialog from "./WithdrawDialog.vue";
+
 const route = useRoute();
 const router = useRouter();
+const appBoot = (window as any).boot || {};
+const canReview = Boolean(appBoot.can_review);
+const isFieldAgent = (appBoot.roles || []).includes("Field Agent");
+const mergeOpen = ref(false);
+const withdrawOpen = ref(false);
+const anonymizeOpen = ref(false);
+const reviewLoading = ref(false);
+const reviewError = ref("");
 const inputClass =
 	"w-full rounded-md px-3 py-2 text-sm outline-none border border-[var(--outline-gray-2)] bg-[var(--surface-base)] text-[var(--ink-gray-8)]";
 const supporter = ref<any>(null);
@@ -218,6 +301,16 @@ const interaction = reactive({
 });
 
 const withdrawn = computed(() => supporter.value?.status === "Withdrawn");
+const canWithdraw = computed(() => {
+	if (!supporter.value || supporter.value.status === "Withdrawn") return false;
+	return canReview || (isFieldAgent && supporter.value.captured_by === appBoot.user?.name);
+});
+const canAnonymize = computed(
+	() =>
+		Boolean(appBoot.can_anonymize) &&
+		supporter.value?.status === "Withdrawn" &&
+		!supporter.value?.anonymized_at
+);
 const issueText = computed(() => {
 	const issues = supporter.value?.top_issues || [];
 	return issues.length ? issues.map((row: any) => row.issue).join(", ") : "None recorded";
@@ -286,6 +379,40 @@ async function submitInteraction() {
 	} finally {
 		savingInteraction.value = false;
 	}
+}
+
+async function verifySupporter() {
+	reviewLoading.value = true;
+	reviewError.value = "";
+	try {
+		await call("supporter_registry.api.v1.supporters.verify", {
+			name: supporter.value?.name,
+		});
+		await load();
+	} catch (e: any) {
+		reviewError.value = e?.message || "Could not verify this record.";
+	} finally {
+		reviewLoading.value = false;
+	}
+}
+
+function onWithdrawn() {
+	withdrawOpen.value = false;
+	if (appBoot.can_anonymize) {
+		load();
+	} else {
+		router.push({ name: "My Supporters" });
+	}
+}
+
+function onAnonymised() {
+	anonymizeOpen.value = false;
+	load();
+}
+
+function onMerged() {
+	mergeOpen.value = false;
+	load();
 }
 
 onMounted(load);

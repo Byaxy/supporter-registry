@@ -177,6 +177,26 @@ class TestApi(Plan4TestBase):
 		self.assertEqual(interaction["status"], "ok")
 		self.assertTrue(followups_data["rows"])
 
+	def test_supporter_list_area_filter(self):
+		coordinator = self.create_agent(role="Area Coordinator")
+		self.assign_area(coordinator["user"], self.hierarchy["sub_county"].name, "Area Coordinator")
+		own = self.make_supporter("0700000311")
+		outside_sub_county = self.create_area(
+			"List Outside Sub-county",
+			"Sub-county",
+			self.hierarchy["county"].name,
+		)
+		outside_parish = self.create_area("List Outside Parish", "Parish", outside_sub_county.name)
+		outside_village = self.create_area("List Outside Village", "Village", outside_parish.name)
+		outside = self.make_supporter("0700000312", outside_village.name)
+
+		with self.set_user(coordinator["user"]):
+			result = supporters.list_supporters(area=self.hierarchy["sub_county"].name)
+
+		names = {row["name"] for row in result["rows"]}
+		self.assertIn(own, names)
+		self.assertNotIn(outside, names)
+
 	def test_analyst_dashboard_aggregates_only(self):
 		analyst = self.create_agent(role="Analyst")
 		self.assign_area(analyst["user"], self.hierarchy["sub_county"].name, "Analyst")

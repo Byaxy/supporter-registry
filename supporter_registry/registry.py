@@ -134,12 +134,69 @@ def update_supporter(name: str, data: dict, base_modified: str | None = None) ->
 
 def withdraw_supporter(name: str, method: str, note: str | None = None) -> dict:
 	doc = frappe.get_doc("Supporter", name)
+	if doc.status == "Withdrawn":
+		frappe.throw(_("This supporter is already withdrawn."), frappe.ValidationError)
+	if doc.status == "Duplicate":
+		frappe.throw(_("Duplicate records cannot be withdrawn."), frappe.ValidationError)
 	doc.status = "Withdrawn"
+	doc.consent_given = 0
 	doc.withdrawal_method = method
 	doc.withdrawal_note = note
 	doc.consent_withdrawn_at = now_datetime()
 	doc.save()
 	return _doc_response(doc, "ok")
+
+
+def anonymize_supporter(name: str, note: str) -> dict:
+	note = (note or "").strip()
+	if not note:
+		frappe.throw(_("Anonymisation reason is required."), frappe.ValidationError)
+
+	doc = frappe.get_doc("Supporter", name)
+	if doc.status != "Withdrawn":
+		frappe.throw(_("Only withdrawn supporters can be anonymised."), frappe.ValidationError)
+	if doc.anonymized_at:
+		frappe.throw(_("This supporter has already been anonymised."), frappe.ValidationError)
+
+	for interaction in frappe.get_all("Interaction", filters={"supporter": doc.name}, pluck="name"):
+		interaction_doc = frappe.get_doc("Interaction", interaction)
+		if interaction_doc.notes:
+			interaction_doc.notes = None
+			interaction_doc.flags.ignore_validate = True
+			interaction_doc.save(ignore_permissions=True)
+
+	doc.full_name = "Anonymized Supporter"
+	doc.phone = "+256700000000"
+	doc.alt_phone = None
+	doc.date_of_birth = None
+	doc.residence_note = None
+	doc.polling_station = None
+	doc.occupation = None
+	doc.education_level = None
+	doc.contact_language = None
+	doc.community_role = None
+	doc.preferred_channel = None
+	doc.registered_voter = "Unknown"
+	doc.voter_card_seen = "Unknown"
+	doc.willing_volunteer = 0
+	doc.willing_polling_agent = 0
+	doc.gps_lat = None
+	doc.gps_lng = None
+	doc.device_id = None
+	doc.app_version = None
+	doc.client_uuid = frappe.generate_hash(length=32)
+	doc.set("top_issues", [])
+	doc.consent_given = 0
+	doc.withdrawal_method = "Admin"
+	doc.withdrawal_note = _append_note(doc.withdrawal_note, note)
+	doc.anonymized_at = now_datetime()
+	doc.save(ignore_permissions=True)
+	doc.add_comment("Comment", _("Manual anonymisation: {0}").format(note))
+	return _doc_response(doc, "ok")
+
+
+def _append_note(existing: str | None, note: str) -> str:
+	return f"{existing}\nAnonymised: {note}".strip() if existing else f"Anonymised: {note}"
 
 
 def _duplicate_name_score(data: dict, phone: str) -> float | None:

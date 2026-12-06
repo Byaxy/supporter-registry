@@ -31,6 +31,9 @@ function canOpen(pageName: string | undefined, boot: any) {
 		return isAdmin(roles) || hasRole(roles, "Field Agent") || Boolean(boot.can_review)
 	}
 	if (pageName === "Review Home") return Boolean(boot.can_review)
+	if (pageName === "Agents") return Boolean(boot.can_manage_agents)
+	if (pageName === "Reports") return Boolean(boot.can_view_dashboards)
+	if (pageName === "Exports") return Boolean(boot.can_export)
 	if (pageName === "Dashboard") return Boolean(boot.can_view_dashboards)
 	return true
 }

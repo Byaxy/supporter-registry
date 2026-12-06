@@ -110,6 +110,36 @@
          "visibilityCondition": "boot.can_review"
         },
         {
+         "componentId": "SidebarItem-agents",
+         "componentName": "SidebarItem",
+         "componentProps": {
+          "icon": "lucide-user-cog",
+          "label": "Agents",
+          "route": "/agents"
+         },
+         "visibilityCondition": "boot.can_manage_agents"
+        },
+        {
+         "componentId": "SidebarItem-reports",
+         "componentName": "SidebarItem",
+         "componentProps": {
+          "icon": "lucide-clipboard-list",
+          "label": "Reports",
+          "route": "/reports"
+         },
+         "visibilityCondition": "boot.can_view_dashboards"
+        },
+        {
+         "componentId": "SidebarItem-exports",
+         "componentName": "SidebarItem",
+         "componentProps": {
+          "icon": "lucide-download",
+          "label": "Exports",
+          "route": "/exports"
+         },
+         "visibilityCondition": "boot.can_export"
+        },
+        {
          "componentId": "SidebarItem-dashboard",
          "componentName": "SidebarItem",
          "componentProps": {
@@ -212,28 +242,9 @@
        },
        "children": [
         {
-         "baseStyles": {
-          "color": "var(--ink-gray-9)"
-         },
-         "componentId": "TextBlock-b35857f8",
-         "componentName": "TextBlock",
-         "componentProps": {
-          "fontSize": "text-xl",
-          "tag": "h2",
-          "text": "Executive overview"
-         }
-        },
-        {
-         "baseStyles": {
-          "color": "var(--ink-gray-5)"
-         },
-         "componentId": "TextBlock-26e20319",
-         "componentName": "TextBlock",
-         "componentProps": {
-          "fontSize": "text-base",
-          "tag": "p",
-          "text": "Aggregate metrics and area drill-down will appear here."
-         }
+         "componentId": "MetricsView-page",
+         "componentName": "MetricsView",
+         "isCustomVueComponent": true
         }
        ],
        "componentId": "div-content",

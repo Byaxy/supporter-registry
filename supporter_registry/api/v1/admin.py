@@ -109,6 +109,21 @@ def reset_password(user: str, temporary_password: str | None = None) -> dict:
 	}
 
 
+@frappe.whitelist(methods=["GET", "POST"])
+def export_logs(page: int = 1, page_size: int = 20) -> dict:
+	from supporter_registry.api.v1.exports import list_logs
+
+	return list_logs(page=page, page_size=page_size)
+
+
+@frappe.whitelist(methods=["POST"])
+def anonymize_supporter(name: str, note: str) -> dict:
+	from supporter_registry.registry import anonymize_supporter as _anonymize_supporter
+
+	frappe.only_for(ADMIN_ROLES)
+	return _anonymize_supporter(name, note)
+
+
 @frappe.whitelist(methods=["POST"])
 def export_supporters(payload: str | dict) -> dict:
 	from supporter_registry.api.v1.exports import export_supporters as _export_supporters

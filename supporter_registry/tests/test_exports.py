@@ -72,6 +72,49 @@ class TestExports(Plan4TestBase):
 			with self.assertRaises(frappe.PermissionError):
 				exports.export_supporters(frappe.as_json({"format": "Excel", "purpose": "Blocked"}))
 
+	def test_list_logs(self):
+		admin_agent = self.admin()
+		self.make_supporter("0700000505")
+
+		with self.set_user(admin_agent["user"]):
+			exported = exports.export_supporters(
+				frappe.as_json({"format": "Excel", "purpose": "Log list test"})
+			)
+			result = admin.export_logs()
+
+		self.assertTrue(any(row["name"] == exported["export_log"] for row in result["rows"]))
+		row = next(row for row in result["rows"] if row["name"] == exported["export_log"])
+		self.assertEqual(row["purpose"], "Log list test")
+		self.assertEqual(
+			row["user_full_name"],
+			frappe.db.get_value("User", admin_agent["user"], "full_name"),
+		)
+
+	def test_area_filtered_export(self):
+		admin = self.admin()
+		self.make_supporter("0700000506")
+		other_village = self.create_area("Export Other Village", "Village", self.hierarchy["parish"].name)
+		self.make_supporter("0700000507", other_village.name)
+
+		with self.set_user(admin["user"]):
+			result = exports.export_supporters(
+				frappe.as_json(
+					{
+						"format": "Excel",
+						"purpose": "Area export test",
+						"area": self.hierarchy["sub_county"].name,
+					}
+				)
+			)
+
+		self.assertGreaterEqual(result["rows"], 2)
+
+	def test_export_logs_are_blocked_for_field_agents(self):
+		agent = self.create_agent(role="Field Agent")
+		with self.set_user(agent["user"]):
+			with self.assertRaises(frappe.PermissionError):
+				exports.list_logs()
+
 	def test_row_limit_is_enforced(self):
 		admin = self.admin()
 		self.make_supporter("0700000502")

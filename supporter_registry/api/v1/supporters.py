@@ -14,6 +14,7 @@ from supporter_registry.permissions import (
 	REVIEW_ROLES,
 	can_create_supporter,
 	can_review,
+	get_area_scope_names,
 )
 from supporter_registry.registry import (
 	create_supporter,
@@ -84,6 +85,7 @@ def list_supporters(
 	page_size: int = 20,
 	status: str | None = None,
 	village: str | None = None,
+	area: str | None = None,
 	search: str | None = None,
 ) -> dict:
 	user = require_login()
@@ -96,6 +98,11 @@ def list_supporters(
 		filters["status"] = status
 	if village:
 		filters["village"] = village
+	if area:
+		scope = get_area_scope_names(user, area)
+		if not scope:
+			return {"rows": [], "page": page, "page_size": page_size}
+		filters["village"] = ["in", sorted(scope)]
 
 	or_filters = []
 	if search:

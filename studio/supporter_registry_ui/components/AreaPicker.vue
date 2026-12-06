@@ -3,7 +3,7 @@
 		<input
 			v-model="query"
 			type="search"
-			placeholder="Search assigned villages"
+			:placeholder="props.searchPlaceholder"
 			class="w-full rounded-md px-3 py-2 text-sm"
 			style="
 				border: 1px solid var(--outline-gray-2);
@@ -21,15 +21,15 @@
 			"
 			@change="$emit('update:modelValue', $event.target.value)"
 		>
-			<option value="">Select village</option>
+			<option value="">{{ props.placeholder }}</option>
 			<option v-for="area in filtered" :key="area.name" :value="area.name">
 				{{ path(area) }}
 			</option>
 		</select>
-		<p v-if="loading" class="text-xs" style="color: var(--ink-gray-5)">Loading villages...</p>
+		<p v-if="loading" class="text-xs" style="color: var(--ink-gray-5)">Loading areas...</p>
 		<p v-else-if="error" class="text-xs" style="color: var(--ink-red-6)">{{ error }}</p>
-		<p v-else-if="!villages.length" class="text-xs" style="color: var(--ink-gray-5)">
-			No villages are assigned to this account.
+		<p v-else-if="!options.length" class="text-xs" style="color: var(--ink-gray-5)">
+			No areas are assigned to this account.
 		</p>
 	</div>
 </template>
@@ -38,7 +38,19 @@
 import { call } from "frappe-ui";
 import { computed, onMounted, ref } from "vue";
 
-const props = defineProps<{ modelValue?: string }>();
+const props = withDefaults(
+	defineProps<{
+		modelValue?: string;
+		levels?: number[];
+		placeholder?: string;
+		searchPlaceholder?: string;
+	}>(),
+	{
+		levels: () => [5],
+		placeholder: "Select village",
+		searchPlaceholder: "Search assigned villages",
+	}
+);
 defineEmits<{ "update:modelValue": [value: string] }>();
 
 const areas = ref<any[]>([]);
@@ -47,11 +59,13 @@ const loading = ref(true);
 const error = ref("");
 
 const byName = computed(() => Object.fromEntries(areas.value.map((area) => [area.name, area])));
-const villages = computed(() => areas.value.filter((area) => area.level === 5 && area.selectable));
+const options = computed(() =>
+	areas.value.filter((area) => area.selectable && props.levels.includes(area.level))
+);
 const filtered = computed(() => {
 	const term = query.value.trim().toLowerCase();
-	if (!term) return villages.value;
-	return villages.value.filter((area) => path(area).toLowerCase().includes(term));
+	if (!term) return options.value;
+	return options.value.filter((area) => path(area).toLowerCase().includes(term));
 });
 
 function path(area: any) {
@@ -71,7 +85,7 @@ onMounted(async () => {
 		const result: any = await call("supporter_registry.api.v1.areas.tree");
 		areas.value = result?.areas || [];
 	} catch (e: any) {
-		error.value = e?.message || "Could not load villages.";
+		error.value = e?.message || "Could not load areas.";
 	} finally {
 		loading.value = false;
 	}

@@ -5,6 +5,15 @@
 				Search
 				<input v-model="search" :class="inputClass" placeholder="Name or phone" />
 			</label>
+			<div class="flex flex-col gap-1 text-sm md:w-64" style="color: var(--ink-gray-7)">
+				Area
+				<AreaPicker
+					v-model="area"
+					:levels="[1, 2, 3, 4, 5]"
+					placeholder="All areas"
+					search-placeholder="Search areas"
+				/>
+			</div>
 			<label class="flex flex-col gap-1 text-sm md:w-48" style="color: var(--ink-gray-7)">
 				Status
 				<select v-model="status" :class="inputClass">
@@ -12,6 +21,7 @@
 					<option>Pending Review</option>
 					<option>Verified</option>
 					<option>Duplicate</option>
+					<option v-if="canAnonymize">Withdrawn</option>
 				</select>
 			</label>
 			<button
@@ -107,10 +117,14 @@ import { call } from "frappe-ui";
 import { onMounted, ref, watch } from "vue";
 import { useRouter } from "vue-router";
 
+import AreaPicker from "./AreaPicker.vue";
+
 const router = useRouter();
 const appBoot = (window as any).boot || {};
 const canCreate = Boolean(appBoot.can_create_supporter);
+const canAnonymize = Boolean(appBoot.can_anonymize);
 const search = ref("");
+const area = ref("");
 const status = ref("");
 const rows = ref<any[]>([]);
 const page = ref(1);
@@ -129,6 +143,7 @@ function load() {
 		page: page.value,
 		page_size: pageSize,
 		status: status.value || undefined,
+		area: area.value || undefined,
 		search: search.value || undefined,
 	})
 		.then((result: any) => {
@@ -160,6 +175,10 @@ watch(search, () => {
 	}, 250);
 });
 watch(status, () => {
+	page.value = 1;
+	load();
+});
+watch(area, () => {
 	page.value = 1;
 	load();
 });

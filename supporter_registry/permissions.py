@@ -7,6 +7,13 @@ PRIVILEGED_ROLES = {"System Manager", "Registry Admin"}
 REVIEW_ROLES = {"System Manager", "Registry Admin", "Campaign Manager", "Area Coordinator"}
 CREATE_ROLES = {"System Manager", "Registry Admin", "Field Agent", "Area Coordinator"}
 EXPORT_ROLES = {"System Manager", "Registry Admin", "Campaign Manager"}
+AGENT_MANAGER_ROLES = {
+	"System Manager",
+	"Registry Admin",
+	"Principal",
+	"Campaign Manager",
+	"Area Coordinator",
+}
 DASHBOARD_ROLES = {
 	"System Manager",
 	"Registry Admin",
@@ -68,9 +75,19 @@ def can_export(user: str | None = None) -> bool:
 	return bool(EXPORT_ROLES.intersection(frappe.get_roles(user)))
 
 
+def can_anonymize(user: str | None = None) -> bool:
+	user = user or frappe.session.user
+	return is_privileged(user)
+
+
 def can_view_dashboards(user: str | None = None) -> bool:
 	user = user or frappe.session.user
 	return bool(DASHBOARD_ROLES.intersection(frappe.get_roles(user)))
+
+
+def can_manage_agents(user: str | None = None) -> bool:
+	user = user or frappe.session.user
+	return bool(AGENT_MANAGER_ROLES.intersection(frappe.get_roles(user)))
 
 
 def can_create_supporter(user: str | None = None) -> bool:
@@ -86,6 +103,15 @@ def get_allowed_area_names(user: str | None = None) -> set[str] | None:
 
 	permissions = get_user_permissions(user).get("Admin Area", [])
 	return {permission.doc for permission in permissions if permission.doc}
+
+
+def get_area_scope_names(user: str | None = None, area: str | None = None) -> set[str] | None:
+	"""Return area names for an optional selected area, or the user's allowed names."""
+	if not area:
+		return get_allowed_area_names(user)
+	if not has_area_access(user, area):
+		frappe.throw(_("You do not have access to this area."), frappe.PermissionError)
+	return {area, *frappe.db.get_descendants("Admin Area", area)}
 
 
 def has_area_access(user: str | None, area: str | None) -> bool:
