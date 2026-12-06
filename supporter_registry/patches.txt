@@ -8,3 +8,4 @@
 supporter_registry.patches.v0_0.set_auth_settings
 supporter_registry.patches.v0_0.seed_registry_settings
 supporter_registry.patches.v0_0.add_supporter_indexes
+supporter_registry.patches.v0_0.add_performance_indexes

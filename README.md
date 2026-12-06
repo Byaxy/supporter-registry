@@ -12,6 +12,10 @@ bench get-app $URL_OF_THIS_REPO --branch N
 bench install-app supporter_registry
 ```
 
+### Documentation
+
+Operations, hardening, training, UAT, and production readiness docs are in [`docs/README.md`](docs/README.md).
+
 ### Contributing
 
 This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:

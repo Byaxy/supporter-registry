@@ -332,7 +332,8 @@
    "fieldname": "captured_at",
    "fieldtype": "Datetime",
    "label": "Captured At",
-   "read_only": 1
+   "read_only": 1,
+   "search_index": 1
   },
   {
    "default": "Online",
@@ -397,7 +398,8 @@
    "fieldtype": "Float",
    "label": "Duplicate Score",
    "precision": "3",
-   "permlevel": 1
+   "permlevel": 1,
+   "search_index": 1
   },
   {
    "fieldname": "verification_note",
