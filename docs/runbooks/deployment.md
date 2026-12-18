@@ -2,23 +2,15 @@
 
 ## Status
 
-Not ready for production deployment.
-
-Blocked by:
-
-- External legal sign-off.
-- Real-agent UAT on target phones.
-- No configured Git remote or deployment target.
-- Frappe Cloud region, backup retention, and retention rule not decided.
-- Plan 7 and Plan 8 changes are not yet committed.
+Frappe Cloud is the deployment target. Legal approval is completed. Production rollout remains gated by real-agent UAT, backup restore verification, and final release sign-off.
 
 ## Preconditions
 
-1. Legal sign-off recorded.
-2. UAT signed off.
-3. Production region and backup policy approved.
-4. Deployment target and credentials available.
-5. All app changes reviewed and committed from `apps/supporter_registry`.
+1. Real-agent UAT signed off on target phones.
+2. Production changes committed and pushed to `origin/main`.
+3. Frappe Cloud production site provisioned.
+4. Reference data manifest validates on the production site.
+5. Approved production consent text is active; draft/demo wording is absent.
 6. No real supporter data is present in development or test sites.
 
 ## Build and verify
@@ -34,22 +26,24 @@ cd apps/supporter_registry && pre-commit run --all-files
 
 Expected local state:
 
-- 126 tests pass.
+- All tests pass.
 - Studio app builds.
-- No synthetic performance data remains.
+- Reference data manifest validates (`validate_reference_data`).
+- No synthetic performance or demo data remains.
 - Browser smoke passes for field agent, coordinator, principal, analyst, admin, and campaign manager.
 
 ## Production deploy sequence
 
-1. Confirm the approved commit hash.
+1. Confirm the approved commit hash on `origin/main`.
 2. Take a pre-deploy database and files backup.
-3. Deploy the commit to the target bench.
+3. Deploy the commit to the Frappe Cloud production site.
 4. Run `bench --site <site> migrate`.
 5. Run `bench build --app supporter_registry`.
 6. Clear caches.
 7. Confirm `developer_mode` is off and `allow_tests` is off.
-8. Smoke test login, field home, capture, review, dashboard, export, withdrawal, and anonymisation.
-9. Record deploy time, commit, operator, and backup path.
+8. Validate production reference data and active production consent text.
+9. Smoke test login, field home, capture, review, dashboard, withdrawal, anonymisation, audit logging, and role restrictions.
+10. Record deploy time, commit, operator, and backup path.
 
 ## Rollback
 
@@ -62,6 +56,5 @@ Expected local state:
 
 ## Open items
 
-- Deployment target and remote are not configured.
-- Frappe Cloud region and backup retention remain deferred.
-- Legal sign-off remains external.
+- Complete the restore drill on a temporary Frappe Cloud site.
+- Refresh the polling station fixture from the official EC 2026 gazette when available; the current fixture is the official EC 2021 list.

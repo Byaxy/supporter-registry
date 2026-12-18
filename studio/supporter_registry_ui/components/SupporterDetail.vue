@@ -137,7 +137,7 @@
 					Interactions are disabled for withdrawn supporters.
 				</div>
 				<div
-					v-else
+					v-else-if="canInteract"
 					class="grid gap-3 rounded-lg p-4 md:grid-cols-2"
 					style="border: 1px solid var(--outline-gray-1)"
 				>
@@ -202,6 +202,13 @@
 							{{ savingInteraction ? "Saving..." : "Add interaction" }}
 						</button>
 					</div>
+				</div>
+				<div
+					v-else
+					class="rounded-md px-3 py-2 text-sm"
+					style="background: var(--surface-gray-2); color: var(--ink-gray-6)"
+				>
+					Read-only access. You can view interactions but cannot add them.
 				</div>
 				<p
 					v-if="interactionError"
@@ -279,6 +286,7 @@ const router = useRouter();
 const appBoot = (window as any).boot || {};
 const canReview = Boolean(appBoot.can_review);
 const isFieldAgent = (appBoot.roles || []).includes("Field Agent");
+const canInteract = canReview || isFieldAgent;
 const mergeOpen = ref(false);
 const withdrawOpen = ref(false);
 const anonymizeOpen = ref(false);

@@ -1,10 +1,10 @@
 [
  {
   "doctype": "Consent Text",
-  "effective_from": "2026-12-03",
-  "is_active": 0,
-  "name": "draft-v1",
-  "text": "<p>DRAFT — replace with legally approved consent wording before live capture.</p>",
-  "version": "draft-v1"
+  "effective_from": "2026-12-18",
+  "is_active": 1,
+  "name": "nakasongola-production-v1",
+  "text": "<p>By providing my details, I agree that the Nakasongola campaign may record and use my name, phone number, village, parish, sub-county, polling station, age bracket, sex, support level, priority issues, and interaction notes for supporter mobilisation, follow-up, and campaign planning.</p><p>I confirm that I am 18 years or older. I understand that providing this information is voluntary, that I may refuse to answer any question, and that I may withdraw my consent at any time verbally or in writing through my area coordinator or the registry administrator.</p><p>After withdrawal, my record will be hidden from normal use and may be anonymised. Non-identifying aggregate information may be retained for planning and reporting. My information will be kept securely, will not be sold, and will only be shared as required by law or with approved service providers.</p>",
+  "version": "nakasongola-production-v1"
  }
 ]

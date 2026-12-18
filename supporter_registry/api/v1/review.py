@@ -1,9 +1,9 @@
 import frappe
 from frappe import _
 
-from supporter_registry.api.v1.common import page_values, require_login, require_roles
-from supporter_registry.permissions import REVIEW_ROLES, get_area_scope_names
+from supporter_registry.api.v1.common import log_bulk_view, page_values, require_login, require_roles
 from supporter_registry.api.v1.supporters import LIST_FIELDS, REVIEW_FIELDS
+from supporter_registry.permissions import REVIEW_ROLES, get_area_scope_names
 
 CATEGORIES = {"unverified", "possible_duplicates", "duplicates", "paper"}
 
@@ -35,7 +35,8 @@ def queue(
 		}
 
 	counts = {
-		name: _count(name, scope, threshold) for name in ("unverified", "possible_duplicates", "duplicates", "paper")
+		name: _count(name, scope, threshold)
+		for name in ("unverified", "possible_duplicates", "duplicates", "paper")
 	}
 	filters = _category_filters(category, threshold)
 	if scope is not None:
@@ -57,6 +58,11 @@ def queue(
 		order_by="creation asc",
 		limit_start=(page - 1) * page_size,
 		limit_page_length=page_size,
+	)
+	log_bulk_view(
+		"Review Queue",
+		{"category": category, "area": area, "search": search, "page": page, "page_size": page_size},
+		len(rows),
 	)
 	return {
 		"rows": rows,

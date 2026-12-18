@@ -23,13 +23,21 @@
 						{{ source?.full_name || "Supporter" }} · {{ source?.phone || "No phone" }}
 					</p>
 				</div>
-				<button type="button" class="text-sm" style="color: var(--ink-gray-6)" @click="$emit('close')">
+				<button
+					type="button"
+					class="text-sm"
+					style="color: var(--ink-gray-6)"
+					@click="$emit('close')"
+				>
 					Close
 				</button>
 			</div>
 
 			<div class="flex flex-col gap-4 px-5 py-4">
-				<p class="rounded-md px-3 py-2 text-sm" style="background: var(--surface-orange-2); color: var(--ink-orange-8)">
+				<p
+					class="rounded-md px-3 py-2 text-sm"
+					style="background: var(--surface-orange-2); color: var(--ink-orange-8)"
+				>
 					Withdrawal hides this record from normal views. The audit trail remains.
 				</p>
 				<label class="flex flex-col gap-1 text-sm" style="color: var(--ink-gray-7)">
@@ -43,7 +51,12 @@
 				</label>
 				<label class="flex flex-col gap-1 text-sm" style="color: var(--ink-gray-7)">
 					Reason
-					<textarea v-model="note" :class="inputClass" rows="3" placeholder="Record the request and any verification"></textarea>
+					<textarea
+						v-model="note"
+						:class="inputClass"
+						rows="3"
+						placeholder="Record the request and any verification"
+					></textarea>
 				</label>
 				<p v-if="error" class="text-sm" style="color: var(--ink-red-7)">{{ error }}</p>
 			</div>
@@ -96,7 +109,7 @@ watch(
 		method.value = "Verbal";
 		note.value = "";
 		error.value = "";
-	},
+	}
 );
 
 async function submit() {

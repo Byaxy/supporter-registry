@@ -31,12 +31,14 @@ def get_reference_data_counts() -> dict:
 		"admin_area_by_level": by_level,
 		"admin_area_by_unit_type": by_unit_type,
 		"polling_station_total": frappe.db.count("Polling Station"),
+		"issue_total": frappe.db.count("Issue"),
+		"consent_text_total": frappe.db.count("Consent Text"),
 	}
 
 
 def get_reference_fixture_checksums() -> dict:
 	checksums = {}
-	for name in ("admin_area", "polling_station"):
+	for name in ("admin_area", "polling_station", "issue", "consent_text"):
 		path = frappe.get_app_path("supporter_registry", "fixtures", f"{name}.json")
 		if os.path.exists(path):
 			with open(path, "rb") as fixture:

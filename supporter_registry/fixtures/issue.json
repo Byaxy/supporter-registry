@@ -1,0 +1,65 @@
+[
+ {
+  "doctype": "Issue",
+  "issue_name": "Roads and transport",
+  "name": "Roads and transport",
+  "status": "Active",
+  "sort_order": 1
+ },
+ {
+  "doctype": "Issue",
+  "issue_name": "Safe water and sanitation",
+  "name": "Safe water and sanitation",
+  "status": "Active",
+  "sort_order": 2
+ },
+ {
+  "doctype": "Issue",
+  "issue_name": "Health services",
+  "name": "Health services",
+  "status": "Active",
+  "sort_order": 3
+ },
+ {
+  "doctype": "Issue",
+  "issue_name": "Education",
+  "name": "Education",
+  "status": "Active",
+  "sort_order": 4
+ },
+ {
+  "doctype": "Issue",
+  "issue_name": "Agriculture and livestock",
+  "name": "Agriculture and livestock",
+  "status": "Active",
+  "sort_order": 5
+ },
+ {
+  "doctype": "Issue",
+  "issue_name": "Land and tenure",
+  "name": "Land and tenure",
+  "status": "Active",
+  "sort_order": 6
+ },
+ {
+  "doctype": "Issue",
+  "issue_name": "Markets and value addition",
+  "name": "Markets and value addition",
+  "status": "Active",
+  "sort_order": 7
+ },
+ {
+  "doctype": "Issue",
+  "issue_name": "Environment and natural resources",
+  "name": "Environment and natural resources",
+  "status": "Active",
+  "sort_order": 8
+ },
+ {
+  "doctype": "Issue",
+  "issue_name": "Youth and women employment",
+  "name": "Youth and women employment",
+  "status": "Active",
+  "sort_order": 9
+ }
+]

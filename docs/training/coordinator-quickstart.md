@@ -25,7 +25,6 @@
 - Open `Reports` for aggregate summaries.
 - Use the area filter and coverage grouping.
 - Small groups are suppressed.
-- Exports are not available to coordinators.
 
 ## Escalation
 

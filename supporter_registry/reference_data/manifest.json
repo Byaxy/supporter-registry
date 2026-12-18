@@ -1,5 +1,36 @@
 {
- "checksums": {},
- "counts": {},
- "status": "pending-sample-data"
+ "status": "ready",
+ "sources": {
+  "admin_areas": "Uganda Electoral Commission, Uganda's Verified Administrative Units (July 2022), District 44 Nakasongola; cross-checked against Nakasongola District Development Plan IV (2026), Table 5.",
+  "polling_stations": "Uganda Electoral Commission 2021 General Election polling station results for District 44 Nakasongola. EC 2025/2026 General Elections Report records 277 stations after reorganisation and splitting; refresh this fixture from the official 2026 gazette when available.",
+  "issues": "Derived from Nakasongola District Development Plan IV (2026) priority sectors and local government service areas.",
+  "consent_text": "Production consent wording for Nakasongola supporter registration, version nakasongola-production-v1."
+ },
+ "counts": {
+  "admin_area_total": 445,
+  "admin_area_by_level": {
+   "1": 1,
+   "2": 2,
+   "3": 15,
+   "4": 68,
+   "5": 359
+  },
+  "admin_area_by_unit_type": {
+   "County": 2,
+   "District": 1,
+   "Parish": 68,
+   "Sub-county": 8,
+   "Town Council": 7,
+   "Village": 359
+  },
+  "polling_station_total": 193,
+  "issue_total": 9,
+  "consent_text_total": 1
+ },
+ "checksums": {
+  "admin_area_fixture_sha256": "f58f37cd2fca8bbb0f8e08906499d8ef5a07b4bceffe3826024c15feed07974e",
+  "polling_station_fixture_sha256": "4beda165bbda650afe58ee5dad35aed08292f72bb290e267dc8b3c2d5d6d9204",
+  "issue_fixture_sha256": "6a1d005a2e1375ad1e9b31f9c7fdba12a7fd841633a2b85fcdf83364304fd24a",
+  "consent_text_fixture_sha256": "12b8f47caa9ef1153d8731e4a9e509b397a6ff4a587252f262da7f4197bcce8a"
+ }
 }

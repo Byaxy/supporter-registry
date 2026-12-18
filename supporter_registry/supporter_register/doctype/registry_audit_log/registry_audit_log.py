@@ -1,5 +1,5 @@
 from frappe.model.document import Document
 
 
-class ExportLog(Document):
+class RegistryAuditLog(Document):
 	pass

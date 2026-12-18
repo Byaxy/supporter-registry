@@ -108,6 +108,11 @@ class TestAuthLifecycle(frappe.tests.IntegrationTestCase):
 		with self.assertRaises(frappe.PermissionError):
 			reset_password(agent["user"])
 
+	def test_real_email_reset_is_rejected(self):
+		agent = self.create_agent(email=f"{frappe.generate_hash(length=8)}@example.com")
+		with self.assertRaises(frappe.PermissionError):
+			reset_password(agent["user"])
+
 	def test_first_login_guard_redirects(self):
 		agent = self.create_agent()
 		with self.set_user(agent["user"]):

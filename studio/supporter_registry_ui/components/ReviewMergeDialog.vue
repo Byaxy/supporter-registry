@@ -44,18 +44,28 @@
 					/>
 				</label>
 
-				<p v-if="error" class="rounded-md px-3 py-2 text-sm" style="background: var(--surface-red-2); color: var(--ink-red-8)">
+				<p
+					v-if="error"
+					class="rounded-md px-3 py-2 text-sm"
+					style="background: var(--surface-red-2); color: var(--ink-red-8)"
+				>
 					{{ error }}
 				</p>
 
-				<div class="flex flex-col overflow-hidden rounded-lg" style="border: 1px solid var(--outline-gray-1)">
+				<div
+					class="flex flex-col overflow-hidden rounded-lg"
+					style="border: 1px solid var(--outline-gray-1)"
+				>
 					<button
 						v-for="row in targets"
 						:key="row.name"
 						type="button"
 						class="border-t px-4 py-3 text-left text-sm first:border-t-0"
 						:style="{
-							background: selected?.name === row.name ? 'var(--surface-gray-2)' : 'transparent',
+							background:
+								selected?.name === row.name
+									? 'var(--surface-gray-2)'
+									: 'transparent',
 							borderColor: 'var(--outline-gray-1)',
 							color: 'var(--ink-gray-8)',
 						}"
@@ -63,22 +73,38 @@
 					>
 						<span class="flex flex-wrap items-center justify-between gap-2">
 							<span class="font-medium">{{ row.full_name }}</span>
-							<span class="text-xs" style="color: var(--ink-gray-5)">{{ row.status }}</span>
+							<span class="text-xs" style="color: var(--ink-gray-5)">{{
+								row.status
+							}}</span>
 						</span>
 						<span class="mt-1 block text-xs" style="color: var(--ink-gray-5)">
 							{{ row.phone }} · {{ row.village }}
 						</span>
 					</button>
-					<p v-if="loading" class="px-4 py-8 text-center text-sm" style="color: var(--ink-gray-5)">
+					<p
+						v-if="loading"
+						class="px-4 py-8 text-center text-sm"
+						style="color: var(--ink-gray-5)"
+					>
 						Searching...
 					</p>
-					<p v-else-if="!targets.length" class="px-4 py-8 text-center text-sm" style="color: var(--ink-gray-5)">
+					<p
+						v-else-if="!targets.length"
+						class="px-4 py-8 text-center text-sm"
+						style="color: var(--ink-gray-5)"
+					>
 						No active records match.
 					</p>
 				</div>
 
-				<div v-if="selected" class="rounded-lg p-3 text-sm" style="background: var(--surface-gray-1)">
-					<p class="font-medium" style="color: var(--ink-gray-9)">Merge into {{ selected.full_name }}</p>
+				<div
+					v-if="selected"
+					class="rounded-lg p-3 text-sm"
+					style="background: var(--surface-gray-1)"
+				>
+					<p class="font-medium" style="color: var(--ink-gray-9)">
+						Merge into {{ selected.full_name }}
+					</p>
 					<p class="mt-1" style="color: var(--ink-gray-5)">
 						Interactions move to the master. This record stays hidden as Duplicate.
 					</p>
@@ -141,14 +167,14 @@ watch(
 		error.value = "";
 		sourceStatus.value = props.source?.status || "";
 		loadTargets();
-	},
+	}
 );
 
 watch(
 	() => props.source?.status,
 	(status) => {
 		if (status) sourceStatus.value = status;
-	},
+	}
 );
 
 watch(search, () => {
@@ -167,7 +193,8 @@ async function loadTargets() {
 		});
 		targets.value = (result?.rows || []).filter(
 			(row: any) =>
-				row.name !== props.source?.name && ["Pending Review", "Verified"].includes(row.status),
+				row.name !== props.source?.name &&
+				["Pending Review", "Verified"].includes(row.status)
 		);
 	} catch (e: any) {
 		error.value = e?.message || "Could not search supporters.";

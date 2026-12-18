@@ -42,7 +42,9 @@
 				:style="{
 					background: active === tab.key ? 'var(--ink-gray-9)' : 'transparent',
 					color: active === tab.key ? 'var(--surface-base)' : 'var(--ink-gray-7)',
-					border: '1px solid ' + (active === tab.key ? 'var(--ink-gray-9)' : 'var(--outline-gray-2)'),
+					border:
+						'1px solid ' +
+						(active === tab.key ? 'var(--ink-gray-9)' : 'var(--outline-gray-2)'),
 				}"
 				@click="switchTab(tab.key)"
 			>
@@ -83,7 +85,10 @@
 			<p v-if="coverage.suppressed" class="text-sm" style="color: var(--ink-gray-5)">
 				Summary suppressed because the area is below the privacy threshold.
 			</p>
-			<div class="overflow-hidden rounded-lg" style="border: 1px solid var(--outline-gray-1)">
+			<div
+				class="overflow-hidden rounded-lg"
+				style="border: 1px solid var(--outline-gray-1)"
+			>
 				<div
 					class="hidden grid-cols-[minmax(0,1.6fr)_7rem_7rem_7rem] gap-3 px-4 py-2 text-xs font-medium md:grid"
 					style="background: var(--surface-gray-1); color: var(--ink-gray-5)"
@@ -104,14 +109,21 @@
 					<span>{{ row.suppressed ? "Suppressed" : row.total }}</span>
 					<span>{{ row.suppressed ? "—" : row.percent + "%" }}</span>
 				</div>
-				<p v-if="!coverage.rows.length" class="px-4 py-8 text-sm" style="color: var(--ink-gray-5)">
+				<p
+					v-if="!coverage.rows.length"
+					class="px-4 py-8 text-sm"
+					style="color: var(--ink-gray-5)"
+				>
 					No area coverage rows.
 				</p>
 			</div>
 		</section>
 
 		<section v-if="active === 'activity'" class="flex flex-col gap-3">
-			<div class="overflow-hidden rounded-lg" style="border: 1px solid var(--outline-gray-1)">
+			<div
+				class="overflow-hidden rounded-lg"
+				style="border: 1px solid var(--outline-gray-1)"
+			>
 				<div
 					class="hidden grid-cols-[minmax(0,1.4fr)_6rem_6rem_7rem_7rem] gap-3 px-4 py-2 text-xs font-medium md:grid"
 					style="background: var(--surface-gray-1); color: var(--ink-gray-5)"
@@ -134,7 +146,11 @@
 					<span>{{ row.interactions_7d }}</span>
 					<span>{{ row.interactions_30d }}</span>
 				</div>
-				<p v-if="!activityRows.length" class="px-4 py-8 text-sm" style="color: var(--ink-gray-5)">
+				<p
+					v-if="!activityRows.length"
+					class="px-4 py-8 text-sm"
+					style="color: var(--ink-gray-5)"
+				>
 					No recent agent activity.
 				</p>
 			</div>
@@ -142,7 +158,9 @@
 
 		<section v-if="active === 'assignments'" class="flex flex-col gap-5">
 			<div class="rounded-lg p-4" style="border: 1px solid var(--outline-gray-1)">
-				<h3 class="text-lg font-semibold" style="color: var(--ink-gray-9)">Add assignment</h3>
+				<h3 class="text-lg font-semibold" style="color: var(--ink-gray-9)">
+					Add assignment
+				</h3>
 				<div class="mt-3 grid gap-3 md:grid-cols-2">
 					<label class="flex flex-col gap-1 text-sm" style="color: var(--ink-gray-7)">
 						User
@@ -158,8 +176,13 @@
 						Select user
 						<select v-model="form.user" :class="inputClass">
 							<option value="">Select user</option>
-							<option v-for="user in userResults" :key="user.name" :value="user.name">
-								{{ user.full_name || user.name }} · {{ user.mobile_no || user.name }}
+							<option
+								v-for="user in userResults"
+								:key="user.name"
+								:value="user.name"
+							>
+								{{ user.full_name || user.name }} ·
+								{{ user.mobile_no || user.name }}
 							</option>
 						</select>
 					</label>
@@ -175,7 +198,9 @@
 					<label class="flex flex-col gap-1 text-sm" style="color: var(--ink-gray-7)">
 						Scope role
 						<select v-model="form.scope_role" :class="inputClass">
-							<option v-for="role in roleOptions" :key="role" :value="role">{{ role }}</option>
+							<option v-for="role in roleOptions" :key="role" :value="role">
+								{{ role }}
+							</option>
 						</select>
 					</label>
 					<label class="flex flex-col gap-1 text-sm" style="color: var(--ink-gray-7)">
@@ -198,10 +223,15 @@
 						{{ saving ? "Saving..." : "Add assignment" }}
 					</button>
 				</div>
-				<p v-if="formError" class="mt-3 text-sm" style="color: var(--ink-red-7)">{{ formError }}</p>
+				<p v-if="formError" class="mt-3 text-sm" style="color: var(--ink-red-7)">
+					{{ formError }}
+				</p>
 			</div>
 
-			<div class="overflow-hidden rounded-lg" style="border: 1px solid var(--outline-gray-1)">
+			<div
+				class="overflow-hidden rounded-lg"
+				style="border: 1px solid var(--outline-gray-1)"
+			>
 				<div
 					class="hidden grid-cols-[minmax(0,1.2fr)_minmax(0,1.2fr)_8rem_8rem_6rem] gap-3 px-4 py-2 text-xs font-medium md:grid"
 					style="background: var(--surface-gray-1); color: var(--ink-gray-5)"
@@ -222,7 +252,8 @@
 					<span>{{ row.area_name }}</span>
 					<span>{{ row.scope_role }}</span>
 					<span class="text-xs" style="color: var(--ink-gray-5)">
-						{{ formatDate(row.active_from) }} → {{ row.active_to ? formatDate(row.active_to) : "Open" }}
+						{{ formatDate(row.active_from) }} →
+						{{ row.active_to ? formatDate(row.active_to) : "Open" }}
 					</span>
 					<button
 						v-if="row.active && row.active_to !== todayDate"
@@ -234,7 +265,11 @@
 						End
 					</button>
 				</div>
-				<p v-if="!assignments.length" class="px-4 py-8 text-sm" style="color: var(--ink-gray-5)">
+				<p
+					v-if="!assignments.length"
+					class="px-4 py-8 text-sm"
+					style="color: var(--ink-gray-5)"
+				>
 					No assignments in this area.
 				</p>
 			</div>

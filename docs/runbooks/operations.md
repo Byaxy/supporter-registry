@@ -42,20 +42,11 @@
 6. Area, sex, age bracket, and support level remain for aggregate history.
 7. The action is recorded by `track_changes`, `anonymized_at`, and an audit comment.
 
-## Export
-
-1. Registry Admin or Campaign Manager opens `/exports`.
-2. Choose Excel or PDF.
-3. Select area, status, and optional search.
-4. Enter a purpose.
-5. Submit and download the private file.
-6. Every export appears in the History tab with user, row count, purpose, and timestamp.
-
 ## Data breach or privacy incident
 
 1. Do not delete evidence.
 2. Disable affected accounts.
-3. Preserve Error Log, Activity Log, Export Log, and access records.
-4. Notify the data controller and DPO under the approved incident procedure.
+3. Preserve Error Log, Activity Log, Registry Audit Log, and access records.
+4. Notify registry management under the approved incident procedure.
 5. Rotate credentials if credentials may be exposed.
 6. Record the incident, scope, containment, and corrective actions.

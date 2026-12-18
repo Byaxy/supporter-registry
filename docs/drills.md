@@ -23,17 +23,9 @@
 - Second anonymisation was rejected.
 - Field Agent was blocked.
 
-## Export
-
-- Campaign Manager created an Excel export with a required purpose.
-- Export succeeded, produced a private file, and appeared in History.
-- Purpose omission is rejected.
-- Field Agent cannot open `/exports` or call export APIs.
-- The 10k row cap is tested in the automated suite.
-
 ## Performance
 
 - Loaded 100k synthetic supporters and 30k synthetic interactions on the dev site.
 - Ran the benchmark suite and query plans.
 - Verified coordinator review, supporter list, and dashboard in the browser at that scale.
-- Removed all synthetic users, areas, supporters, interactions, consent text, export logs, and files afterward.
+- Removed all synthetic users, areas, supporters, interactions, consent text, audit logs, and files afterward.

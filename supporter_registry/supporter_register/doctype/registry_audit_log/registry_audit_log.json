@@ -1,59 +1,55 @@
 {
+ "actions": [],
  "allow_rename": 0,
  "autoname": "hash",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
   "user",
-  "export_type",
-  "export_format",
+  "action",
+  "reference_doctype",
   "filters",
   "row_count",
-  "file",
   "ip",
-  "purpose",
   "timestamp"
  ],
  "fields": [
   {
-   "default": "__user",
    "fieldname": "user",
    "fieldtype": "Link",
    "in_list_view": 1,
    "label": "User",
    "options": "User",
    "read_only": 1,
-   "reqd": 1
+   "reqd": 1,
+   "search_index": 1
   },
   {
-   "fieldname": "export_type",
+   "fieldname": "action",
    "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "Export Type",
+   "label": "Action",
+   "read_only": 1,
    "reqd": 1
   },
   {
-   "fieldname": "export_format",
-   "fieldtype": "Select",
-   "in_list_view": 1,
-   "label": "Export Format",
-   "options": "\nExcel\nPDF",
-   "reqd": 1
+   "fieldname": "reference_doctype",
+   "fieldtype": "Data",
+   "label": "Reference DocType",
+   "read_only": 1
   },
   {
    "fieldname": "filters",
    "fieldtype": "Long Text",
-   "label": "Filters"
+   "label": "Filters",
+   "read_only": 1
   },
   {
    "fieldname": "row_count",
    "fieldtype": "Int",
-   "label": "Row Count"
-  },
-  {
-   "fieldname": "file",
-   "fieldtype": "Data",
-   "label": "File"
+   "in_list_view": 1,
+   "label": "Row Count",
+   "read_only": 1
   },
   {
    "fieldname": "ip",
@@ -62,42 +58,32 @@
    "read_only": 1
   },
   {
-   "fieldname": "purpose",
-   "fieldtype": "Small Text",
-   "label": "Purpose",
-   "reqd": 1
-  },
-  {
    "default": "Now",
    "fieldname": "timestamp",
    "fieldtype": "Datetime",
+   "in_list_view": 1,
    "label": "Timestamp",
    "read_only": 1,
    "search_index": 1
   }
  ],
  "module": "Supporter Register",
- "name": "Export Log",
+ "name": "Registry Audit Log",
  "naming_rule": "Random",
  "permissions": [
   {
-   "create": 1,
+   "delete": 1,
    "read": 1,
    "role": "System Manager"
   },
   {
-   "create": 1,
+   "delete": 1,
    "read": 1,
    "role": "Registry Admin"
-  },
-  {
-   "read": 1,
-   "role": "Campaign Manager"
   }
  ],
- "search_fields": "user,export_type,export_format",
  "sort_field": "timestamp",
  "sort_order": "DESC",
- "title_field": "export_type",
+ "states": [],
  "track_changes": 0
 }

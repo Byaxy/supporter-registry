@@ -81,3 +81,22 @@ def assert_privileged_or_roles(roles: set[str]) -> None:
 	if is_privileged(frappe.session.user):
 		return
 	require_roles(roles)
+
+
+def log_bulk_view(
+	action: str,
+	filters: dict,
+	row_count: int,
+	reference_doctype: str = "Supporter",
+) -> None:
+	frappe.get_doc(
+		{
+			"doctype": "Registry Audit Log",
+			"user": frappe.session.user,
+			"action": action,
+			"reference_doctype": reference_doctype,
+			"filters": frappe.as_json(filters or {}),
+			"row_count": int(row_count or 0),
+			"ip": getattr(frappe.local, "request_ip", None),
+		}
+	).insert(ignore_permissions=True)

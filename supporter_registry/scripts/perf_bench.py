@@ -5,7 +5,7 @@ from pathlib import Path
 
 import frappe
 
-from supporter_registry.api.v1 import dashboards, exports, field, followups, interactions, review, supporters
+from supporter_registry.api.v1 import dashboards, field, followups, interactions, review, supporters
 
 STATE_PATH = Path("/tmp/perf_seed_state.json")
 
@@ -20,13 +20,10 @@ def run(rounds: int = 3) -> dict:
 	areas = state["areas"]
 	coordinator_phone = "+256799000101"
 	analyst_phone = "+256799000102"
-	cm_phone = "+256799000103"
 	agent_phone = "+256799000001"
 	coordinator = frappe.db.get_value("User", {"mobile_no": coordinator_phone}, "name")
 	analyst = frappe.db.get_value("User", {"mobile_no": analyst_phone}, "name")
-	cm = frappe.db.get_value("User", {"mobile_no": cm_phone}, "name")
 	agent = frappe.db.get_value("User", {"mobile_no": agent_phone}, "name")
-	parish = next(row["parish"] for row in areas if row["parish"])
 	sub_county = areas[0]["sub_county"]
 	village = areas[0]["name"]
 	results = {}
@@ -81,17 +78,6 @@ def run(rounds: int = 3) -> dict:
 			page_size=20,
 		),
 		coordinator,
-	)
-	measure(
-		"export_excel_5k",
-		lambda: exports.export_supporters(
-			{
-				"format": "Excel",
-				"purpose": "Perf Benchmark Excel",
-				"area": parish,
-			}
-		),
-		cm,
 	)
 	results["query_plans"] = _query_plans(village)
 	results["seed"] = {

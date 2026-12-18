@@ -76,17 +76,6 @@ def cleanup() -> dict:
 	frappe.db.sql("delete from `tabInteraction` where name like %s", (f"{INTERACTION_PREFIX}%",))
 	frappe.db.sql("delete from `tabSupporter` where name like %s", (f"{SUPPORTER_PREFIX}%",))
 
-	for log in frappe.get_all(
-		"Export Log",
-		filters={"purpose": ["like", "Perf Benchmark%"]},
-		fields=["name", "file"],
-	):
-		if log.file:
-			file_name = frappe.db.get_value("File", {"file_url": log.file}, "name")
-			if file_name:
-				frappe.delete_doc("File", file_name, force=True, ignore_permissions=True)
-		frappe.delete_doc("Export Log", log.name, force=True, ignore_permissions=True)
-
 	users = frappe.get_all("User", filters={"full_name": ["like", f"{PREFIX}%"]}, pluck="name")
 	if users:
 		placeholders = ", ".join(["%s"] * len(users))

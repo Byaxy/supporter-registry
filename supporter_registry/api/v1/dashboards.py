@@ -62,7 +62,13 @@ def trend(weeks: int = 12, area: str | None = None) -> dict:
 		f"""
 		select YEARWEEK(captured_at, 1) as week, count(*) as count
 		from `tabSupporter`
-		where {_and(scope_sql, "`tabSupporter`.`captured_at` >= %s")}
+		where {
+			_and(
+				scope_sql,
+				"`tabSupporter`.`status` in ('Pending Review', 'Verified')",
+				"`tabSupporter`.`captured_at` >= %s",
+			)
+		}
 		group by YEARWEEK(captured_at, 1)
 		order by week asc
 		""",
@@ -163,6 +169,100 @@ def quality(area: str | None = None) -> dict:
 	)[0]
 	row["oldest_unsynced"] = str(row["oldest_unsynced"]) if row["oldest_unsynced"] else None
 	return row
+
+
+@frappe.whitelist(methods=["GET", "POST"])
+def verified_share(
+	area: str | None = None,
+	group_by: str = "area",
+	area_level: str | None = "sub_county",
+) -> dict:
+	user = _dashboard_user()
+	rows, error = _share_rows(
+		user=user,
+		area=area,
+		group_by=group_by,
+		area_level=area_level,
+		numerator="sum(case when `tabSupporter`.`status` = 'Verified' then 1 else 0 end)",
+		allowed_groups={"area", "agent"},
+	)
+	if error:
+		return {"rows": []}
+	return {"rows": rows}
+
+
+@frappe.whitelist(methods=["GET", "POST"])
+def registered_voter_share(
+	area: str | None = None,
+	group_by: str = "area",
+	area_level: str | None = "sub_county",
+) -> dict:
+	user = _dashboard_user()
+	rows, error = _share_rows(
+		user=user,
+		area=area,
+		group_by=group_by,
+		area_level=area_level,
+		numerator="sum(case when `tabSupporter`.`registered_voter` = 'Yes' then 1 else 0 end)",
+		allowed_groups={"area", "polling_station"},
+	)
+	if error:
+		return {"rows": []}
+	return {"rows": rows}
+
+
+@frappe.whitelist(methods=["GET", "POST"])
+def overdue_followups(
+	area: str | None = None,
+	group_by: str = "area",
+	area_level: str | None = "sub_county",
+) -> dict:
+	user = _dashboard_user()
+	if group_by not in {"area", "agent"}:
+		frappe.throw(_("Invalid follow-up grouping."), frappe.ValidationError)
+	if group_by == "area" and area_level and area_level not in AREA_FIELDS:
+		frappe.throw(_("Invalid area level."), frappe.ValidationError)
+
+	scope_sql, params = _scope_sql(user, area, table="s")
+	if scope_sql == "1=0":
+		return {"rows": []}
+
+	if group_by == "agent":
+		group_field = "i.owner"
+		select_field = "i.owner as agent"
+	else:
+		group_field = f"s.`{area_level}`" if area_level else None
+		select_field = f"s.`{area_level}` as area" if area_level else "'All areas' as area"
+
+	group_clause = f"group by {group_field}" if group_field else ""
+	query = f"""
+		select {select_field}, count(*) as count
+		from `tabInteraction` i
+		join `tabSupporter` s on s.name = i.supporter
+		where {
+		_and(
+			scope_sql,
+			"s.status in ('Pending Review', 'Verified')",
+			"i.status = 'Open'",
+			"i.follow_up_due is not null",
+			"i.follow_up_due < %s",
+		)
+	}
+		{group_clause}
+		order by count desc
+	"""
+	rows = frappe.db.sql(query, [*params, now_datetime()], as_dict=True)
+	minimum = _min_aggregate_count()
+	filtered = []
+	for row in rows:
+		if int(row.get("count") or 0) < minimum:
+			continue
+		if group_by == "agent":
+			row["full_name"] = frappe.db.get_value("User", row.agent, "full_name") or row.agent
+		else:
+			row["area_name"] = _area_name(row.get("area"))
+		filtered.append(row)
+	return {"rows": filtered}
 
 
 @frappe.whitelist(methods=["GET", "POST"])
@@ -276,6 +376,88 @@ def _and(*conditions: str) -> str:
 def _suppress_rows(rows: list[dict]) -> list[dict]:
 	minimum = _min_aggregate_count()
 	return [row for row in rows if int(row.get("count") or 0) >= minimum]
+
+
+def _share_rows(
+	*,
+	user: str,
+	area: str | None,
+	group_by: str,
+	area_level: str | None,
+	numerator: str,
+	allowed_groups: set[str],
+) -> tuple[list[dict], bool]:
+	if group_by not in allowed_groups:
+		frappe.throw(_("Invalid grouping."), frappe.ValidationError)
+	if group_by == "area" and area_level and area_level not in AREA_FIELDS:
+		frappe.throw(_("Invalid area level."), frappe.ValidationError)
+
+	scope_sql, params = _scope_sql(user, area)
+	if scope_sql == "1=0":
+		return [], True
+
+	if group_by == "area":
+		group_field = f"`tabSupporter`.`{area_level}`" if area_level else None
+		select_field = f"`tabSupporter`.`{area_level}` as area" if area_level else "'All areas' as area"
+	elif group_by == "polling_station":
+		group_field = "`tabSupporter`.`polling_station`"
+		select_field = "`tabSupporter`.`polling_station` as polling_station"
+	else:
+		group_field = "`tabSupporter`.`captured_by`"
+		select_field = "`tabSupporter`.`captured_by` as agent"
+
+	group_clause = f"group by {group_field}" if group_field else ""
+	rows = frappe.db.sql(
+		f"""
+		select {select_field}, count(*) as total, {numerator} as matched
+		from `tabSupporter`
+		where {
+			_and(
+				scope_sql,
+				"`tabSupporter`.`status` in ('Pending Review', 'Verified')",
+			)
+		}
+		{group_clause}
+		order by total desc
+		""",
+		params,
+		as_dict=True,
+	)
+	minimum = _min_aggregate_count()
+	out = []
+	for row in rows:
+		total = int(row.get("total") or 0)
+		if total < minimum:
+			continue
+		matched = int(row.get("matched") or 0)
+		entry = {
+			"total": total,
+			"matched": matched,
+			"percent": round((matched / total) * 100, 2) if total else None,
+		}
+		if group_by == "area":
+			entry["area"] = row.get("area")
+			entry["area_name"] = _area_name(row.get("area"))
+		elif group_by == "polling_station":
+			entry["polling_station"] = row.get("polling_station")
+			entry["station_name"] = _station_name(row.get("polling_station"))
+		else:
+			entry["agent"] = row.get("agent")
+			entry["full_name"] = frappe.db.get_value("User", row.agent, "full_name") or row.agent
+		out.append(entry)
+	return out, False
+
+
+def _area_name(area: str | None) -> str | None:
+	if not area:
+		return None
+	return frappe.db.get_value("Admin Area", area, "area_name") or area
+
+
+def _station_name(station: str | None) -> str | None:
+	if not station:
+		return None
+	return frappe.db.get_value("Polling Station", station, "station_name") or station
 
 
 def _min_aggregate_count() -> int:

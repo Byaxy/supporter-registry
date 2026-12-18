@@ -1,6 +1,6 @@
 # UAT Checklist
 
-Status: not executed. Requires real agents, target phones, legal sign-off, and an approved test area.
+Status: not executed. Requires real agents, target phones, and an approved test area.
 
 ## Access
 
@@ -8,9 +8,10 @@ Status: not executed. Requires real agents, target phones, legal sign-off, and a
 - [ ] First-login password change works.
 - [ ] Agent sees only assigned villages.
 - [ ] Coordinator sees assigned area.
-- [ ] Principal sees dashboards only.
+- [ ] Principal browses supporters read-only in assigned scope, plus dashboards and agents.
 - [ ] Analyst sees aggregates only.
-- [ ] Unauthorised role cannot open exports or anonymisation.
+- [ ] Unauthorised role cannot open anonymisation or review actions.
+- [ ] Self-service password reset is unavailable; administrator reset works.
 
 ## Capture
 
@@ -19,6 +20,7 @@ Status: not executed. Requires real agents, target phones, legal sign-off, and a
 - [ ] Duplicate phone returns the existing record.
 - [ ] Fuzzy duplicate appears in the review queue.
 - [ ] Paper capture is recorded.
+- [ ] Agent cannot change phone or consent fields through update.
 - [ ] No data is retained in browser storage after reload.
 
 ## Review
@@ -29,15 +31,12 @@ Status: not executed. Requires real agents, target phones, legal sign-off, and a
 - [ ] Withdrawal hides the record.
 - [ ] Anonymisation clears identity data and keeps aggregate fields.
 
-## Dashboards and exports
+## Dashboards and audit
 
-- [ ] Summary, trend, mix, coverage, quality, and activity match source queries.
+- [ ] Summary, trend, verified share, registered-voter share, breakdown, overdue follow-ups, coverage, quality, and activity match source queries.
 - [ ] Small groups are suppressed.
-- [ ] Excel export works.
-- [ ] PDF export works.
-- [ ] Export purpose is required.
-- [ ] Export history records every export.
-- [ ] Unauthorised export is blocked.
+- [ ] Bulk supporter list and review reads appear in Registry Audit Log.
+- [ ] Phone updates by Registry Admin are audit logged.
 
 ## Devices and network
 

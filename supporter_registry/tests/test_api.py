@@ -19,6 +19,7 @@ class TestApi(Plan4TestBase):
 		self.assertIn("Field Agent", data["roles"])
 		self.assertEqual(data["consent_text"]["name"], self.consent.name)
 		self.assertTrue(data["assignments"])
+		self.assertNotIn("can_export", data)
 
 	def test_scoped_areas_tree(self):
 		agent = self.create_agent(role="Field Agent")
@@ -51,6 +52,7 @@ class TestApi(Plan4TestBase):
 	def test_list_get_and_search(self):
 		agent = self.create_agent(role="Field Agent")
 		self.assign_area(agent["user"], self.hierarchy["village"].name)
+		baseline_logs = frappe.db.count("Registry Audit Log")
 
 		with self.set_user(agent["user"]):
 			created = supporters.create(self.write_payload("0700000309"))
@@ -59,6 +61,77 @@ class TestApi(Plan4TestBase):
 
 		self.assertTrue(any(row["name"] == created["doc"]["name"] for row in listed["rows"]))
 		self.assertEqual(detail["doc"]["name"], created["doc"]["name"])
+		self.assertEqual(frappe.db.count("Registry Audit Log"), baseline_logs + 1)
+		log = frappe.get_last_doc("Registry Audit Log")
+		self.assertEqual(log.action, "Supporter List")
+		self.assertEqual(log.row_count, len(listed["rows"]))
+
+	def test_create_ignores_server_owned_fields(self):
+		agent = self.create_agent(role="Field Agent")
+		self.assign_area(agent["user"], self.hierarchy["village"].name)
+		payload = frappe.as_json(
+			{
+				"client_uuid": frappe.generate_hash(length=32),
+				"data": {
+					**frappe.parse_json(self.write_payload("0700000313"))["data"],
+					"captured_by": "Administrator",
+					"captured_at": "2020-01-01 00:00:00",
+					"status": "Verified",
+					"verified_by": "Administrator",
+					"verification_note": "Spoofed",
+				},
+			}
+		)
+
+		with self.set_user(agent["user"]):
+			result = supporters.create(payload)
+
+		doc = frappe.get_doc("Supporter", result["doc"]["name"])
+		self.assertEqual(doc.captured_by, agent["user"])
+		self.assertNotEqual(str(doc.captured_at), "2020-01-01 00:00:00")
+		self.assertEqual(doc.status, "Pending Review")
+		self.assertIsNone(doc.verified_by)
+		self.assertIsNone(doc.verification_note)
+
+	def test_agent_cannot_change_phone_or_consent_fields(self):
+		agent = self.create_agent(role="Field Agent")
+		self.assign_area(agent["user"], self.hierarchy["village"].name)
+
+		with self.set_user(agent["user"]):
+			created = supporters.create(self.write_payload("0700000314"))
+			with self.assertRaises(frappe.PermissionError):
+				supporters.update(
+					created["doc"]["name"],
+					frappe.as_json({"data": {"phone": "0700000315"}}),
+				)
+			with self.assertRaises(frappe.PermissionError):
+				supporters.update(
+					created["doc"]["name"],
+					frappe.as_json({"data": {"consent_given": 0}}),
+				)
+
+		doc = frappe.get_doc("Supporter", created["doc"]["name"])
+		self.assertEqual(doc.phone, "+256700000314")
+		self.assertEqual(doc.consent_given, 1)
+
+	def test_admin_phone_update_is_audited(self):
+		admin_agent = self.create_agent(role="Registry Admin")
+		created = self.make_supporter("0700000316")
+
+		with self.set_user(admin_agent["user"]):
+			supporters.update(
+				created,
+				frappe.as_json({"data": {"phone": "0700000317"}}),
+			)
+
+		doc = frappe.get_doc("Supporter", created)
+		self.assertEqual(doc.phone, "+256700000317")
+		comments = frappe.get_all(
+			"Comment",
+			filters={"reference_doctype": "Supporter", "reference_name": created},
+			pluck="content",
+		)
+		self.assertTrue(any("Phone changed from" in (comment or "") for comment in comments))
 
 	def test_area_coordinator_can_create(self):
 		coordinator = self.create_agent(role="Area Coordinator")

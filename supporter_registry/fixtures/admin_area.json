@@ -1,0 +1,4452 @@
+[
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA",
+  "code": "NAKA",
+  "area_name": "Nakasongola",
+  "parent_admin_area": null,
+  "unit_type": "District",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-CO-NAKASONGOLA",
+  "code": "NAKA-CO-NAKASONGOLA",
+  "area_name": "Nakasongola County",
+  "parent_admin_area": "NAKA",
+  "unit_type": "County",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE",
+  "code": "NAKA-SC-KAKOOGE",
+  "area_name": "Kakooge",
+  "parent_admin_area": "NAKA-CO-NAKASONGOLA",
+  "unit_type": "Sub-county",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYABUTAIKA",
+  "code": "NAKA-SC-KAKOOGE-P-KYABUTAIKA",
+  "area_name": "Kyabutaika",
+  "parent_admin_area": "NAKA-SC-KAKOOGE",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "code": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "area_name": "Kyambogo",
+  "parent_admin_area": "NAKA-SC-KAKOOGE",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "code": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "area_name": "Kyeyindula",
+  "parent_admin_area": "NAKA-SC-KAKOOGE",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYANKONWA",
+  "code": "NAKA-SC-KAKOOGE-P-KYANKONWA",
+  "area_name": "Kyankonwa",
+  "parent_admin_area": "NAKA-SC-KAKOOGE",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-BAMUSUUTA",
+  "code": "NAKA-SC-KAKOOGE-P-BAMUSUUTA",
+  "area_name": "Bamusuuta",
+  "parent_admin_area": "NAKA-SC-KAKOOGE",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI",
+  "code": "NAKA-SC-KALUNGI",
+  "area_name": "Kalungi",
+  "parent_admin_area": "NAKA-CO-NAKASONGOLA",
+  "unit_type": "Sub-county",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-IRIMA",
+  "code": "NAKA-SC-KALUNGI-P-IRIMA",
+  "area_name": "Irima",
+  "parent_admin_area": "NAKA-SC-KALUNGI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "code": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "area_name": "Wanzogi",
+  "parent_admin_area": "NAKA-SC-KALUNGI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-NAMUNGOLO",
+  "code": "NAKA-SC-KALUNGI-P-NAMUNGOLO",
+  "area_name": "Namungolo",
+  "parent_admin_area": "NAKA-SC-KALUNGI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE",
+  "code": "NAKA-TC-KAKOOGE",
+  "area_name": "Kakooge Town Council",
+  "parent_admin_area": "NAKA-CO-NAKASONGOLA",
+  "unit_type": "Town Council",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD",
+  "code": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD",
+  "area_name": "Kakooge Central Ward",
+  "parent_admin_area": "NAKA-TC-KAKOOGE",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KABAALE-WARD",
+  "code": "NAKA-TC-KAKOOGE-P-KABAALE-WARD",
+  "area_name": "Kabaale Ward",
+  "parent_admin_area": "NAKA-TC-KAKOOGE",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD",
+  "code": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD",
+  "area_name": "Kakooge North Ward",
+  "parent_admin_area": "NAKA-TC-KAKOOGE",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD",
+  "code": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD",
+  "area_name": "Kibira Ward",
+  "parent_admin_area": "NAKA-TC-KAKOOGE",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI",
+  "code": "NAKA-TC-MAYIRIKITI",
+  "area_name": "Mayirikiti Town Council",
+  "parent_admin_area": "NAKA-CO-NAKASONGOLA",
+  "unit_type": "Town Council",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD",
+  "code": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD",
+  "area_name": "Central Ward",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD",
+  "code": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD",
+  "area_name": "Kabazi Ward",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD",
+  "code": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD",
+  "area_name": "Kiswerwa Ward",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD",
+  "code": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD",
+  "area_name": "Kayisolo Ward",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI",
+  "code": "NAKA-SC-WABINYONYI",
+  "area_name": "Wabinyonyi",
+  "parent_admin_area": "NAKA-CO-NAKASONGOLA",
+  "unit_type": "Sub-county",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KYAMUYINGO",
+  "code": "NAKA-SC-WABINYONYI-P-KYAMUYINGO",
+  "area_name": "Kyamuyingo",
+  "parent_admin_area": "NAKA-SC-WABINYONYI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KIWONGOIRE",
+  "code": "NAKA-SC-WABINYONYI-P-KIWONGOIRE",
+  "area_name": "Kiwongoire",
+  "parent_admin_area": "NAKA-SC-WABINYONYI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SASIIRA",
+  "code": "NAKA-SC-WABINYONYI-P-SASIIRA",
+  "area_name": "Sasiira",
+  "parent_admin_area": "NAKA-SC-WABINYONYI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "code": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "area_name": "Wampiti",
+  "parent_admin_area": "NAKA-SC-WABINYONYI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KAGERI",
+  "code": "NAKA-SC-WABINYONYI-P-KAGERI",
+  "area_name": "Kageri",
+  "parent_admin_area": "NAKA-SC-WABINYONYI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WABIGALO",
+  "code": "NAKA-SC-WABINYONYI-P-WABIGALO",
+  "area_name": "Wabigalo",
+  "parent_admin_area": "NAKA-SC-WABINYONYI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KAMUNIINA",
+  "code": "NAKA-SC-WABINYONYI-P-KAMUNIINA",
+  "area_name": "Kamuniina",
+  "parent_admin_area": "NAKA-SC-WABINYONYI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SIKYE",
+  "code": "NAKA-SC-WABINYONYI-P-SIKYE",
+  "area_name": "Sikye",
+  "parent_admin_area": "NAKA-SC-WABINYONYI",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA",
+  "code": "NAKA-TC-NAKASONGOLA",
+  "area_name": "Nakasongola Town Council",
+  "parent_admin_area": "NAKA-CO-NAKASONGOLA",
+  "unit_type": "Town Council",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "area_name": "Nakasongola East Ward",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD",
+  "area_name": "Nakasongola Central Ward",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD",
+  "area_name": "Nakasongola West Ward",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO",
+  "code": "NAKA-SC-KALONGO",
+  "area_name": "Kalongo",
+  "parent_admin_area": "NAKA-CO-NAKASONGOLA",
+  "unit_type": "Sub-county",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-BAMUGOLODDE",
+  "code": "NAKA-SC-KALONGO-P-BAMUGOLODDE",
+  "area_name": "Bamugolodde",
+  "parent_admin_area": "NAKA-SC-KALONGO",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "code": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "area_name": "Kisweera-Mayinda",
+  "parent_admin_area": "NAKA-SC-KALONGO",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KIWAMBYA",
+  "code": "NAKA-SC-KALONGO-P-KIWAMBYA",
+  "area_name": "Kiwambya",
+  "parent_admin_area": "NAKA-SC-KALONGO",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KAMIRAMPANGO",
+  "code": "NAKA-SC-KALONGO-P-KAMIRAMPANGO",
+  "area_name": "Kamirampango",
+  "parent_admin_area": "NAKA-SC-KALONGO",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KIGEJJO",
+  "code": "NAKA-SC-KALONGO-P-KIGEJJO",
+  "area_name": "Kigejjo",
+  "parent_admin_area": "NAKA-SC-KALONGO",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KISUUMA",
+  "code": "NAKA-SC-KALONGO-P-KISUUMA",
+  "area_name": "Kisuuma",
+  "parent_admin_area": "NAKA-SC-KALONGO",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO",
+  "code": "NAKA-TC-KATUUGO",
+  "area_name": "Katuugo Town Council",
+  "parent_admin_area": "NAKA-CO-NAKASONGOLA",
+  "unit_type": "Town Council",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD",
+  "area_name": "Katuugo South Ward",
+  "parent_admin_area": "NAKA-TC-KATUUGO",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD",
+  "area_name": "Katuugo Central Ward",
+  "parent_admin_area": "NAKA-TC-KATUUGO",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD",
+  "area_name": "Katuugo North Ward",
+  "parent_admin_area": "NAKA-TC-KATUUGO",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "code": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "area_name": "Kiralamba Ward",
+  "parent_admin_area": "NAKA-TC-KATUUGO",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA",
+  "code": "NAKA-TC-KAZWAMA",
+  "area_name": "Kazwama Town Council",
+  "parent_admin_area": "NAKA-CO-NAKASONGOLA",
+  "unit_type": "Town Council",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD",
+  "code": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD",
+  "area_name": "Central Ward",
+  "parent_admin_area": "NAKA-TC-KAZWAMA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "code": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "area_name": "North Ward",
+  "parent_admin_area": "NAKA-TC-KAZWAMA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-WEST-WARD",
+  "code": "NAKA-TC-KAZWAMA-P-WEST-WARD",
+  "area_name": "West Ward",
+  "parent_admin_area": "NAKA-TC-KAZWAMA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "code": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "area_name": "East Ward",
+  "parent_admin_area": "NAKA-TC-KAZWAMA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-CO-BUDYEBO",
+  "code": "NAKA-CO-BUDYEBO",
+  "area_name": "Budyebo County",
+  "parent_admin_area": "NAKA",
+  "unit_type": "County",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA",
+  "code": "NAKA-TC-MIGEERA",
+  "area_name": "Migeera Town Council",
+  "parent_admin_area": "NAKA-CO-BUDYEBO",
+  "unit_type": "Town Council",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD",
+  "area_name": "Migeera Central Ward",
+  "parent_admin_area": "NAKA-TC-MIGEERA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD",
+  "area_name": "Migeera North Ward",
+  "parent_admin_area": "NAKA-TC-MIGEERA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD",
+  "area_name": "Migeera West Ward",
+  "parent_admin_area": "NAKA-TC-MIGEERA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD",
+  "area_name": "Migeera East Ward",
+  "parent_admin_area": "NAKA-TC-MIGEERA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA",
+  "code": "NAKA-SC-LWAMPANGA",
+  "area_name": "Lwampanga",
+  "parent_admin_area": "NAKA-CO-BUDYEBO",
+  "unit_type": "Sub-county",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KISAALIZI",
+  "code": "NAKA-SC-LWAMPANGA-P-KISAALIZI",
+  "area_name": "Kisaalizi",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "code": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "area_name": "Wajjala",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIKOIRO",
+  "code": "NAKA-SC-LWAMPANGA-P-KIKOIRO",
+  "area_name": "Kikoiro",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "code": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "area_name": "Kiwembi",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA",
+  "code": "NAKA-SC-NABISWERA",
+  "area_name": "Nabiswera",
+  "parent_admin_area": "NAKA-CO-BUDYEBO",
+  "unit_type": "Sub-county",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "code": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "area_name": "Kalengedde",
+  "parent_admin_area": "NAKA-SC-NABISWERA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "code": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "area_name": "Kyangogolo",
+  "parent_admin_area": "NAKA-SC-NABISWERA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "code": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "area_name": "Kyamukonda",
+  "parent_admin_area": "NAKA-SC-NABISWERA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-MULONZI",
+  "code": "NAKA-SC-NABISWERA-P-MULONZI",
+  "area_name": "Mulonzi",
+  "parent_admin_area": "NAKA-SC-NABISWERA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KATUBBA",
+  "code": "NAKA-SC-NABISWERA-P-KATUBBA",
+  "area_name": "Katubba",
+  "parent_admin_area": "NAKA-SC-NABISWERA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "code": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "area_name": "Namaasa",
+  "parent_admin_area": "NAKA-SC-NABISWERA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA",
+  "code": "NAKA-TC-LWAMPANGA",
+  "area_name": "Lwampanga Town Council",
+  "parent_admin_area": "NAKA-CO-BUDYEBO",
+  "unit_type": "Town Council",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD",
+  "code": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD",
+  "area_name": "Mbaari Ward",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD",
+  "code": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD",
+  "area_name": "Muwunami Ward",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD",
+  "code": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD",
+  "area_name": "Lwampanga Ward",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD",
+  "code": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD",
+  "area_name": "Zengebe Ward",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA",
+  "code": "NAKA-SC-LWABIYATA",
+  "area_name": "Lwabiyata",
+  "parent_admin_area": "NAKA-CO-BUDYEBO",
+  "unit_type": "Sub-county",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KANSIIRA",
+  "code": "NAKA-SC-LWABIYATA-P-KANSIIRA",
+  "area_name": "Kansiira",
+  "parent_admin_area": "NAKA-SC-LWABIYATA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NAMIIKA",
+  "code": "NAKA-SC-LWABIYATA-P-NAMIIKA",
+  "area_name": "Namiika",
+  "parent_admin_area": "NAKA-SC-LWABIYATA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "code": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "area_name": "Nalukonge",
+  "parent_admin_area": "NAKA-SC-LWABIYATA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KIKOOGE",
+  "code": "NAKA-SC-LWABIYATA-P-KIKOOGE",
+  "area_name": "Kikooge",
+  "parent_admin_area": "NAKA-SC-LWABIYATA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NAKAYONZA",
+  "code": "NAKA-SC-LWABIYATA-P-NAKAYONZA",
+  "area_name": "Nakayonza",
+  "parent_admin_area": "NAKA-SC-LWABIYATA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA",
+  "code": "NAKA-SC-NAKITOMA",
+  "area_name": "Nakitoma",
+  "parent_admin_area": "NAKA-CO-BUDYEBO",
+  "unit_type": "Sub-county",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-KASOZI",
+  "code": "NAKA-SC-NAKITOMA-P-KASOZI",
+  "area_name": "Kasozi",
+  "parent_admin_area": "NAKA-SC-NAKITOMA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "code": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "area_name": "Kigweri",
+  "parent_admin_area": "NAKA-SC-NAKITOMA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "code": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "area_name": "Bujjabe",
+  "parent_admin_area": "NAKA-SC-NAKITOMA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-NJERU",
+  "code": "NAKA-SC-NAKITOMA-P-NJERU",
+  "area_name": "Njeru",
+  "parent_admin_area": "NAKA-SC-NAKITOMA",
+  "unit_type": "Parish",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYABUTAIKA-V07-KYAMPISI",
+  "code": "NAKA-SC-KAKOOGE-P-KYABUTAIKA-V07-KYAMPISI",
+  "area_name": "Kyampisi",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYABUTAIKA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYABUTAIKA-V08-KYANAKA",
+  "code": "NAKA-SC-KAKOOGE-P-KYABUTAIKA-V08-KYANAKA",
+  "area_name": "Kyanaka",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYABUTAIKA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYABUTAIKA-V09-SEETA-KIRANGA",
+  "code": "NAKA-SC-KAKOOGE-P-KYABUTAIKA-V09-SEETA-KIRANGA",
+  "area_name": "Seeta/Kiranga",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYABUTAIKA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYABUTAIKA-V10-WABINYIRA",
+  "code": "NAKA-SC-KAKOOGE-P-KYABUTAIKA-V10-WABINYIRA",
+  "area_name": "Wabinyira",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYABUTAIKA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYABUTAIKA-V12-WAKASIMBA",
+  "code": "NAKA-SC-KAKOOGE-P-KYABUTAIKA-V12-WAKASIMBA",
+  "area_name": "Wakasimba",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYABUTAIKA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V01-BATUUSA",
+  "code": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V01-BATUUSA",
+  "area_name": "Batuusa",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V02-BUSEEBWE",
+  "code": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V02-BUSEEBWE",
+  "area_name": "Buseebwe",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V03-BUVUMA",
+  "code": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V03-BUVUMA",
+  "area_name": "Buvuma",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V04-KABUSINDE",
+  "code": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V04-KABUSINDE",
+  "area_name": "Kabusinde",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V05-KAMUWANULA",
+  "code": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V05-KAMUWANULA",
+  "area_name": "Kamuwanula",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V06-KASAMBYA",
+  "code": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V06-KASAMBYA",
+  "area_name": "Kasambya",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V07-KYAMBOGO",
+  "code": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V07-KYAMBOGO",
+  "area_name": "Kyambogo",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V08-KYANCWENDE",
+  "code": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V08-KYANCWENDE",
+  "area_name": "Kyancwende",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V09-KYANIKA",
+  "code": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V09-KYANIKA",
+  "area_name": "Kyanika",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V10-LWANJUKI",
+  "code": "NAKA-SC-KAKOOGE-P-KYAMBOGO-V10-LWANJUKI",
+  "area_name": "Lwanjuki",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V01-BUDDU",
+  "code": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V01-BUDDU",
+  "area_name": "Buddu",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V02-BUKABI",
+  "code": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V02-BUKABI",
+  "area_name": "Bukabi",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V03-BULAMAGO",
+  "code": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V03-BULAMAGO",
+  "area_name": "Bulamago",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V04-BUSOLOSOLO",
+  "code": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V04-BUSOLOSOLO",
+  "area_name": "Busolosolo",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V06-KITWE",
+  "code": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V06-KITWE",
+  "area_name": "Kitwe",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V08-KYEBONGOLE",
+  "code": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V08-KYEBONGOLE",
+  "area_name": "Kyebongole",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V09-KYEYINDULA",
+  "code": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V09-KYEYINDULA",
+  "area_name": "Kyeyindula",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V10-LWANJUKI",
+  "code": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V10-LWANJUKI",
+  "area_name": "Lwanjuki",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V11-NTUUTI",
+  "code": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V11-NTUUTI",
+  "area_name": "Ntuuti",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V12-KITANGALA",
+  "code": "NAKA-SC-KAKOOGE-P-KYEYINDULA-V12-KITANGALA",
+  "area_name": "Kitangala",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYANKONWA-V01-KABAKAZI",
+  "code": "NAKA-SC-KAKOOGE-P-KYANKONWA-V01-KABAKAZI",
+  "area_name": "Kabakazi",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYANKONWA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYANKONWA-V04-KYALWEZA",
+  "code": "NAKA-SC-KAKOOGE-P-KYANKONWA-V04-KYALWEZA",
+  "area_name": "Kyalweza",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYANKONWA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYANKONWA-V05-KYANDYAGA",
+  "code": "NAKA-SC-KAKOOGE-P-KYANKONWA-V05-KYANDYAGA",
+  "area_name": "Kyandyaga",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYANKONWA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYANKONWA-V07-NONGO-NAKAKONO",
+  "code": "NAKA-SC-KAKOOGE-P-KYANKONWA-V07-NONGO-NAKAKONO",
+  "area_name": "Nongo/Nakakono",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYANKONWA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-KYANKONWA-V08-WABIKONKOME",
+  "code": "NAKA-SC-KAKOOGE-P-KYANKONWA-V08-WABIKONKOME",
+  "area_name": "Wabikonkome",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-KYANKONWA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-BAMUSUUTA-V03-KITANDA",
+  "code": "NAKA-SC-KAKOOGE-P-BAMUSUUTA-V03-KITANDA",
+  "area_name": "Kitanda",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-BAMUSUUTA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-BAMUSUUTA-V05-KINONI",
+  "code": "NAKA-SC-KAKOOGE-P-BAMUSUUTA-V05-KINONI",
+  "area_name": "Kinoni",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-BAMUSUUTA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KAKOOGE-P-BAMUSUUTA-V06-KYAKIDULA",
+  "code": "NAKA-SC-KAKOOGE-P-BAMUSUUTA-V06-KYAKIDULA",
+  "area_name": "Kyakidula",
+  "parent_admin_area": "NAKA-SC-KAKOOGE-P-BAMUSUUTA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-IRIMA-V01-IRIMA",
+  "code": "NAKA-SC-KALUNGI-P-IRIMA-V01-IRIMA",
+  "area_name": "Irima",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-IRIMA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-IRIMA-V02-JUNDA",
+  "code": "NAKA-SC-KALUNGI-P-IRIMA-V02-JUNDA",
+  "area_name": "Junda",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-IRIMA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-IRIMA-V03-KIIGAZI",
+  "code": "NAKA-SC-KALUNGI-P-IRIMA-V03-KIIGAZI",
+  "area_name": "Kiigazi",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-IRIMA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-IRIMA-V04-KINAMWANGA",
+  "code": "NAKA-SC-KALUNGI-P-IRIMA-V04-KINAMWANGA",
+  "area_name": "Kinamwanga",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-IRIMA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-IRIMA-V05-KYALUSAKA",
+  "code": "NAKA-SC-KALUNGI-P-IRIMA-V05-KYALUSAKA",
+  "area_name": "Kyalusaka",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-IRIMA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-IRIMA-V06-NDAIGA",
+  "code": "NAKA-SC-KALUNGI-P-IRIMA-V06-NDAIGA",
+  "area_name": "Ndaiga",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-IRIMA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-WANZOGI-V02-KABBANDI",
+  "code": "NAKA-SC-KALUNGI-P-WANZOGI-V02-KABBANDI",
+  "area_name": "Kabbandi",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-WANZOGI-V03-KALUNGI",
+  "code": "NAKA-SC-KALUNGI-P-WANZOGI-V03-KALUNGI",
+  "area_name": "Kalungi",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-WANZOGI-V04-KANYONYI",
+  "code": "NAKA-SC-KALUNGI-P-WANZOGI-V04-KANYONYI",
+  "area_name": "Kanyonyi",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-WANZOGI-V06-KAWONDWE",
+  "code": "NAKA-SC-KALUNGI-P-WANZOGI-V06-KAWONDWE",
+  "area_name": "Kawondwe",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-WANZOGI-V07-WANZOGI",
+  "code": "NAKA-SC-KALUNGI-P-WANZOGI-V07-WANZOGI",
+  "area_name": "Wanzogi",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-WANZOGI-V08-RUKOOGE",
+  "code": "NAKA-SC-KALUNGI-P-WANZOGI-V08-RUKOOGE",
+  "area_name": "Rukooge",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-WANZOGI-V09-HINGA",
+  "code": "NAKA-SC-KALUNGI-P-WANZOGI-V09-HINGA",
+  "area_name": "Hinga",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-NAMUNGOLO-V01-BAGAMBIRA",
+  "code": "NAKA-SC-KALUNGI-P-NAMUNGOLO-V01-BAGAMBIRA",
+  "area_name": "Bagambira",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-NAMUNGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-NAMUNGOLO-V02-LUTENGO",
+  "code": "NAKA-SC-KALUNGI-P-NAMUNGOLO-V02-LUTENGO",
+  "area_name": "Lutengo",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-NAMUNGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-NAMUNGOLO-V03-NAKATAKA",
+  "code": "NAKA-SC-KALUNGI-P-NAMUNGOLO-V03-NAKATAKA",
+  "area_name": "Nakataka",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-NAMUNGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALUNGI-P-NAMUNGOLO-V04-NAMUNGOLO",
+  "code": "NAKA-SC-KALUNGI-P-NAMUNGOLO-V04-NAMUNGOLO",
+  "area_name": "Namungolo",
+  "parent_admin_area": "NAKA-SC-KALUNGI-P-NAMUNGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD-V01-KALINA",
+  "code": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD-V01-KALINA",
+  "area_name": "Kalina",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD-V02-KATALE",
+  "code": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD-V02-KATALE",
+  "area_name": "Katale",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD-V08-NAMUNKANGA",
+  "code": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD-V08-NAMUNKANGA",
+  "area_name": "Namunkanga",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD-V09-NAMUNSAALA",
+  "code": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD-V09-NAMUNSAALA",
+  "area_name": "Namunsaala",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KABAALE-WARD-V01-KABAALE-KLEZIA",
+  "code": "NAKA-TC-KAKOOGE-P-KABAALE-WARD-V01-KABAALE-KLEZIA",
+  "area_name": "Kabaale Klezia",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KABAALE-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KABAALE-WARD-V02-KABAALE-MIVULE",
+  "code": "NAKA-TC-KAKOOGE-P-KABAALE-WARD-V02-KABAALE-MIVULE",
+  "area_name": "Kabaale Mivule",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KABAALE-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KABAALE-WARD-V03-KAZZI",
+  "code": "NAKA-TC-KAKOOGE-P-KABAALE-WARD-V03-KAZZI",
+  "area_name": "Kazzi",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KABAALE-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KABAALE-WARD-V05-KYAMASANDA",
+  "code": "NAKA-TC-KAKOOGE-P-KABAALE-WARD-V05-KYAMASANDA",
+  "area_name": "Kyamasanda",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KABAALE-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KABAALE-WARD-V06-MULUNGI-OMU",
+  "code": "NAKA-TC-KAKOOGE-P-KABAALE-WARD-V06-MULUNGI-OMU",
+  "area_name": "Mulungi Omu",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KABAALE-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD-V01-HAJI-YASI",
+  "code": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD-V01-HAJI-YASI",
+  "area_name": "Haji Yasi",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD-V02-KASUUGE",
+  "code": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD-V02-KASUUGE",
+  "area_name": "Kasuuge",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD-V03-KIKADDE",
+  "code": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD-V03-KIKADDE",
+  "area_name": "Kikadde",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD-V04-KIROWOOZA",
+  "code": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD-V04-KIROWOOZA",
+  "area_name": "Kirowooza",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD-V07-NAKASEETA",
+  "code": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD-V07-NAKASEETA",
+  "area_name": "Nakaseeta",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD-V01-MBAALE",
+  "code": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD-V01-MBAALE",
+  "area_name": "Mbaale",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD-V03-KAMUKAMU",
+  "code": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD-V03-KAMUKAMU",
+  "area_name": "Kamukamu",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD-V05-KIBIRA",
+  "code": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD-V05-KIBIRA",
+  "area_name": "Kibira",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD-V06-KYABUTAYIKA",
+  "code": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD-V06-KYABUTAYIKA",
+  "area_name": "Kyabutayika",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD-V08-KYANSIMBI",
+  "code": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD-V08-KYANSIMBI",
+  "area_name": "Kyansimbi",
+  "parent_admin_area": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD-V01-KAMUKARANGA",
+  "code": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD-V01-KAMUKARANGA",
+  "area_name": "Kamukaranga",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD-V02-KISOZI",
+  "code": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD-V02-KISOZI",
+  "area_name": "Kisozi",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD-V03-LUBAARI",
+  "code": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD-V03-LUBAARI",
+  "area_name": "Lubaari",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD-V04-NAKATARAGI",
+  "code": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD-V04-NAKATARAGI",
+  "area_name": "Nakataragi",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD-V02-KIJJABWANGU",
+  "code": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD-V02-KIJJABWANGU",
+  "area_name": "Kijjabwangu",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD-V03-KYABUKOKOLA",
+  "code": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD-V03-KYABUKOKOLA",
+  "area_name": "Kyabukokola",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD-V04-NALUGULE",
+  "code": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD-V04-NALUGULE",
+  "area_name": "Nalugule",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD-V01-KIBOJJANA",
+  "code": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD-V01-KIBOJJANA",
+  "area_name": "Kibojjana",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD-V02-KALUKYAYA",
+  "code": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD-V02-KALUKYAYA",
+  "area_name": "Kalukyaya",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD-V03-KAMBU",
+  "code": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD-V03-KAMBU",
+  "area_name": "Kambu",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD-V01-KACHOOLI",
+  "code": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD-V01-KACHOOLI",
+  "area_name": "Kachooli",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD-V03-MASAKA",
+  "code": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD-V03-MASAKA",
+  "area_name": "Masaka",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD-V04-NAMUNDIRI",
+  "code": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD-V04-NAMUNDIRI",
+  "area_name": "Namundiri",
+  "parent_admin_area": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KYAMUYINGO-V01-ISEGERO",
+  "code": "NAKA-SC-WABINYONYI-P-KYAMUYINGO-V01-ISEGERO",
+  "area_name": "Isegero",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KYAMUYINGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KYAMUYINGO-V02-KABUYE",
+  "code": "NAKA-SC-WABINYONYI-P-KYAMUYINGO-V02-KABUYE",
+  "area_name": "Kabuye",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KYAMUYINGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KYAMUYINGO-V03-KIKANGULLA",
+  "code": "NAKA-SC-WABINYONYI-P-KYAMUYINGO-V03-KIKANGULLA",
+  "area_name": "Kikangulla",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KYAMUYINGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KYAMUYINGO-V04-KYABAGANGA",
+  "code": "NAKA-SC-WABINYONYI-P-KYAMUYINGO-V04-KYABAGANGA",
+  "area_name": "Kyabaganga",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KYAMUYINGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KYAMUYINGO-V05-KYAMUYINGO",
+  "code": "NAKA-SC-WABINYONYI-P-KYAMUYINGO-V05-KYAMUYINGO",
+  "area_name": "Kyamuyingo",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KYAMUYINGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KIWONGOIRE-V01-KAKONDI",
+  "code": "NAKA-SC-WABINYONYI-P-KIWONGOIRE-V01-KAKONDI",
+  "area_name": "Kakondi",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KIWONGOIRE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KIWONGOIRE-V02-KIREMBO",
+  "code": "NAKA-SC-WABINYONYI-P-KIWONGOIRE-V02-KIREMBO",
+  "area_name": "Kirembo",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KIWONGOIRE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KIWONGOIRE-V03-KIWONGOIRE",
+  "code": "NAKA-SC-WABINYONYI-P-KIWONGOIRE-V03-KIWONGOIRE",
+  "area_name": "Kiwongoire",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KIWONGOIRE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KIWONGOIRE-V08-NSUGGA",
+  "code": "NAKA-SC-WABINYONYI-P-KIWONGOIRE-V08-NSUGGA",
+  "area_name": "Nsugga",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KIWONGOIRE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KIWONGOIRE-V11-WABULIME",
+  "code": "NAKA-SC-WABINYONYI-P-KIWONGOIRE-V11-WABULIME",
+  "area_name": "Wabulime",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KIWONGOIRE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SASIIRA-V01-KAMBALA",
+  "code": "NAKA-SC-WABINYONYI-P-SASIIRA-V01-KAMBALA",
+  "area_name": "Kambala",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-SASIIRA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SASIIRA-V02-KATITIZA",
+  "code": "NAKA-SC-WABINYONYI-P-SASIIRA-V02-KATITIZA",
+  "area_name": "Katitiza",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-SASIIRA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SASIIRA-V03-MACHUMU",
+  "code": "NAKA-SC-WABINYONYI-P-SASIIRA-V03-MACHUMU",
+  "area_name": "Machumu",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-SASIIRA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SASIIRA-V04-NAITONDO",
+  "code": "NAKA-SC-WABINYONYI-P-SASIIRA-V04-NAITONDO",
+  "area_name": "Naitondo",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-SASIIRA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SASIIRA-V05-SASIIRA",
+  "code": "NAKA-SC-WABINYONYI-P-SASIIRA-V05-SASIIRA",
+  "area_name": "Sasiira",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-SASIIRA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WAMPITI-V01-KALUNGU",
+  "code": "NAKA-SC-WABINYONYI-P-WAMPITI-V01-KALUNGU",
+  "area_name": "Kalungu",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WAMPITI-V02-KALYAKOTI",
+  "code": "NAKA-SC-WABINYONYI-P-WAMPITI-V02-KALYAKOTI",
+  "area_name": "Kalyakoti",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WAMPITI-V03-KIKONGE",
+  "code": "NAKA-SC-WABINYONYI-P-WAMPITI-V03-KIKONGE",
+  "area_name": "Kikonge",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WAMPITI-V04-KIZONGO",
+  "code": "NAKA-SC-WABINYONYI-P-WAMPITI-V04-KIZONGO",
+  "area_name": "Kizongo",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WAMPITI-V05-WANKERENGE-WAMPITI",
+  "code": "NAKA-SC-WABINYONYI-P-WAMPITI-V05-WANKERENGE-WAMPITI",
+  "area_name": "Wankerenge/Wampiti",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WAMPITI-V06-WABIKOKOMA",
+  "code": "NAKA-SC-WABINYONYI-P-WAMPITI-V06-WABIKOKOMA",
+  "area_name": "Wabikokoma",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WAMPITI-V07-WANTABYA",
+  "code": "NAKA-SC-WABINYONYI-P-WAMPITI-V07-WANTABYA",
+  "area_name": "Wantabya",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KAGERI-V01-KABUGENDA",
+  "code": "NAKA-SC-WABINYONYI-P-KAGERI-V01-KABUGENDA",
+  "area_name": "Kabugenda",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KAGERI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KAGERI-V02-KAGERI",
+  "code": "NAKA-SC-WABINYONYI-P-KAGERI-V02-KAGERI",
+  "area_name": "Kageri",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KAGERI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KAGERI-V03-KALOBOKWE",
+  "code": "NAKA-SC-WABINYONYI-P-KAGERI-V03-KALOBOKWE",
+  "area_name": "Kalobokwe",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KAGERI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KAGERI-V04-KYAKADOKO",
+  "code": "NAKA-SC-WABINYONYI-P-KAGERI-V04-KYAKADOKO",
+  "area_name": "Kyakadoko",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KAGERI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KAGERI-V05-MWOLWE",
+  "code": "NAKA-SC-WABINYONYI-P-KAGERI-V05-MWOLWE",
+  "area_name": "Mwolwe",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KAGERI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WABIGALO-V01-KABOJJA",
+  "code": "NAKA-SC-WABINYONYI-P-WABIGALO-V01-KABOJJA",
+  "area_name": "Kabojja",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WABIGALO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WABIGALO-V02-KAMALANZALA",
+  "code": "NAKA-SC-WABINYONYI-P-WABIGALO-V02-KAMALANZALA",
+  "area_name": "Kamalanzala",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WABIGALO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WABIGALO-V03-KIBATIKO",
+  "code": "NAKA-SC-WABINYONYI-P-WABIGALO-V03-KIBATIKO",
+  "area_name": "Kibatiko",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WABIGALO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WABIGALO-V04-KITEGO",
+  "code": "NAKA-SC-WABINYONYI-P-WABIGALO-V04-KITEGO",
+  "area_name": "Kitego",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WABIGALO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WABIGALO-V05-NAMAYONJO",
+  "code": "NAKA-SC-WABINYONYI-P-WABIGALO-V05-NAMAYONJO",
+  "area_name": "Namayonjo",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WABIGALO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WABIGALO-V06-NAMBEERE",
+  "code": "NAKA-SC-WABINYONYI-P-WABIGALO-V06-NAMBEERE",
+  "area_name": "Nambeere",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WABIGALO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-WABIGALO-V07-WABIGALO",
+  "code": "NAKA-SC-WABINYONYI-P-WABIGALO-V07-WABIGALO",
+  "area_name": "Wabigalo",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-WABIGALO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KAMUNIINA-V01-KAISAGARA",
+  "code": "NAKA-SC-WABINYONYI-P-KAMUNIINA-V01-KAISAGARA",
+  "area_name": "Kaisagara",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KAMUNIINA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KAMUNIINA-V02-KAMUNIINA",
+  "code": "NAKA-SC-WABINYONYI-P-KAMUNIINA-V02-KAMUNIINA",
+  "area_name": "Kamuniina",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KAMUNIINA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KAMUNIINA-V03-MALENGERA",
+  "code": "NAKA-SC-WABINYONYI-P-KAMUNIINA-V03-MALENGERA",
+  "area_name": "Malengera",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KAMUNIINA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-KAMUNIINA-V04-MITANZI",
+  "code": "NAKA-SC-WABINYONYI-P-KAMUNIINA-V04-MITANZI",
+  "area_name": "Mitanzi",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-KAMUNIINA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SIKYE-V04-LUGOGO",
+  "code": "NAKA-SC-WABINYONYI-P-SIKYE-V04-LUGOGO",
+  "area_name": "Lugogo",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-SIKYE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SIKYE-V05-NAKASEETA",
+  "code": "NAKA-SC-WABINYONYI-P-SIKYE-V05-NAKASEETA",
+  "area_name": "Nakaseeta",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-SIKYE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SIKYE-V06-NAKIJJWA",
+  "code": "NAKA-SC-WABINYONYI-P-SIKYE-V06-NAKIJJWA",
+  "area_name": "Nakijjwa",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-SIKYE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SIKYE-V07-NALUBAALE",
+  "code": "NAKA-SC-WABINYONYI-P-SIKYE-V07-NALUBAALE",
+  "area_name": "Nalubaale",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-SIKYE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SIKYE-V09-RUKINZI",
+  "code": "NAKA-SC-WABINYONYI-P-SIKYE-V09-RUKINZI",
+  "area_name": "Rukinzi",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-SIKYE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-WABINYONYI-P-SIKYE-V10-SIKYE",
+  "code": "NAKA-SC-WABINYONYI-P-SIKYE-V10-SIKYE",
+  "area_name": "Sikye",
+  "parent_admin_area": "NAKA-SC-WABINYONYI-P-SIKYE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V01-KALUBANGA",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V01-KALUBANGA",
+  "area_name": "Kalubanga",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V02-KANSIRYE",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V02-KANSIRYE",
+  "area_name": "Kansirye",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V03-KIBENGO",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V03-KIBENGO",
+  "area_name": "Kibengo",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V04-MATUUGO",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V04-MATUUGO",
+  "area_name": "Matuugo",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V05-NABYETEREKA",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V05-NABYETEREKA",
+  "area_name": "Nabyetereka",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V06-NAKAJOOGA",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V06-NAKAJOOGA",
+  "area_name": "Nakajooga",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V07-WABINYONYI",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD-V07-WABINYONYI",
+  "area_name": "Wabinyonyi",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD-V08-BURULI-QUARTER",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD-V08-BURULI-QUARTER",
+  "area_name": "Buruli Quarter",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD-V09-NAKASONGOLA-CENTRAL",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD-V09-NAKASONGOLA-CENTRAL",
+  "area_name": "Nakasongola Central",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD-V10-WAKIBOMBO",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD-V10-WAKIBOMBO",
+  "area_name": "Wakibombo",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD-V11-KALIKOMA",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD-V11-KALIKOMA",
+  "area_name": "Kalikoma",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD-V12-KIBIRA",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD-V12-KIBIRA",
+  "area_name": "Kibira",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD-V13-SUNGIRA",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD-V13-SUNGIRA",
+  "area_name": "Sungira",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD-V14-WABBALE",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD-V14-WABBALE",
+  "area_name": "Wabbale",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD-V15-WANKATI",
+  "code": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD-V15-WANKATI",
+  "area_name": "Wankati",
+  "parent_admin_area": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-BAMUGOLODDE-V01-BAMUGOLODDE",
+  "code": "NAKA-SC-KALONGO-P-BAMUGOLODDE-V01-BAMUGOLODDE",
+  "area_name": "Bamugolodde",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-BAMUGOLODDE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-BAMUGOLODDE-V05-KIRANGA",
+  "code": "NAKA-SC-KALONGO-P-BAMUGOLODDE-V05-KIRANGA",
+  "area_name": "Kiranga",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-BAMUGOLODDE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-BAMUGOLODDE-V06-NAMALINDA",
+  "code": "NAKA-SC-KALONGO-P-BAMUGOLODDE-V06-NAMALINDA",
+  "area_name": "Namalinda",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-BAMUGOLODDE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V01-KAKOOLA",
+  "code": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V01-KAKOOLA",
+  "area_name": "Kakoola",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V02-KALEIRE",
+  "code": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V02-KALEIRE",
+  "area_name": "Kaleire",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V03-KATUUGO",
+  "code": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V03-KATUUGO",
+  "area_name": "Katuugo",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V04-KISOZI",
+  "code": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V04-KISOZI",
+  "area_name": "Kisozi",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V05-KISWERAMAINDA",
+  "code": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V05-KISWERAMAINDA",
+  "area_name": "Kisweramainda",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V06-NAKINYAMA",
+  "code": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA-V06-NAKINYAMA",
+  "area_name": "Nakinyama",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KIWAMBYA-V01-BUDENGEDDE",
+  "code": "NAKA-SC-KALONGO-P-KIWAMBYA-V01-BUDENGEDDE",
+  "area_name": "Budengedde",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KIWAMBYA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KIWAMBYA-V02-KIWAMBYA",
+  "code": "NAKA-SC-KALONGO-P-KIWAMBYA-V02-KIWAMBYA",
+  "area_name": "Kiwambya",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KIWAMBYA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KIWAMBYA-V03-KIWOOLE",
+  "code": "NAKA-SC-KALONGO-P-KIWAMBYA-V03-KIWOOLE",
+  "area_name": "Kiwoole",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KIWAMBYA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KIWAMBYA-V04-NALUBOBYA",
+  "code": "NAKA-SC-KALONGO-P-KIWAMBYA-V04-NALUBOBYA",
+  "area_name": "Nalubobya",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KIWAMBYA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KIWAMBYA-V05-NALUKONGE",
+  "code": "NAKA-SC-KALONGO-P-KIWAMBYA-V05-NALUKONGE",
+  "area_name": "Nalukonge",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KIWAMBYA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V01-BUSANSULA",
+  "code": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V01-BUSANSULA",
+  "area_name": "Busansula",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KAMIRAMPANGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V02-KALALU",
+  "code": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V02-KALALU",
+  "area_name": "Kalalu",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KAMIRAMPANGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V03-KALONGO",
+  "code": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V03-KALONGO",
+  "area_name": "Kalongo",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KAMIRAMPANGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V04-KAMIRAMPANGO",
+  "code": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V04-KAMIRAMPANGO",
+  "area_name": "Kamirampango",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KAMIRAMPANGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V05-KYAKABOMBWE",
+  "code": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V05-KYAKABOMBWE",
+  "area_name": "Kyakabombwe",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KAMIRAMPANGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V06-KIBBUMBA",
+  "code": "NAKA-SC-KALONGO-P-KAMIRAMPANGO-V06-KIBBUMBA",
+  "area_name": "Kibbumba",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KAMIRAMPANGO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KIGEJJO-V02-BULWANDI",
+  "code": "NAKA-SC-KALONGO-P-KIGEJJO-V02-BULWANDI",
+  "area_name": "Bulwandi",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KIGEJJO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KIGEJJO-V03-KANYIKA",
+  "code": "NAKA-SC-KALONGO-P-KIGEJJO-V03-KANYIKA",
+  "area_name": "Kanyika",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KIGEJJO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KIGEJJO-V04-KIGEJJO",
+  "code": "NAKA-SC-KALONGO-P-KIGEJJO-V04-KIGEJJO",
+  "area_name": "Kigejjo",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KIGEJJO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KISUUMA-V01-KIREKA",
+  "code": "NAKA-SC-KALONGO-P-KISUUMA-V01-KIREKA",
+  "area_name": "Kireka",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KISUUMA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KISUUMA-V03-KIBBANJA",
+  "code": "NAKA-SC-KALONGO-P-KISUUMA-V03-KIBBANJA",
+  "area_name": "Kibbanja",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KISUUMA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-KALONGO-P-KISUUMA-V04-KISUUMA",
+  "code": "NAKA-SC-KALONGO-P-KISUUMA-V04-KISUUMA",
+  "area_name": "Kisuuma",
+  "parent_admin_area": "NAKA-SC-KALONGO-P-KISUUMA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V01-BAMUSUUTA",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V01-BAMUSUUTA",
+  "area_name": "Bamusuuta",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V02-KAKIRA",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V02-KAKIRA",
+  "area_name": "Kakira",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V03-KABIRA-ZONE",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V03-KABIRA-ZONE",
+  "area_name": "Kabira Zone",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V04-KANYOGOGA",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V04-KANYOGOGA",
+  "area_name": "Kanyogoga",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V05-KYABUTARAMA-ZONE",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V05-KYABUTARAMA-ZONE",
+  "area_name": "Kyabutarama Zone",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V11-WAKAKOOLI",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD-V11-WAKAKOOLI",
+  "area_name": "Wakakooli",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD-V02-KATUUGO-WILSON-ZONE",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD-V02-KATUUGO-WILSON-ZONE",
+  "area_name": "Katuugo Wilson Zone",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD-V03-KATUUGO-CHURCH-ZONE",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD-V03-KATUUGO-CHURCH-ZONE",
+  "area_name": "Katuugo Church Zone",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD-V07-KYABUKONYOGO-NORTH",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD-V07-KYABUKONYOGO-NORTH",
+  "area_name": "Kyabukonyogo North",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD-V09-KYABUKONYOGO-SOUTH",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD-V09-KYABUKONYOGO-SOUTH",
+  "area_name": "Kyabukonyogo South",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD-V10-KAYISIKI-ZONE",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD-V10-KAYISIKI-ZONE",
+  "area_name": "Kayisiki Zone",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD-V02-KASAMBYA",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD-V02-KASAMBYA",
+  "area_name": "Kasambya",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD-V03-KYALUBAMBULA",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD-V03-KYALUBAMBULA",
+  "area_name": "Kyalubambula",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD-V06-KYANKONWA",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD-V06-KYANKONWA",
+  "area_name": "Kyankonwa",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD-V10-KASANGA-ZONE",
+  "code": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD-V10-KASANGA-ZONE",
+  "area_name": "Kasanga Zone",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V01-BUTENGA",
+  "code": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V01-BUTENGA",
+  "area_name": "Butenga",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V02-KATALENDO-ZONE",
+  "code": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V02-KATALENDO-ZONE",
+  "area_name": "Katalendo Zone",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V03-KIRALAMBA-H-C-ZONE",
+  "code": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V03-KIRALAMBA-H-C-ZONE",
+  "area_name": "Kiralamba H/C Zone",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V04-KIRALAMBA-NORTH",
+  "code": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V04-KIRALAMBA-NORTH",
+  "area_name": "Kiralamba North",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V05-KITTANSWA",
+  "code": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V05-KITTANSWA",
+  "area_name": "Kittanswa",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V06-KIWONGOIRE",
+  "code": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V06-KIWONGOIRE",
+  "area_name": "Kiwongoire",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V08-KYAMALIMBYE",
+  "code": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V08-KYAMALIMBYE",
+  "area_name": "Kyamalimbye",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V09-KIRALAMBA-SOUTH",
+  "code": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD-V09-KIRALAMBA-SOUTH",
+  "area_name": "Kiralamba South",
+  "parent_admin_area": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD-V01-MARKET-ZONE",
+  "code": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD-V01-MARKET-ZONE",
+  "area_name": "Market Zone",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD-V02-MATOVU-ZONE",
+  "code": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD-V02-MATOVU-ZONE",
+  "area_name": "Matovu Zone",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD-V03-KAZWAMA",
+  "code": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD-V03-KAZWAMA",
+  "area_name": "Kazwama",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V01-DDAGALA",
+  "code": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V01-DDAGALA",
+  "area_name": "Ddagala",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V02-KAPUNDO",
+  "code": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V02-KAPUNDO",
+  "area_name": "Kapundo",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V04-MADAALI",
+  "code": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V04-MADAALI",
+  "area_name": "Madaali",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V05-MIZAALA",
+  "code": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V05-MIZAALA",
+  "area_name": "Mizaala",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V06-NAKATUBA",
+  "code": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V06-NAKATUBA",
+  "area_name": "Nakatuba",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V08-KASENYI",
+  "code": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V08-KASENYI",
+  "area_name": "Kasenyi",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V09-WABIRONGO",
+  "code": "NAKA-TC-KAZWAMA-P-NORTH-WARD-V09-WABIRONGO",
+  "area_name": "Wabirongo",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-WEST-WARD-V01-IREMYA",
+  "code": "NAKA-TC-KAZWAMA-P-WEST-WARD-V01-IREMYA",
+  "area_name": "Iremya",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-WEST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-WEST-WARD-V02-KATUUGO",
+  "code": "NAKA-TC-KAZWAMA-P-WEST-WARD-V02-KATUUGO",
+  "area_name": "Katuugo",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-WEST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-WEST-WARD-V03-KITALEEBA",
+  "code": "NAKA-TC-KAZWAMA-P-WEST-WARD-V03-KITALEEBA",
+  "area_name": "Kitaleeba",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-WEST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-EAST-WARD-V01-KAMIGA",
+  "code": "NAKA-TC-KAZWAMA-P-EAST-WARD-V01-KAMIGA",
+  "area_name": "Kamiga",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-EAST-WARD-V02-KASAMBYA",
+  "code": "NAKA-TC-KAZWAMA-P-EAST-WARD-V02-KASAMBYA",
+  "area_name": "Kasambya",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-EAST-WARD-V03-KASOZI",
+  "code": "NAKA-TC-KAZWAMA-P-EAST-WARD-V03-KASOZI",
+  "area_name": "Kasozi",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-EAST-WARD-V04-KIGALI",
+  "code": "NAKA-TC-KAZWAMA-P-EAST-WARD-V04-KIGALI",
+  "area_name": "Kigali",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-EAST-WARD-V06-KISENYI",
+  "code": "NAKA-TC-KAZWAMA-P-EAST-WARD-V06-KISENYI",
+  "area_name": "Kisenyi",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-EAST-WARD-V07-RUNYU",
+  "code": "NAKA-TC-KAZWAMA-P-EAST-WARD-V07-RUNYU",
+  "area_name": "Runyu",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-KAZWAMA-P-EAST-WARD-V08-KAYEBE",
+  "code": "NAKA-TC-KAZWAMA-P-EAST-WARD-V08-KAYEBE",
+  "area_name": "Kayebe",
+  "parent_admin_area": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD-V01-DEMBE",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD-V01-DEMBE",
+  "area_name": "Dembe",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD-V02-KIBIRA",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD-V02-KIBIRA",
+  "area_name": "Kibira",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD-V03-POLICE",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD-V03-POLICE",
+  "area_name": "Police",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD-V04-POSTA",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD-V04-POSTA",
+  "area_name": "Posta",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD-V07-NALUKONGE",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD-V07-NALUKONGE",
+  "area_name": "Nalukonge",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD-V01-KYANGOGOLO",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD-V01-KYANGOGOLO",
+  "area_name": "Kyangogolo",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD-V02-VETE-ZONE",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD-V02-VETE-ZONE",
+  "area_name": "Vete Zone",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD-V05-KYABACWEZI",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD-V05-KYABACWEZI",
+  "area_name": "Kyabacwezi",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD-V01-BIZIBITUKULA",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD-V01-BIZIBITUKULA",
+  "area_name": "Bizibitukula",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD-V02-MAYANJA",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD-V02-MAYANJA",
+  "area_name": "Mayanja",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD-V03-MOSLEM",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD-V03-MOSLEM",
+  "area_name": "Moslem",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD-V01-KIWEEWA",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD-V01-KIWEEWA",
+  "area_name": "Kiweewa",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD-V02-KYAKALA",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD-V02-KYAKALA",
+  "area_name": "Kyakala",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD-V03-WAMUKOKOWE",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD-V03-WAMUKOKOWE",
+  "area_name": "Wamukokowe",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD-V04-KITWEKYAMBOGO",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD-V04-KITWEKYAMBOGO",
+  "area_name": "Kitwekyambogo",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD-V06-MIGEERA",
+  "code": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD-V06-MIGEERA",
+  "area_name": "Migeera",
+  "parent_admin_area": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V01-KIGINGO",
+  "code": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V01-KIGINGO",
+  "area_name": "Kigingo",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KISAALIZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V02-KIKARAGANYA",
+  "code": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V02-KIKARAGANYA",
+  "area_name": "Kikaraganya",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KISAALIZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V03-KIMOLE",
+  "code": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V03-KIMOLE",
+  "area_name": "Kimole",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KISAALIZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V04-KISAALIZI",
+  "code": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V04-KISAALIZI",
+  "area_name": "Kisaalizi",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KISAALIZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V05-KYAWAKATA",
+  "code": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V05-KYAWAKATA",
+  "area_name": "Kyawakata",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KISAALIZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V06-KYEBISIRE",
+  "code": "NAKA-SC-LWAMPANGA-P-KISAALIZI-V06-KYEBISIRE",
+  "area_name": "Kyebisire",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KISAALIZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-WAJJALA-V01-KANYONYI-AIR-FIELD",
+  "code": "NAKA-SC-LWAMPANGA-P-WAJJALA-V01-KANYONYI-AIR-FIELD",
+  "area_name": "Kanyonyi Air Field",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-WAJJALA-V02-KANYONYI-BARRACKS-COMPLEX",
+  "code": "NAKA-SC-LWAMPANGA-P-WAJJALA-V02-KANYONYI-BARRACKS-COMPLEX",
+  "area_name": "Kanyonyi(Barracks Complex)",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-WAJJALA-V03-KITALEBA",
+  "code": "NAKA-SC-LWAMPANGA-P-WAJJALA-V03-KITALEBA",
+  "area_name": "Kitaleba",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-WAJJALA-V04-LUWERO-INDUSTRIES",
+  "code": "NAKA-SC-LWAMPANGA-P-WAJJALA-V04-LUWERO-INDUSTRIES",
+  "area_name": "Luwero Industries",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-WAJJALA-V05-WAJJALA",
+  "code": "NAKA-SC-LWAMPANGA-P-WAJJALA-V05-WAJJALA",
+  "area_name": "Wajjala",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIKOIRO-V02-KIBUYE",
+  "code": "NAKA-SC-LWAMPANGA-P-KIKOIRO-V02-KIBUYE",
+  "area_name": "Kibuye",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KIKOIRO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIKOIRO-V03-KIKOIRO",
+  "code": "NAKA-SC-LWAMPANGA-P-KIKOIRO-V03-KIKOIRO",
+  "area_name": "Kikoiro",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KIKOIRO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V01-BWIRE",
+  "code": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V01-BWIRE",
+  "area_name": "Bwire",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V02-IRIMBA",
+  "code": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V02-IRIMBA",
+  "area_name": "Irimba",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V03-KAMABBALA",
+  "code": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V03-KAMABBALA",
+  "area_name": "Kamabbala",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V04-KITYOBA",
+  "code": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V04-KITYOBA",
+  "area_name": "Kityoba",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V05-KIWEMBI",
+  "code": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V05-KIWEMBI",
+  "area_name": "Kiwembi",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V06-NABWITA",
+  "code": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V06-NABWITA",
+  "area_name": "Nabwita",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V07-NAMUKAGO",
+  "code": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V07-NAMUKAGO",
+  "area_name": "Namukago",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V08-RWAKATABA",
+  "code": "NAKA-SC-LWAMPANGA-P-KIWEMBI-V08-RWAKATABA",
+  "area_name": "Rwakataba",
+  "parent_admin_area": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KALENGEDDE-V01-NAMIZO",
+  "code": "NAKA-SC-NABISWERA-P-KALENGEDDE-V01-NAMIZO",
+  "area_name": "Namizo",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KALENGEDDE-V02-KAGIYO",
+  "code": "NAKA-SC-NABISWERA-P-KALENGEDDE-V02-KAGIYO",
+  "area_name": "Kagiyo",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KALENGEDDE-V03-KALENGEDDE",
+  "code": "NAKA-SC-NABISWERA-P-KALENGEDDE-V03-KALENGEDDE",
+  "area_name": "Kalengedde",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KALENGEDDE-V04-KATEEBE",
+  "code": "NAKA-SC-NABISWERA-P-KALENGEDDE-V04-KATEEBE",
+  "area_name": "Kateebe",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KALENGEDDE-V05-KIMAGA",
+  "code": "NAKA-SC-NABISWERA-P-KALENGEDDE-V05-KIMAGA",
+  "area_name": "Kimaga",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KALENGEDDE-V07-RWANDAMA",
+  "code": "NAKA-SC-NABISWERA-P-KALENGEDDE-V07-RWANDAMA",
+  "area_name": "Rwandama",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KALENGEDDE-V11-WALUKUNYU",
+  "code": "NAKA-SC-NABISWERA-P-KALENGEDDE-V11-WALUKUNYU",
+  "area_name": "Walukunyu",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KALENGEDDE-V12-WALUSI",
+  "code": "NAKA-SC-NABISWERA-P-KALENGEDDE-V12-WALUSI",
+  "area_name": "Walusi",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V01-KALUBANGA",
+  "code": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V01-KALUBANGA",
+  "area_name": "Kalubanga",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V02-KANYONYI",
+  "code": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V02-KANYONYI",
+  "area_name": "Kanyonyi",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V03-KYADDOBO",
+  "code": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V03-KYADDOBO",
+  "area_name": "Kyaddobo",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V04-KYANGOGOLO",
+  "code": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V04-KYANGOGOLO",
+  "area_name": "Kyangogolo",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V05-MATUUGO",
+  "code": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V05-MATUUGO",
+  "area_name": "Matuugo",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V06-NABISWERA",
+  "code": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V06-NABISWERA",
+  "area_name": "Nabiswera",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V07-NAKAKOOLA",
+  "code": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V07-NAKAKOOLA",
+  "area_name": "Nakakoola",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V08-NAMAKUKULU",
+  "code": "NAKA-SC-NABISWERA-P-KYANGOGOLO-V08-NAMAKUKULU",
+  "area_name": "Namakukulu",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V01-BUJUMBURA",
+  "code": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V01-BUJUMBURA",
+  "area_name": "Bujumbura",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V02-BUYAMBA",
+  "code": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V02-BUYAMBA",
+  "area_name": "Buyamba",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V03-BUYOORO",
+  "code": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V03-BUYOORO",
+  "area_name": "Buyooro",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V04-KYABARAMUKYA",
+  "code": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V04-KYABARAMUKYA",
+  "area_name": "Kyabaramukya",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V05-KYAKISYAGA",
+  "code": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V05-KYAKISYAGA",
+  "area_name": "Kyakisyaga",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V06-KYAMUKONDA",
+  "code": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V06-KYAMUKONDA",
+  "area_name": "Kyamukonda",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V07-NGOIZI",
+  "code": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V07-NGOIZI",
+  "area_name": "Ngoizi",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V08-WADUNDULYA",
+  "code": "NAKA-SC-NABISWERA-P-KYAMUKONDA-V08-WADUNDULYA",
+  "area_name": "Wadundulya",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-MULONZI-V01-KABAALA-KALULA",
+  "code": "NAKA-SC-NABISWERA-P-MULONZI-V01-KABAALA-KALULA",
+  "area_name": "Kabaala/Kalula",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-MULONZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-MULONZI-V02-KIGARAMBI",
+  "code": "NAKA-SC-NABISWERA-P-MULONZI-V02-KIGARAMBI",
+  "area_name": "Kigarambi",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-MULONZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-MULONZI-V03-MULONZI",
+  "code": "NAKA-SC-NABISWERA-P-MULONZI-V03-MULONZI",
+  "area_name": "Mulonzi",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-MULONZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-MULONZI-V04-NAMBAJJU",
+  "code": "NAKA-SC-NABISWERA-P-MULONZI-V04-NAMBAJJU",
+  "area_name": "Nambajju",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-MULONZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-MULONZI-V05-ZABAZULA",
+  "code": "NAKA-SC-NABISWERA-P-MULONZI-V05-ZABAZULA",
+  "area_name": "Zabazula",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-MULONZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KATUBBA-V01-BUSONE",
+  "code": "NAKA-SC-NABISWERA-P-KATUBBA-V01-BUSONE",
+  "area_name": "Busone",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KATUBBA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KATUBBA-V02-KATUBBA",
+  "code": "NAKA-SC-NABISWERA-P-KATUBBA-V02-KATUBBA",
+  "area_name": "Katubba",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KATUBBA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KATUBBA-V03-KIKULUBYO",
+  "code": "NAKA-SC-NABISWERA-P-KATUBBA-V03-KIKULUBYO",
+  "area_name": "Kikulubyo",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KATUBBA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KATUBBA-V04-MOONE",
+  "code": "NAKA-SC-NABISWERA-P-KATUBBA-V04-MOONE",
+  "area_name": "Moone",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KATUBBA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-KATUBBA-V05-KALWALA",
+  "code": "NAKA-SC-NABISWERA-P-KATUBBA-V05-KALWALA",
+  "area_name": "Kalwala",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-KATUBBA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-NAMAASA-V01-BUTIITI",
+  "code": "NAKA-SC-NABISWERA-P-NAMAASA-V01-BUTIITI",
+  "area_name": "Butiiti",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-NAMAASA-V02-KIRAMATA",
+  "code": "NAKA-SC-NABISWERA-P-NAMAASA-V02-KIRAMATA",
+  "area_name": "Kiramata",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-NAMAASA-V03-LUGOGO",
+  "code": "NAKA-SC-NABISWERA-P-NAMAASA-V03-LUGOGO",
+  "area_name": "Lugogo",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-NAMAASA-V04-KALUNGU",
+  "code": "NAKA-SC-NABISWERA-P-NAMAASA-V04-KALUNGU",
+  "area_name": "Kalungu",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-NAMAASA-V05-KIRUMUKO",
+  "code": "NAKA-SC-NABISWERA-P-NAMAASA-V05-KIRUMUKO",
+  "area_name": "Kirumuko",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-NAMAASA-V06-SINJA",
+  "code": "NAKA-SC-NABISWERA-P-NAMAASA-V06-SINJA",
+  "area_name": "Sinja",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-NAMAASA-V08-NAMAASA",
+  "code": "NAKA-SC-NABISWERA-P-NAMAASA-V08-NAMAASA",
+  "area_name": "Namaasa",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-NAMAASA-V09-WAMUNKENDE",
+  "code": "NAKA-SC-NABISWERA-P-NAMAASA-V09-WAMUNKENDE",
+  "area_name": "Wamunkende",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NABISWERA-P-NAMAASA-V10-WABUSAANA",
+  "code": "NAKA-SC-NABISWERA-P-NAMAASA-V10-WABUSAANA",
+  "area_name": "Wabusaana",
+  "parent_admin_area": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD-V01-KABASOMBWA",
+  "code": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD-V01-KABASOMBWA",
+  "area_name": "Kabasombwa",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD-V03-NAMUTAKULA",
+  "code": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD-V03-NAMUTAKULA",
+  "area_name": "Namutakula",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD-V04-MBAARI",
+  "code": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD-V04-MBAARI",
+  "area_name": "Mbaari",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD-V05-NAKALIKIIRYA",
+  "code": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD-V05-NAKALIKIIRYA",
+  "area_name": "Nakalikiirya",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V01-KABIRA",
+  "code": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V01-KABIRA",
+  "area_name": "Kabira",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V02-GENDEERA",
+  "code": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V02-GENDEERA",
+  "area_name": "Gendeera",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V03-MUWUNAMI",
+  "code": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V03-MUWUNAMI",
+  "area_name": "Muwunami",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V04-KANYOGOGA",
+  "code": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V04-KANYOGOGA",
+  "area_name": "Kanyogoga",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V05-KASHAKU",
+  "code": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V05-KASHAKU",
+  "area_name": "Kashaku",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V06-KOLOLO",
+  "code": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD-V06-KOLOLO",
+  "area_name": "Kololo",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD-V01-KIJALUO",
+  "code": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD-V01-KIJALUO",
+  "area_name": "Kijaluo",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD-V02-KISENYI",
+  "code": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD-V02-KISENYI",
+  "area_name": "Kisenyi",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD-V03-LWAMPANGA",
+  "code": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD-V03-LWAMPANGA",
+  "area_name": "Lwampanga",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD-V04-KIRIMBI",
+  "code": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD-V04-KIRIMBI",
+  "area_name": "Kirimbi",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD-V05-CHURCH-ZONE",
+  "code": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD-V05-CHURCH-ZONE",
+  "area_name": "Church Zone",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD-V01-FERRY",
+  "code": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD-V01-FERRY",
+  "area_name": "Ferry",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD-V02-KIYANJA",
+  "code": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD-V02-KIYANJA",
+  "area_name": "Kiyanja",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD-V03-MAYINJA",
+  "code": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD-V03-MAYINJA",
+  "area_name": "Mayinja",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD-V04-ZENGEBE",
+  "code": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD-V04-ZENGEBE",
+  "area_name": "Zengebe",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD-V05-MUYENGA",
+  "code": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD-V05-MUYENGA",
+  "area_name": "Muyenga",
+  "parent_admin_area": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KANSIIRA-V01-KANSIIRA",
+  "code": "NAKA-SC-LWABIYATA-P-KANSIIRA-V01-KANSIIRA",
+  "area_name": "Kansiira",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-KANSIIRA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KANSIIRA-V02-KADDUUBA",
+  "code": "NAKA-SC-LWABIYATA-P-KANSIIRA-V02-KADDUUBA",
+  "area_name": "Kadduuba",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-KANSIIRA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KANSIIRA-V04-MPUMWIIRE",
+  "code": "NAKA-SC-LWABIYATA-P-KANSIIRA-V04-MPUMWIIRE",
+  "area_name": "Mpumwiire",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-KANSIIRA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KANSIIRA-V06-PODYA",
+  "code": "NAKA-SC-LWABIYATA-P-KANSIIRA-V06-PODYA",
+  "area_name": "Podya",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-KANSIIRA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KANSIIRA-V07-SOWETO",
+  "code": "NAKA-SC-LWABIYATA-P-KANSIIRA-V07-SOWETO",
+  "area_name": "Soweto",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-KANSIIRA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KANSIIRA-V09-KALINDA",
+  "code": "NAKA-SC-LWABIYATA-P-KANSIIRA-V09-KALINDA",
+  "area_name": "Kalinda",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-KANSIIRA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NAMIIKA-V01-GAABA",
+  "code": "NAKA-SC-LWABIYATA-P-NAMIIKA-V01-GAABA",
+  "area_name": "Gaaba",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NAMIIKA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NAMIIKA-V02-WABUSAANA",
+  "code": "NAKA-SC-LWABIYATA-P-NAMIIKA-V02-WABUSAANA",
+  "area_name": "Wabusaana",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NAMIIKA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NAMIIKA-V04-KYAMBOGO",
+  "code": "NAKA-SC-LWABIYATA-P-NAMIIKA-V04-KYAMBOGO",
+  "area_name": "Kyambogo",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NAMIIKA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NAMIIKA-V05-KYANKANGA",
+  "code": "NAKA-SC-LWABIYATA-P-NAMIIKA-V05-KYANKANGA",
+  "area_name": "Kyankanga",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NAMIIKA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NAMIIKA-V08-NAMIIKA",
+  "code": "NAKA-SC-LWABIYATA-P-NAMIIKA-V08-NAMIIKA",
+  "area_name": "Namiika",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NAMIIKA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NALUKONGE-V01-KITEREDDE",
+  "code": "NAKA-SC-LWABIYATA-P-NALUKONGE-V01-KITEREDDE",
+  "area_name": "Kiteredde",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NALUKONGE-V02-LWABIYATA",
+  "code": "NAKA-SC-LWABIYATA-P-NALUKONGE-V02-LWABIYATA",
+  "area_name": "Lwabiyata",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NALUKONGE-V03-LWANJUKI",
+  "code": "NAKA-SC-LWABIYATA-P-NALUKONGE-V03-LWANJUKI",
+  "area_name": "Lwanjuki",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NALUKONGE-V04-MPABYE",
+  "code": "NAKA-SC-LWABIYATA-P-NALUKONGE-V04-MPABYE",
+  "area_name": "Mpabye",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NALUKONGE-V05-NALUKONGE",
+  "code": "NAKA-SC-LWABIYATA-P-NALUKONGE-V05-NALUKONGE",
+  "area_name": "Nalukonge",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NALUKONGE-V06-NALULONGO",
+  "code": "NAKA-SC-LWABIYATA-P-NALUKONGE-V06-NALULONGO",
+  "area_name": "Nalulongo",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NALUKONGE-V07-NTAGAARA",
+  "code": "NAKA-SC-LWABIYATA-P-NALUKONGE-V07-NTAGAARA",
+  "area_name": "Ntagaara",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NALUKONGE-V08-TUMBA",
+  "code": "NAKA-SC-LWABIYATA-P-NALUKONGE-V08-TUMBA",
+  "area_name": "Tumba",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NALUKONGE-V10-KAMULI",
+  "code": "NAKA-SC-LWABIYATA-P-NALUKONGE-V10-KAMULI",
+  "area_name": "Kamuli",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KIKOOGE-V02-KIKOOGE",
+  "code": "NAKA-SC-LWABIYATA-P-KIKOOGE-V02-KIKOOGE",
+  "area_name": "Kikooge",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-KIKOOGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KIKOOGE-V03-KIKUUTA",
+  "code": "NAKA-SC-LWABIYATA-P-KIKOOGE-V03-KIKUUTA",
+  "area_name": "Kikuuta",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-KIKOOGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KIKOOGE-V05-NDAIGA",
+  "code": "NAKA-SC-LWABIYATA-P-KIKOOGE-V05-NDAIGA",
+  "area_name": "Ndaiga",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-KIKOOGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-KIKOOGE-V08-WANGOMA",
+  "code": "NAKA-SC-LWABIYATA-P-KIKOOGE-V08-WANGOMA",
+  "area_name": "Wangoma",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-KIKOOGE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NAKAYONZA-V02-KAGANJA",
+  "code": "NAKA-SC-LWABIYATA-P-NAKAYONZA-V02-KAGANJA",
+  "area_name": "Kaganja",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NAKAYONZA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NAKAYONZA-V03-KIRENGE",
+  "code": "NAKA-SC-LWABIYATA-P-NAKAYONZA-V03-KIRENGE",
+  "area_name": "Kirenge",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NAKAYONZA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NAKAYONZA-V06-NAKAYONZA",
+  "code": "NAKA-SC-LWABIYATA-P-NAKAYONZA-V06-NAKAYONZA",
+  "area_name": "Nakayonza",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NAKAYONZA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-LWABIYATA-P-NAKAYONZA-V07-NAMAATO",
+  "code": "NAKA-SC-LWABIYATA-P-NAKAYONZA-V07-NAMAATO",
+  "area_name": "Namaato",
+  "parent_admin_area": "NAKA-SC-LWABIYATA-P-NAKAYONZA",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-KASOZI-V01-KALYAMPANDE",
+  "code": "NAKA-SC-NAKITOMA-P-KASOZI-V01-KALYAMPANDE",
+  "area_name": "Kalyampande",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-KASOZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-KASOZI-V02-KASOZI",
+  "code": "NAKA-SC-NAKITOMA-P-KASOZI-V02-KASOZI",
+  "area_name": "Kasozi",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-KASOZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-KASOZI-V03-KYAMUKAMA",
+  "code": "NAKA-SC-NAKITOMA-P-KASOZI-V03-KYAMUKAMA",
+  "area_name": "Kyamukama",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-KASOZI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-KIGWERI-V01-KABAYONGO",
+  "code": "NAKA-SC-NAKITOMA-P-KIGWERI-V01-KABAYONGO",
+  "area_name": "Kabayongo",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-KIGWERI-V02-KIDUGALA",
+  "code": "NAKA-SC-NAKITOMA-P-KIGWERI-V02-KIDUGALA",
+  "area_name": "Kidugala",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-KIGWERI-V03-KIMAATWE",
+  "code": "NAKA-SC-NAKITOMA-P-KIGWERI-V03-KIMAATWE",
+  "area_name": "Kimaatwe",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-KIGWERI-V04-KIRYABYOYA",
+  "code": "NAKA-SC-NAKITOMA-P-KIGWERI-V04-KIRYABYOYA",
+  "area_name": "Kiryabyoya",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-KIGWERI-V05-KYAKATONO",
+  "code": "NAKA-SC-NAKITOMA-P-KIGWERI-V05-KYAKATONO",
+  "area_name": "Kyakatono",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-KIGWERI-V06-MINAAWO",
+  "code": "NAKA-SC-NAKITOMA-P-KIGWERI-V06-MINAAWO",
+  "area_name": "Minaawo",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-BUJJABE-V01-BUGARAMWA",
+  "code": "NAKA-SC-NAKITOMA-P-BUJJABE-V01-BUGARAMWA",
+  "area_name": "Bugaramwa",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-BUJJABE-V02-BUJJABE",
+  "code": "NAKA-SC-NAKITOMA-P-BUJJABE-V02-BUJJABE",
+  "area_name": "Bujjabe",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-BUJJABE-V03-KAIKANGA",
+  "code": "NAKA-SC-NAKITOMA-P-BUJJABE-V03-KAIKANGA",
+  "area_name": "Kaikanga",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-BUJJABE-V04-KIKOOBA",
+  "code": "NAKA-SC-NAKITOMA-P-BUJJABE-V04-KIKOOBA",
+  "area_name": "Kikooba",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-BUJJABE-V05-KYANI-KAFU",
+  "code": "NAKA-SC-NAKITOMA-P-BUJJABE-V05-KYANI-KAFU",
+  "area_name": "Kyani-Kafu",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-BUJJABE-V06-NAKITOMA",
+  "code": "NAKA-SC-NAKITOMA-P-BUJJABE-V06-NAKITOMA",
+  "area_name": "Nakitoma",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-BUJJABE-V07-WANGOIRO",
+  "code": "NAKA-SC-NAKITOMA-P-BUJJABE-V07-WANGOIRO",
+  "area_name": "Wangoiro",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-NJERU-V01-BUTUUTI",
+  "code": "NAKA-SC-NAKITOMA-P-NJERU-V01-BUTUUTI",
+  "area_name": "Butuuti",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-NJERU",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-NJERU-V02-KATASENYWA",
+  "code": "NAKA-SC-NAKITOMA-P-NJERU-V02-KATASENYWA",
+  "area_name": "Katasenywa",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-NJERU",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-NJERU-V03-KIRORO",
+  "code": "NAKA-SC-NAKITOMA-P-NJERU-V03-KIRORO",
+  "area_name": "Kiroro",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-NJERU",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-NJERU-V04-MALOMBE",
+  "code": "NAKA-SC-NAKITOMA-P-NJERU-V04-MALOMBE",
+  "area_name": "Malombe",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-NJERU",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ },
+ {
+  "doctype": "Admin Area",
+  "name": "NAKA-SC-NAKITOMA-P-NJERU-V05-NJERU",
+  "code": "NAKA-SC-NAKITOMA-P-NJERU-V05-NJERU",
+  "area_name": "Njeru",
+  "parent_admin_area": "NAKA-SC-NAKITOMA-P-NJERU",
+  "unit_type": "Village",
+  "status": "Active",
+  "valid_from": "2022-07-19"
+ }
+]

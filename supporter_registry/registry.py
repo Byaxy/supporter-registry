@@ -5,6 +5,7 @@ from frappe import _
 from frappe.utils import get_datetime, now_datetime
 
 from supporter_registry.auth import normalise_phone
+from supporter_registry.permissions import is_privileged
 
 SYSTEM_FIELDS = {
 	"name",
@@ -17,12 +18,24 @@ SYSTEM_FIELDS = {
 	"client_uuid",
 	"captured_by",
 	"captured_at",
+	"synced_at",
 	"status",
 	"duplicate_of",
 	"duplicate_score",
+	"verification_note",
 	"verified_by",
 	"verified_at",
 	"anonymized_at",
+	"consent_captured_at",
+	"consent_withdrawn_at",
+	"withdrawal_method",
+	"withdrawal_note",
+}
+UPDATE_IMMUTABLE_FIELDS = {
+	*SYSTEM_FIELDS,
+	"consent_given",
+	"consent_method",
+	"consent_text_version",
 }
 
 
@@ -68,8 +81,9 @@ def get_active_consent_text():
 
 
 def create_supporter(data: dict, preserve_work: bool = False) -> dict:
-	data = dict(data or {})
-	client_uuid = data.get("client_uuid") or frappe.generate_hash(length=32)
+	raw_data = dict(data or {})
+	client_uuid = raw_data.get("client_uuid") or frappe.generate_hash(length=32)
+	data = {key: value for key, value in raw_data.items() if key not in SYSTEM_FIELDS}
 	existing_by_uuid = frappe.db.get_value("Supporter", {"client_uuid": client_uuid}, "name")
 	if existing_by_uuid:
 		return _doc_response(frappe.get_doc("Supporter", existing_by_uuid), "ok")
@@ -77,6 +91,10 @@ def create_supporter(data: dict, preserve_work: bool = False) -> dict:
 	phone = normalise_phone(data.get("phone"))
 	data["phone"] = phone
 	data["client_uuid"] = client_uuid
+	data["captured_by"] = frappe.session.user
+	data["captured_at"] = now_datetime()
+	if data.get("consent_given"):
+		data["consent_captured_at"] = now_datetime()
 
 	existing_phone = frappe.db.get_value(
 		"Supporter",
@@ -99,12 +117,8 @@ def create_supporter(data: dict, preserve_work: bool = False) -> dict:
 	if score and score >= _duplicate_threshold():
 		data["duplicate_score"] = score
 
-	data.setdefault("status", "Pending Review")
+	data["status"] = "Pending Review"
 	data.setdefault("capture_mode", "Online")
-	data.setdefault("captured_by", frappe.session.user)
-	data.setdefault("captured_at", now_datetime())
-	if data.get("consent_given") and not data.get("consent_captured_at"):
-		data["consent_captured_at"] = now_datetime()
 	if not data.get("consent_text_version"):
 		active = get_active_consent_text()
 		if active:
@@ -120,8 +134,20 @@ def update_supporter(name: str, data: dict, base_modified: str | None = None) ->
 	if base_modified and get_datetime(doc.modified) != get_datetime(base_modified):
 		return _doc_response(doc, "conflict")
 
-	for key, value in (data or {}).items():
-		if key in SYSTEM_FIELDS:
+	data = dict(data or {})
+	original_phone = doc.phone
+	original_alt_phone = doc.alt_phone
+
+	phone_changed = "phone" in data and _phone_differs(original_phone, data.get("phone"))
+	alt_phone_changed = "alt_phone" in data and _phone_differs(original_alt_phone, data.get("alt_phone"))
+	if (phone_changed or alt_phone_changed) and not is_privileged(frappe.session.user):
+		frappe.throw(
+			_("Only registry administrators can change phone numbers."),
+			frappe.PermissionError,
+		)
+
+	for key, value in data.items():
+		if key in UPDATE_IMMUTABLE_FIELDS:
 			continue
 		if key == "top_issues":
 			doc.set("top_issues", value)
@@ -129,7 +155,28 @@ def update_supporter(name: str, data: dict, base_modified: str | None = None) ->
 			doc.set(key, value)
 
 	doc.save()
+	if phone_changed:
+		doc.add_comment(
+			"Comment",
+			_("Phone changed from {0} to {1}.").format(original_phone, doc.phone),
+		)
+	if alt_phone_changed:
+		doc.add_comment(
+			"Comment",
+			_("Alternate phone changed from {0} to {1}.").format(
+				original_alt_phone or _("None"), doc.alt_phone or _("None")
+			),
+		)
 	return _doc_response(doc, "ok")
+
+
+def _phone_differs(current: str | None, value) -> bool:
+	if value in (None, ""):
+		return bool(current)
+	try:
+		return normalise_phone(value) != current
+	except frappe.ValidationError:
+		return True
 
 
 def withdraw_supporter(name: str, method: str, note: str | None = None) -> dict:

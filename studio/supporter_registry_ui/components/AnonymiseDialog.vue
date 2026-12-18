@@ -23,19 +23,32 @@
 						{{ source?.full_name || "Supporter" }} · {{ source?.phone || "No phone" }}
 					</p>
 				</div>
-				<button type="button" class="text-sm" style="color: var(--ink-gray-6)" @click="$emit('close')">
+				<button
+					type="button"
+					class="text-sm"
+					style="color: var(--ink-gray-6)"
+					@click="$emit('close')"
+				>
 					Close
 				</button>
 			</div>
 
 			<div class="flex flex-col gap-4 px-5 py-4">
-				<p class="rounded-md px-3 py-2 text-sm" style="background: var(--surface-red-2); color: var(--ink-red-8)">
-					This permanently clears identity, contact, notes, GPS, device, and interaction notes.
-					Area and aggregate demographics remain. This cannot be undone.
+				<p
+					class="rounded-md px-3 py-2 text-sm"
+					style="background: var(--surface-red-2); color: var(--ink-red-8)"
+				>
+					This permanently clears identity, contact, notes, GPS, device, and interaction
+					notes. Area and aggregate demographics remain. This cannot be undone.
 				</p>
 				<label class="flex flex-col gap-1 text-sm" style="color: var(--ink-gray-7)">
 					Erasure verification note
-					<textarea v-model="note" :class="inputClass" rows="3" placeholder="Record how the erasure request was verified"></textarea>
+					<textarea
+						v-model="note"
+						:class="inputClass"
+						rows="3"
+						placeholder="Record how the erasure request was verified"
+					></textarea>
 				</label>
 				<p v-if="error" class="text-sm" style="color: var(--ink-red-7)">{{ error }}</p>
 			</div>
@@ -86,7 +99,7 @@ watch(
 		if (!open) return;
 		note.value = "";
 		error.value = "";
-	},
+	}
 );
 
 async function submit() {

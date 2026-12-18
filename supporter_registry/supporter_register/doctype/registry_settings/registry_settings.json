@@ -4,9 +4,7 @@
  "field_order": [
   "min_aggregate_count",
   "duplicate_name_threshold",
-  "app_min_version",
-  "data_controller_name",
-  "dpo_contact"
+  "app_min_version"
  ],
  "fields": [
   {
@@ -28,16 +26,6 @@
    "fieldname": "app_min_version",
    "fieldtype": "Data",
    "label": "App Minimum Version"
-  },
-  {
-   "fieldname": "data_controller_name",
-   "fieldtype": "Data",
-   "label": "Data Controller Name"
-  },
-  {
-   "fieldname": "dpo_contact",
-   "fieldtype": "Data",
-   "label": "DPO Contact"
   }
  ],
  "issingle": 1,

@@ -87,7 +87,7 @@
           "label": "My supporters",
           "route": "/supporters"
          },
-         "visibilityCondition": "boot.roles.includes('Field Agent') || boot.can_review || boot.roles.includes('Registry Admin') || boot.roles.includes('System Manager')"
+         "visibilityCondition": "boot.roles.includes('Field Agent') || boot.roles.includes('Principal') || boot.can_review || boot.roles.includes('Registry Admin') || boot.roles.includes('System Manager')"
         },
         {
          "componentId": "SidebarItem-followups",
@@ -97,7 +97,7 @@
           "label": "Follow-ups",
           "route": "/follow-ups"
          },
-         "visibilityCondition": "boot.roles.includes('Field Agent') || boot.can_review || boot.roles.includes('Registry Admin') || boot.roles.includes('System Manager')"
+         "visibilityCondition": "boot.roles.includes('Field Agent') || boot.roles.includes('Principal') || boot.can_review || boot.roles.includes('Registry Admin') || boot.roles.includes('System Manager')"
         },
         {
          "componentId": "SidebarItem-review",
@@ -128,16 +128,6 @@
           "route": "/reports"
          },
          "visibilityCondition": "boot.can_view_dashboards"
-        },
-        {
-         "componentId": "SidebarItem-exports",
-         "componentName": "SidebarItem",
-         "componentProps": {
-          "icon": "lucide-download",
-          "label": "Exports",
-          "route": "/exports"
-         },
-         "visibilityCondition": "boot.can_export"
         },
         {
          "componentId": "SidebarItem-dashboard",

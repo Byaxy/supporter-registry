@@ -28,12 +28,16 @@ function canOpen(pageName: string | undefined, boot: any) {
 	if (pageName === "Field Home") return isAdmin(roles) || hasRole(roles, "Field Agent")
 	if (pageName === "New Supporter") return Boolean(boot.can_create_supporter)
 	if (["My Supporters", "Supporter", "Follow Ups"].includes(pageName)) {
-		return isAdmin(roles) || hasRole(roles, "Field Agent") || Boolean(boot.can_review)
+		return (
+			isAdmin(roles) ||
+			hasRole(roles, "Field Agent") ||
+			hasRole(roles, "Principal") ||
+			Boolean(boot.can_review)
+		)
 	}
 	if (pageName === "Review Home") return Boolean(boot.can_review)
 	if (pageName === "Agents") return Boolean(boot.can_manage_agents)
 	if (pageName === "Reports") return Boolean(boot.can_view_dashboards)
-	if (pageName === "Exports") return Boolean(boot.can_export)
 	if (pageName === "Dashboard") return Boolean(boot.can_view_dashboards)
 	return true
 }

@@ -2,10 +2,10 @@
 
 ## Operations
 
-- `runbooks/deployment.md` — build, migrate, backup, smoke, rollback.
+- `runbooks/deployment.md` — build, migrate, backup, smoke, rollback for Frappe Cloud.
 - `runbooks/backup-restore.md` — backup result and restore drill status.
-- `runbooks/operations.md` — agent onboarding, password reset, duplicate merge, withdrawal, anonymisation, export, and incident handling.
-- `drills.md` — duplicate, withdrawal, and export drill record.
+- `runbooks/operations.md` — agent onboarding, password reset, duplicate merge, withdrawal, anonymisation, and incident handling.
+- `drills.md` — duplicate and withdrawal drill record.
 
 ## Assurance
 
@@ -18,7 +18,8 @@
 - `training/coordinator-quickstart.md`
 - `uat-checklist.md`
 - `production-checklist.md`
+- `demo-e2e-nakasongola.md` — seeded Nakasongola demo runbook.
 
 ## Status
 
-Local hardening is complete. Production rollout remains blocked by external legal sign-off, real-agent UAT, a committed deployment target, and deferred hosting/backup decisions.
+Legal approval is completed and Frappe Cloud is the fixed hosting target. Production rollout remains gated by real-agent UAT, restore-drill verification, and deployment sign-off.

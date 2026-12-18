@@ -3,6 +3,7 @@ from frappe import _
 
 from supporter_registry.api.v1.common import (
 	doc_response,
+	log_bulk_view,
 	page_values,
 	parse_write,
 	require_area_in_scope,
@@ -120,6 +121,18 @@ def list_supporters(
 		order_by="modified desc",
 		limit_start=(page - 1) * page_size,
 		limit_page_length=page_size,
+	)
+	log_bulk_view(
+		"Supporter List",
+		{
+			"status": status,
+			"village": village,
+			"area": area,
+			"search": search,
+			"page": page,
+			"page_size": page_size,
+		},
+		len(rows),
 	)
 	return {"rows": rows, "page": page, "page_size": page_size}
 

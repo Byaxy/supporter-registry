@@ -1,7 +1,9 @@
 <template>
 	<div class="flex flex-col gap-5">
 		<div class="flex flex-col gap-1">
-			<h2 class="text-xl font-semibold" style="color: var(--ink-gray-9)">Coordinator review</h2>
+			<h2 class="text-xl font-semibold" style="color: var(--ink-gray-9)">
+				Coordinator review
+			</h2>
 			<p class="text-sm" style="color: var(--ink-gray-5)">
 				Verify records, resolve duplicates, and check paper entries in your area.
 			</p>
@@ -14,8 +16,13 @@
 				type="button"
 				class="rounded-lg p-4 text-left"
 				:style="{
-					background: active === category.key ? 'var(--surface-gray-3)' : 'var(--surface-gray-1)',
-					border: '1px solid ' + (active === category.key ? 'var(--outline-gray-3)' : 'transparent'),
+					background:
+						active === category.key
+							? 'var(--surface-gray-3)'
+							: 'var(--surface-gray-1)',
+					border:
+						'1px solid ' +
+						(active === category.key ? 'var(--outline-gray-3)' : 'transparent'),
 				}"
 				@click="switchCategory(category.key)"
 			>
@@ -43,7 +50,11 @@
 			<div class="flex flex-col gap-1 text-sm" style="color: var(--ink-gray-7)">
 				Category
 				<select v-model="active" :class="inputClass" @change="switchCategory(active)">
-					<option v-for="category in categories" :key="category.key" :value="category.key">
+					<option
+						v-for="category in categories"
+						:key="category.key"
+						:value="category.key"
+					>
 						{{ category.label }}
 					</option>
 				</select>
@@ -116,7 +127,11 @@
 					</button>
 				</div>
 			</div>
-			<p v-if="loading" class="px-4 py-10 text-center text-sm" style="color: var(--ink-gray-5)">
+			<p
+				v-if="loading"
+				class="px-4 py-10 text-center text-sm"
+				style="color: var(--ink-gray-5)"
+			>
 				Loading review queue...
 			</p>
 			<p

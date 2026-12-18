@@ -6,7 +6,6 @@ from frappe.utils import getdate, today
 PRIVILEGED_ROLES = {"System Manager", "Registry Admin"}
 REVIEW_ROLES = {"System Manager", "Registry Admin", "Campaign Manager", "Area Coordinator"}
 CREATE_ROLES = {"System Manager", "Registry Admin", "Field Agent", "Area Coordinator"}
-EXPORT_ROLES = {"System Manager", "Registry Admin", "Campaign Manager"}
 AGENT_MANAGER_ROLES = {
 	"System Manager",
 	"Registry Admin",
@@ -27,8 +26,6 @@ AGENT_EDITABLE_FIELDS = {
 	"sex",
 	"age_bracket",
 	"date_of_birth",
-	"phone",
-	"alt_phone",
 	"village",
 	"polling_station",
 	"residence_note",
@@ -43,9 +40,6 @@ AGENT_EDITABLE_FIELDS = {
 	"willing_volunteer",
 	"willing_polling_agent",
 	"preferred_channel",
-	"consent_given",
-	"consent_method",
-	"consent_text_version",
 	"gps_lat",
 	"gps_lng",
 	"app_version",
@@ -68,11 +62,6 @@ def has_role(user: str | None, role: str) -> bool:
 def can_review(user: str | None = None) -> bool:
 	user = user or frappe.session.user
 	return bool(REVIEW_ROLES.intersection(frappe.get_roles(user)))
-
-
-def can_export(user: str | None = None) -> bool:
-	user = user or frappe.session.user
-	return bool(EXPORT_ROLES.intersection(frappe.get_roles(user)))
 
 
 def can_anonymize(user: str | None = None) -> bool:

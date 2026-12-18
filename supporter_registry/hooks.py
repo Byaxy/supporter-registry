@@ -298,6 +298,9 @@ fixtures = [
 		"dt": "Consent Text",
 	},
 	{
+		"dt": "Issue",
+	},
+	{
 		"dt": "Role",
 		"filters": [
 			[

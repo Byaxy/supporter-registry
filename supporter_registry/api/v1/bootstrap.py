@@ -5,7 +5,6 @@ from supporter_registry.api.v1.common import require_login
 from supporter_registry.permissions import (
 	can_anonymize,
 	can_create_supporter,
-	can_export,
 	can_manage_agents,
 	can_review,
 	can_view_dashboards,
@@ -66,7 +65,6 @@ def get() -> dict:
 		),
 		"issues": issues,
 		"can_review": can_review(user),
-		"can_export": can_export(user),
 		"can_anonymize": can_anonymize(user),
 		"can_create_supporter": can_create_supporter(user),
 		"can_view_dashboards": can_view_dashboards(user),

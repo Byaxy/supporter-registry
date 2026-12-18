@@ -1,0 +1,1546 @@
+[
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KISUUMA-1-001",
+  "code": "EC21-044-KISUUMA-1-001",
+  "station_name": "Bagaya P. School",
+  "parish": "NAKA-SC-KALONGO-P-KISUUMA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-BAMUGOLODDE-1-002",
+  "code": "EC21-044-BAMUGOLODDE-1-002",
+  "station_name": "Bamugolodde Pri. Sch.",
+  "parish": "NAKA-SC-KALONGO-P-BAMUGOLODDE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KATUUGO-SOUTH-WARD-1-003",
+  "code": "EC21-044-KATUUGO-SOUTH-WARD-1-003",
+  "station_name": "Bamusuuta",
+  "parish": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-ZENGEBE-WARD-1-004",
+  "code": "EC21-044-ZENGEBE-WARD-1-004",
+  "station_name": "Cornerstone Pri. School",
+  "parish": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NORTH-WARD-1-005",
+  "code": "EC21-044-NORTH-WARD-1-005",
+  "station_name": "Ddagala Rc Primary School",
+  "parish": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MBAARI-WARD-1-006",
+  "code": "EC21-044-MBAARI-WARD-1-006",
+  "station_name": "Kabasombwa Redeemed Church",
+  "parish": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-BUJJABE-1-007",
+  "code": "EC21-044-BUJJABE-1-007",
+  "station_name": "Kaikanga P/S",
+  "parish": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAKOOGE-NORTH-WARD-1-008",
+  "code": "EC21-044-KAKOOGE-NORTH-WARD-1-008",
+  "station_name": "Kakooge Gombolola Hq - Kikadde Compound",
+  "parish": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KISWEERA-MAYINDA-1-009",
+  "code": "EC21-044-KISWEERA-MAYINDA-1-009",
+  "station_name": "Kakoola P/S",
+  "parish": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAMIRAMPANGO-1-010",
+  "code": "EC21-044-KAMIRAMPANGO-1-010",
+  "station_name": "Kalalu P/S",
+  "parish": "NAKA-SC-KALONGO-P-KAMIRAMPANGO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KALENGEDDE-1-011",
+  "code": "EC21-044-KALENGEDDE-1-011",
+  "station_name": "Kalengede Station",
+  "parish": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAMUNIINA-1-012",
+  "code": "EC21-044-KAMUNIINA-1-012",
+  "station_name": "Kamunina P.S.",
+  "parish": "NAKA-SC-WABINYONYI-P-KAMUNIINA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KATUUGO-NORTH-WARD-1-013",
+  "code": "EC21-044-KATUUGO-NORTH-WARD-1-013",
+  "station_name": "Kasambya Ffene Tree",
+  "parish": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KASOZI-1-014",
+  "code": "EC21-044-KASOZI-1-014",
+  "station_name": "Kasozi P/S",
+  "parish": "NAKA-SC-NAKITOMA-P-KASOZI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KATUUGO-CENTRAL-WARD-1-015",
+  "code": "EC21-044-KATUUGO-CENTRAL-WARD-1-015",
+  "station_name": "Katuugo Central (A - M)",
+  "parish": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-CENTRAL-WARD-1-016",
+  "code": "EC21-044-CENTRAL-WARD-1-016",
+  "station_name": "Kazwaama R/C Pri. School",
+  "parish": "NAKA-TC-KAZWAMA-P-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAKASONGOLA-WEST-WAR-1-017",
+  "code": "EC21-044-NAKASONGOLA-WEST-WAR-1-017",
+  "station_name": "Kibira Pri. Sch.",
+  "parish": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIBIRA-WARD-1-018",
+  "code": "EC21-044-KIBIRA-WARD-1-018",
+  "station_name": "Kibira T/C",
+  "parish": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIGEJJO-1-019",
+  "code": "EC21-044-KIGEJJO-1-019",
+  "station_name": "Kigejjo P. School",
+  "parish": "NAKA-SC-KALONGO-P-KIGEJJO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIKOOGE-1-020",
+  "code": "EC21-044-KIKOOGE-1-020",
+  "station_name": "Kikooge Trading Centre",
+  "parish": "NAKA-SC-LWABIYATA-P-KIKOOGE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-BAMUSUUTA-1-021",
+  "code": "EC21-044-BAMUSUUTA-1-021",
+  "station_name": "Kinoni",
+  "parish": "NAKA-SC-KAKOOGE-P-BAMUSUUTA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIRALAMBA-WARD-1-022",
+  "code": "EC21-044-KIRALAMBA-WARD-1-022",
+  "station_name": "Kiralamba C.O.U.",
+  "parish": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYABUTAIKA-1-023",
+  "code": "EC21-044-KYABUTAIKA-1-023",
+  "station_name": "Kiranga Primary School",
+  "parish": "NAKA-SC-KAKOOGE-P-KYABUTAIKA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KISAALIZI-1-024",
+  "code": "EC21-044-KISAALIZI-1-024",
+  "station_name": "Kisalizi Health Centre Ii",
+  "parish": "NAKA-SC-LWAMPANGA-P-KISAALIZI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KISWERWA-WARD-1-025",
+  "code": "EC21-044-KISWERWA-WARD-1-025",
+  "station_name": "Kiswera Non Formal School",
+  "parish": "NAKA-TC-MAYIRIKITI-P-KISWERWA-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WANZOGI-1-026",
+  "code": "EC21-044-WANZOGI-1-026",
+  "station_name": "Kitaleeba T/C",
+  "parish": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WEST-WARD-1-027",
+  "code": "EC21-044-WEST-WARD-1-027",
+  "station_name": "Kitaleeba T/C",
+  "parish": "NAKA-TC-KAZWAMA-P-WEST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIGWERI-1-028",
+  "code": "EC21-044-KIGWERI-1-028",
+  "station_name": "Kitamba T/C",
+  "parish": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIWAMBYA-1-029",
+  "code": "EC21-044-KIWAMBYA-1-029",
+  "station_name": "Kiwambya Primary School",
+  "parish": "NAKA-SC-KALONGO-P-KIWAMBYA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYAMUYINGO-1-030",
+  "code": "EC21-044-KYAMUYINGO-1-030",
+  "station_name": "Kyabaganga P/S",
+  "parish": "NAKA-SC-WABINYONYI-P-KYAMUYINGO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYAMUKONDA-1-031",
+  "code": "EC21-044-KYAMUKONDA-1-031",
+  "station_name": "Kyabalamukya P/S",
+  "parish": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAGERI-1-032",
+  "code": "EC21-044-KAGERI-1-032",
+  "station_name": "Kyakadoko P/S",
+  "parish": "NAKA-SC-WABINYONYI-P-KAGERI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-IRIMA-1-033",
+  "code": "EC21-044-IRIMA-1-033",
+  "station_name": "Kyalusaka P/S",
+  "parish": "NAKA-SC-KALUNGI-P-IRIMA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYANKONWA-1-034",
+  "code": "EC21-044-KYANKONWA-1-034",
+  "station_name": "Kyalweza P/S",
+  "parish": "NAKA-SC-KAKOOGE-P-KYANKONWA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAMIIKA-1-035",
+  "code": "EC21-044-NAMIIKA-1-035",
+  "station_name": "Kyambogo Market",
+  "parish": "NAKA-SC-LWABIYATA-P-NAMIIKA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYAMBOGO-1-036",
+  "code": "EC21-044-KYAMBOGO-1-036",
+  "station_name": "Kyambogo Primary School",
+  "parish": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAMUNGOLO-1-037",
+  "code": "EC21-044-NAMUNGOLO-1-037",
+  "station_name": "Lutengo Pri. School",
+  "parish": "NAKA-SC-KALUNGI-P-NAMUNGOLO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-CENTRAL-WARD-1-038",
+  "code": "EC21-044-CENTRAL-WARD-1-038",
+  "station_name": "Mayirikiti Pri.Sch",
+  "parish": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MIGEERA-CENTRAL-WARD-1-039",
+  "code": "EC21-044-MIGEERA-CENTRAL-WARD-1-039",
+  "station_name": "Migyera Taxi Park",
+  "parish": "NAKA-TC-MIGEERA-P-MIGEERA-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MIGEERA-WEST-WARD-1-040",
+  "code": "EC21-044-MIGEERA-WEST-WARD-1-040",
+  "station_name": "Migyera Umea P. Sch.",
+  "parish": "NAKA-TC-MIGEERA-P-MIGEERA-WEST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KATUBBA-1-041",
+  "code": "EC21-044-KATUBBA-1-041",
+  "station_name": "Moone T/C",
+  "parish": "NAKA-SC-NABISWERA-P-KATUBBA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KANSIIRA-1-042",
+  "code": "EC21-044-KANSIIRA-1-042",
+  "station_name": "Mpumwire Tree Shade",
+  "parish": "NAKA-SC-LWABIYATA-P-KANSIIRA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MULONZI-1-043",
+  "code": "EC21-044-MULONZI-1-043",
+  "station_name": "Mulonzi P.School",
+  "parish": "NAKA-SC-NABISWERA-P-MULONZI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KABAALE-WARD-1-044",
+  "code": "EC21-044-KABAALE-WARD-1-044",
+  "station_name": "Mulungi-Omu Pri. Sch.",
+  "parish": "NAKA-TC-KAKOOGE-P-KABAALE-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYANGOGOLO-1-045",
+  "code": "EC21-044-KYANGOGOLO-1-045",
+  "station_name": "Nabiswera S/C Hqtrs.",
+  "parish": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAKASONGOLA-CENTRAL--1-046",
+  "code": "EC21-044-NAKASONGOLA-CENTRAL--1-046",
+  "station_name": "Nakasongola Comm. Centre [A-M]",
+  "parish": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAKAYONZA-1-047",
+  "code": "EC21-044-NAKAYONZA-1-047",
+  "station_name": "Nakayonza P. School",
+  "parish": "NAKA-SC-LWABIYATA-P-NAKAYONZA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NALUKONGE-1-048",
+  "code": "EC21-044-NALUKONGE-1-048",
+  "station_name": "Nalukonge Trading Centre",
+  "parish": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAMAASA-1-049",
+  "code": "EC21-044-NAMAASA-1-049",
+  "station_name": "Namaasa Station",
+  "parish": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIWEMBI-1-050",
+  "code": "EC21-044-KIWEMBI-1-050",
+  "station_name": "Namukago P.S.",
+  "parish": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NJERU-1-051",
+  "code": "EC21-044-NJERU-1-051",
+  "station_name": "Njeru T/C",
+  "parish": "NAKA-SC-NAKITOMA-P-NJERU",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYEYINDULA-1-052",
+  "code": "EC21-044-KYEYINDULA-1-052",
+  "station_name": "Ntuuti T/C",
+  "parish": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-EAST-WARD-1-053",
+  "code": "EC21-044-EAST-WARD-1-053",
+  "station_name": "Runyu T/C",
+  "parish": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-SIKYE-1-054",
+  "code": "EC21-044-SIKYE-1-054",
+  "station_name": "Rwenyana Primary School",
+  "parish": "NAKA-SC-WABINYONYI-P-SIKYE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-SASIIRA-1-055",
+  "code": "EC21-044-SASIIRA-1-055",
+  "station_name": "Sasira P.School",
+  "parish": "NAKA-SC-WABINYONYI-P-SASIIRA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MIGEERA-EAST-WARD-1-056",
+  "code": "EC21-044-MIGEERA-EAST-WARD-1-056",
+  "station_name": "Sda Church East A",
+  "parish": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MIGEERA-NORTH-WARD-1-057",
+  "code": "EC21-044-MIGEERA-NORTH-WARD-1-057",
+  "station_name": "St. Lawrence Migyera Roman Cath. Pri. Sch.",
+  "parish": "NAKA-TC-MIGEERA-P-MIGEERA-NORTH-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WABIGALO-1-058",
+  "code": "EC21-044-WABIGALO-1-058",
+  "station_name": "Wabigalo P.School A",
+  "parish": "NAKA-SC-WABINYONYI-P-WABIGALO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAKASONGOLA-EAST-WAR-1-059",
+  "code": "EC21-044-NAKASONGOLA-EAST-WAR-1-059",
+  "station_name": "Wabinyonyi Sda P.School",
+  "parish": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIWONGOIRE-1-060",
+  "code": "EC21-044-KIWONGOIRE-1-060",
+  "station_name": "Wabulime P/S",
+  "parish": "NAKA-SC-WABINYONYI-P-KIWONGOIRE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WAJJALA-1-061",
+  "code": "EC21-044-WAJJALA-1-061",
+  "station_name": "Wajjala P/S",
+  "parish": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WAMPITI-1-062",
+  "code": "EC21-044-WAMPITI-1-062",
+  "station_name": "Wampiti P. School Compound",
+  "parish": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAKOOGE-CENTRAL-WARD-1-063",
+  "code": "EC21-044-KAKOOGE-CENTRAL-WARD-1-063",
+  "station_name": "Y.M.C.A Kakooge",
+  "parish": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIGEJJO-2-064",
+  "code": "EC21-044-KIGEJJO-2-064",
+  "station_name": "Bulwandi P. School",
+  "parish": "NAKA-SC-KALONGO-P-KIGEJJO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAKASONGOLA-CENTRAL--2-065",
+  "code": "EC21-044-NAKASONGOLA-CENTRAL--2-065",
+  "station_name": "Buruli Quarters",
+  "parish": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KATUBBA-2-066",
+  "code": "EC21-044-KATUBBA-2-066",
+  "station_name": "Busone Pri. Sch.",
+  "parish": "NAKA-SC-NABISWERA-P-KATUBBA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-EAST-WARD-2-067",
+  "code": "EC21-044-EAST-WARD-2-067",
+  "station_name": "Butemanya Primary School",
+  "parish": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NJERU-2-068",
+  "code": "EC21-044-NJERU-2-068",
+  "station_name": "Butuuti P/S",
+  "parish": "NAKA-SC-NAKITOMA-P-NJERU",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-IRIMA-2-069",
+  "code": "EC21-044-IRIMA-2-069",
+  "station_name": "Irima Primary School",
+  "parish": "NAKA-SC-KALUNGI-P-IRIMA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIWEMBI-2-070",
+  "code": "EC21-044-KIWEMBI-2-070",
+  "station_name": "Irimba Kasana Church",
+  "parish": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KABAALE-WARD-2-071",
+  "code": "EC21-044-KABAALE-WARD-2-071",
+  "station_name": "Kabaale Catholic Church",
+  "parish": "NAKA-TC-KAKOOGE-P-KABAALE-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KABAZI-WARD-2-072",
+  "code": "EC21-044-KABAZI-WARD-2-072",
+  "station_name": "Kabazi P/S",
+  "parish": "NAKA-TC-MAYIRIKITI-P-KABAZI-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAGERI-2-073",
+  "code": "EC21-044-KAGERI-2-073",
+  "station_name": "Kageri Primary School",
+  "parish": "NAKA-SC-WABINYONYI-P-KAGERI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAKOOGE-CENTRAL-WARD-2-074",
+  "code": "EC21-044-KAKOOGE-CENTRAL-WARD-2-074",
+  "station_name": "Kakooge Pri. Sch.",
+  "parish": "NAKA-TC-KAKOOGE-P-KAKOOGE-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAMIRAMPANGO-2-075",
+  "code": "EC21-044-KAMIRAMPANGO-2-075",
+  "station_name": "Kamirampango P. School",
+  "parish": "NAKA-SC-KALONGO-P-KAMIRAMPANGO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYAMBOGO-2-076",
+  "code": "EC21-044-KYAMBOGO-2-076",
+  "station_name": "Kamuwanula Umea Pri. School",
+  "parish": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KANSIIRA-2-077",
+  "code": "EC21-044-KANSIIRA-2-077",
+  "station_name": "Kansira P.School",
+  "parish": "NAKA-SC-LWABIYATA-P-KANSIIRA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYANGOGOLO-2-078",
+  "code": "EC21-044-KYANGOGOLO-2-078",
+  "station_name": "Kanyonyi P/S",
+  "parish": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KALENGEDDE-2-079",
+  "code": "EC21-044-KALENGEDDE-2-079",
+  "station_name": "Kateebe P/S",
+  "parish": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KATUUGO-CENTRAL-WARD-2-080",
+  "code": "EC21-044-KATUUGO-CENTRAL-WARD-2-080",
+  "station_name": "Katuugo Central (N - Z)",
+  "parish": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KISUUMA-2-081",
+  "code": "EC21-044-KISUUMA-2-081",
+  "station_name": "Kibbanja Local Market Area",
+  "parish": "NAKA-SC-KALONGO-P-KISUUMA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-BAMUGOLODDE-2-082",
+  "code": "EC21-044-BAMUGOLODDE-2-082",
+  "station_name": "Kiranga P/S",
+  "parish": "NAKA-SC-KALONGO-P-BAMUGOLODDE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAKAYONZA-2-083",
+  "code": "EC21-044-NAKAYONZA-2-083",
+  "station_name": "Kirenge Market",
+  "parish": "NAKA-SC-LWABIYATA-P-NAKAYONZA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAKOOGE-NORTH-WARD-2-084",
+  "code": "EC21-044-KAKOOGE-NORTH-WARD-2-084",
+  "station_name": "Kirowooza Pri. School",
+  "parish": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-LWAMPANGA-WARD-2-085",
+  "code": "EC21-044-LWAMPANGA-WARD-2-085",
+  "station_name": "Kisenyi Kidandali Market",
+  "parish": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KISWEERA-MAYINDA-2-086",
+  "code": "EC21-044-KISWEERA-MAYINDA-2-086",
+  "station_name": "Kiswera Mainda P/S",
+  "parish": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WAJJALA-2-087",
+  "code": "EC21-044-WAJJALA-2-087",
+  "station_name": "Kitaleba Non-Formal P/S",
+  "parish": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-ZENGEBE-WARD-2-088",
+  "code": "EC21-044-ZENGEBE-WARD-2-088",
+  "station_name": "Kiyanja Market",
+  "parish": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIBIRA-WARD-2-089",
+  "code": "EC21-044-KIBIRA-WARD-2-089",
+  "station_name": "Kyabutayika Pri. Sch.",
+  "parish": "NAKA-TC-KAKOOGE-P-KIBIRA-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIGWERI-2-090",
+  "code": "EC21-044-KIGWERI-2-090",
+  "station_name": "Kyakatono (Mango Tree Shade)",
+  "parish": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIRALAMBA-WARD-2-091",
+  "code": "EC21-044-KIRALAMBA-WARD-2-091",
+  "station_name": "Kyamalimbye Mukooge Tree",
+  "parish": "NAKA-TC-KATUUGO-P-KIRALAMBA-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYAMUKONDA-2-092",
+  "code": "EC21-044-KYAMUKONDA-2-092",
+  "station_name": "Kyamukonda P.School A",
+  "parish": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYAMUYINGO-2-093",
+  "code": "EC21-044-KYAMUYINGO-2-093",
+  "station_name": "Kyamuyingo Chance School",
+  "parish": "NAKA-SC-WABINYONYI-P-KYAMUYINGO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYANKONWA-2-094",
+  "code": "EC21-044-KYANKONWA-2-094",
+  "station_name": "Kyandyaga P/S",
+  "parish": "NAKA-SC-KAKOOGE-P-KYANKONWA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KATUUGO-NORTH-WARD-2-095",
+  "code": "EC21-044-KATUUGO-NORTH-WARD-2-095",
+  "station_name": "Kyankonwa C.O.U",
+  "parish": "NAKA-TC-KATUUGO-P-KATUUGO-NORTH-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KISAALIZI-2-096",
+  "code": "EC21-044-KISAALIZI-2-096",
+  "station_name": "Kyebisire P/S",
+  "parish": "NAKA-SC-LWAMPANGA-P-KISAALIZI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYEYINDULA-2-097",
+  "code": "EC21-044-KYEYINDULA-2-097",
+  "station_name": "Kyeyindula Parish Hqrs. B",
+  "parish": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-CENTRAL-WARD-2-098",
+  "code": "EC21-044-CENTRAL-WARD-2-098",
+  "station_name": "Mayirikiti Redeemed Church",
+  "parish": "NAKA-TC-MAYIRIKITI-P-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAMUNIINA-2-099",
+  "code": "EC21-044-KAMUNIINA-2-099",
+  "station_name": "Mitanzi Primary School",
+  "parish": "NAKA-SC-WABINYONYI-P-KAMUNIINA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-SASIIRA-2-100",
+  "code": "EC21-044-SASIIRA-2-100",
+  "station_name": "Naitondo",
+  "parish": "NAKA-SC-WABINYONYI-P-SASIIRA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAKASONGOLA-EAST-WAR-2-101",
+  "code": "EC21-044-NAKASONGOLA-EAST-WAR-2-101",
+  "station_name": "Nakajooga Tree Shade",
+  "parish": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MBAARI-WARD-2-102",
+  "code": "EC21-044-MBAARI-WARD-2-102",
+  "station_name": "Nakalikiirya Non-Formal Sch.",
+  "parish": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAMUNGOLO-2-103",
+  "code": "EC21-044-NAMUNGOLO-2-103",
+  "station_name": "Nakataka P/S",
+  "parish": "NAKA-SC-KALUNGI-P-NAMUNGOLO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NALUKONGE-2-104",
+  "code": "EC21-044-NALUKONGE-2-104",
+  "station_name": "Nakatoogo P/S",
+  "parish": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NORTH-WARD-2-105",
+  "code": "EC21-044-NORTH-WARD-2-105",
+  "station_name": "Nakatuba Primary School",
+  "parish": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIWAMBYA-2-106",
+  "code": "EC21-044-KIWAMBYA-2-106",
+  "station_name": "Nalubobya T\\C",
+  "parish": "NAKA-SC-KALONGO-P-KIWAMBYA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAMIIKA-2-107",
+  "code": "EC21-044-NAMIIKA-2-107",
+  "station_name": "Namika P. School",
+  "parish": "NAKA-SC-LWABIYATA-P-NAMIIKA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIKOOGE-2-108",
+  "code": "EC21-044-KIKOOGE-2-108",
+  "station_name": "Ndayiga T/C",
+  "parish": "NAKA-SC-LWABIYATA-P-KIKOOGE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MIGEERA-EAST-WARD-2-109",
+  "code": "EC21-044-MIGEERA-EAST-WARD-2-109",
+  "station_name": "Sda Church East B",
+  "parish": "NAKA-TC-MIGEERA-P-MIGEERA-EAST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-SIKYE-2-110",
+  "code": "EC21-044-SIKYE-2-110",
+  "station_name": "Sikye P. School",
+  "parish": "NAKA-SC-WABINYONYI-P-SIKYE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-BUJJABE-2-111",
+  "code": "EC21-044-BUJJABE-2-111",
+  "station_name": "St. Luke Church Bugaramwa",
+  "parish": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAKASONGOLA-WEST-WAR-2-112",
+  "code": "EC21-044-NAKASONGOLA-WEST-WAR-2-112",
+  "station_name": "Wabbale Pri. Sch.",
+  "parish": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-WEST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WABIGALO-2-113",
+  "code": "EC21-044-WABIGALO-2-113",
+  "station_name": "Wabigalo P/S B",
+  "parish": "NAKA-SC-WABINYONYI-P-WABIGALO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAMAASA-2-114",
+  "code": "EC21-044-NAMAASA-2-114",
+  "station_name": "Wabusaana P/S",
+  "parish": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KATUUGO-SOUTH-WARD-2-115",
+  "code": "EC21-044-KATUUGO-SOUTH-WARD-2-115",
+  "station_name": "Wakakooli",
+  "parish": "NAKA-TC-KATUUGO-P-KATUUGO-SOUTH-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WAMPITI-2-116",
+  "code": "EC21-044-WAMPITI-2-116",
+  "station_name": "Wampiti P. School Playground",
+  "parish": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WANZOGI-2-117",
+  "code": "EC21-044-WANZOGI-2-117",
+  "station_name": "Wanzogi P. School",
+  "parish": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAKASONGOLA-CENTRAL--3-118",
+  "code": "EC21-044-NAKASONGOLA-CENTRAL--3-118",
+  "station_name": "Boma Grounds",
+  "parish": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIWAMBYA-3-119",
+  "code": "EC21-044-KIWAMBYA-3-119",
+  "station_name": "Budengedde P/S",
+  "parish": "NAKA-SC-KALONGO-P-KIWAMBYA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYAMBOGO-3-120",
+  "code": "EC21-044-KYAMBOGO-3-120",
+  "station_name": "Buseebwe P/S",
+  "parish": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYAMUKONDA-3-121",
+  "code": "EC21-044-KYAMUKONDA-3-121",
+  "station_name": "Buyamba P/S",
+  "parish": "NAKA-SC-NABISWERA-P-KYAMUKONDA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KISUUMA-3-122",
+  "code": "EC21-044-KISUUMA-3-122",
+  "station_name": "Focus Junior School Kireka",
+  "parish": "NAKA-SC-KALONGO-P-KISUUMA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-IRIMA-3-123",
+  "code": "EC21-044-IRIMA-3-123",
+  "station_name": "Junda Primary School",
+  "parish": "NAKA-SC-KALUNGI-P-IRIMA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAGERI-3-124",
+  "code": "EC21-044-KAGERI-3-124",
+  "station_name": "Kabugenda Bowa",
+  "parish": "NAKA-SC-WABINYONYI-P-KAGERI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-BUJJABE-3-125",
+  "code": "EC21-044-BUJJABE-3-125",
+  "station_name": "Kabyuma P/S",
+  "parish": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KISWEERA-MAYINDA-3-126",
+  "code": "EC21-044-KISWEERA-MAYINDA-3-126",
+  "station_name": "Kaleire P/S",
+  "parish": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KANSIIRA-3-127",
+  "code": "EC21-044-KANSIIRA-3-127",
+  "station_name": "Kalinda P.School",
+  "parish": "NAKA-SC-LWABIYATA-P-KANSIIRA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WANZOGI-3-128",
+  "code": "EC21-044-WANZOGI-3-128",
+  "station_name": "Kalungi P. School",
+  "parish": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAMIRAMPANGO-3-129",
+  "code": "EC21-044-KAMIRAMPANGO-3-129",
+  "station_name": "Kamirampango Health Centre",
+  "parish": "NAKA-SC-KALONGO-P-KAMIRAMPANGO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAYISOLO-WARD-3-130",
+  "code": "EC21-044-KAYISOLO-WARD-3-130",
+  "station_name": "Kamutumba Trading Centre",
+  "parish": "NAKA-TC-MAYIRIKITI-P-KAYISOLO-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NORTH-WARD-3-131",
+  "code": "EC21-044-NORTH-WARD-3-131",
+  "station_name": "Kapundo Primary School",
+  "parish": "NAKA-TC-KAZWAMA-P-NORTH-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KATUBBA-3-132",
+  "code": "EC21-044-KATUBBA-3-132",
+  "station_name": "Katuba P. School",
+  "parish": "NAKA-SC-NABISWERA-P-KATUBBA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KISAALIZI-3-133",
+  "code": "EC21-044-KISAALIZI-3-133",
+  "station_name": "Kikaraganya P/S",
+  "parish": "NAKA-SC-LWAMPANGA-P-KISAALIZI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NJERU-3-134",
+  "code": "EC21-044-NJERU-3-134",
+  "station_name": "Kirooro P/S",
+  "parish": "NAKA-SC-NAKITOMA-P-NJERU",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAMAASA-3-135",
+  "code": "EC21-044-NAMAASA-3-135",
+  "station_name": "Kirumuko P/S",
+  "parish": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-EAST-WARD-3-136",
+  "code": "EC21-044-EAST-WARD-3-136",
+  "station_name": "Kisenyi Rpimary School",
+  "parish": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KATUUGO-CENTRAL-WARD-3-137",
+  "code": "EC21-044-KATUUGO-CENTRAL-WARD-3-137",
+  "station_name": "Kyabukonyogo Lc I Hqtrs",
+  "parish": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYANGOGOLO-3-138",
+  "code": "EC21-044-KYANGOGOLO-3-138",
+  "station_name": "Kyadobo Primary School",
+  "parish": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYANKONWA-3-139",
+  "code": "EC21-044-KYANKONWA-3-139",
+  "station_name": "Kyankonwa T/C",
+  "parish": "NAKA-SC-KAKOOGE-P-KYANKONWA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-LWAMPANGA-WARD-3-140",
+  "code": "EC21-044-LWAMPANGA-WARD-3-140",
+  "station_name": "Lwampanga C.O.U",
+  "parish": "NAKA-TC-LWAMPANGA-P-LWAMPANGA-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MBAARI-WARD-3-141",
+  "code": "EC21-044-MBAARI-WARD-3-141",
+  "station_name": "Lwampanga Primary School",
+  "parish": "NAKA-TC-LWAMPANGA-P-MBAARI-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAMUNGOLO-3-142",
+  "code": "EC21-044-NAMUNGOLO-3-142",
+  "station_name": "Mango Tree Meeting Place",
+  "parish": "NAKA-SC-KALUNGI-P-NAMUNGOLO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WAMPITI-3-143",
+  "code": "EC21-044-WAMPITI-3-143",
+  "station_name": "Mbalye R.C. School - Kizongo",
+  "parish": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MUWUNAMI-WARD-3-144",
+  "code": "EC21-044-MUWUNAMI-WARD-3-144",
+  "station_name": "Muwunami C.O.U",
+  "parish": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIWEMBI-3-145",
+  "code": "EC21-044-KIWEMBI-3-145",
+  "station_name": "Nabwiita Market",
+  "parish": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-SIKYE-3-146",
+  "code": "EC21-044-SIKYE-3-146",
+  "station_name": "Nakijjwa Pri. Sch. Compound",
+  "parish": "NAKA-SC-WABINYONYI-P-SIKYE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIGWERI-3-147",
+  "code": "EC21-044-KIGWERI-3-147",
+  "station_name": "Nakitoma C.O.U. P/S",
+  "parish": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MULONZI-3-148",
+  "code": "EC21-044-MULONZI-3-148",
+  "station_name": "Nambaju P/S",
+  "parish": "NAKA-SC-NABISWERA-P-MULONZI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NALUKONGE-3-149",
+  "code": "EC21-044-NALUKONGE-3-149",
+  "station_name": "Rwabiyata P/S",
+  "parish": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYEYINDULA-3-150",
+  "code": "EC21-044-KYEYINDULA-3-150",
+  "station_name": "Rwanjuki P/S",
+  "parish": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAKOOGE-NORTH-WARD-3-151",
+  "code": "EC21-044-KAKOOGE-NORTH-WARD-3-151",
+  "station_name": "St. Jude Roman Catholic Church Compound",
+  "parish": "NAKA-TC-KAKOOGE-P-KAKOOGE-NORTH-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAKASONGOLA-EAST-WAR-3-152",
+  "code": "EC21-044-NAKASONGOLA-EAST-WAR-3-152",
+  "station_name": "Wabinyonyi S/C Office",
+  "parish": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-EAST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KALENGEDDE-3-153",
+  "code": "EC21-044-KALENGEDDE-3-153",
+  "station_name": "Walusi T/C",
+  "parish": "NAKA-SC-NABISWERA-P-KALENGEDDE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAMAASA-4-154",
+  "code": "EC21-044-NAMAASA-4-154",
+  "station_name": "Butiiti Primary School",
+  "parish": "NAKA-SC-NABISWERA-P-NAMAASA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYAMBOGO-4-155",
+  "code": "EC21-044-KYAMBOGO-4-155",
+  "station_name": "Buvuma P/S",
+  "parish": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-IRIMA-4-156",
+  "code": "EC21-044-IRIMA-4-156",
+  "station_name": "Junda Junior School",
+  "parish": "NAKA-SC-KALUNGI-P-IRIMA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MULONZI-4-157",
+  "code": "EC21-044-MULONZI-4-157",
+  "station_name": "Kabaala Tree Shade",
+  "parish": "NAKA-SC-NABISWERA-P-MULONZI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYANKONWA-4-158",
+  "code": "EC21-044-KYANKONWA-4-158",
+  "station_name": "Kabakazi P.S.",
+  "parish": "NAKA-SC-KAKOOGE-P-KYANKONWA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-MUWUNAMI-WARD-4-159",
+  "code": "EC21-044-MUWUNAMI-WARD-4-159",
+  "station_name": "Kabira C.O.U",
+  "parish": "NAKA-TC-LWAMPANGA-P-MUWUNAMI-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WANZOGI-4-160",
+  "code": "EC21-044-WANZOGI-4-160",
+  "station_name": "Kanyonyi Chance P. Sch.",
+  "parish": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-EAST-WARD-4-161",
+  "code": "EC21-044-EAST-WARD-4-161",
+  "station_name": "Kasozi Tc",
+  "parish": "NAKA-TC-KAZWAMA-P-EAST-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WAJJALA-4-162",
+  "code": "EC21-044-WAJJALA-4-162",
+  "station_name": "Kiguli Army Primary School",
+  "parish": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYEYINDULA-4-163",
+  "code": "EC21-044-KYEYINDULA-4-163",
+  "station_name": "Kitwe S.D.A Church",
+  "parish": "NAKA-SC-KAKOOGE-P-KYEYINDULA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIWEMBI-4-164",
+  "code": "EC21-044-KIWEMBI-4-164",
+  "station_name": "Kiwembi Playground",
+  "parish": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYANGOGOLO-4-165",
+  "code": "EC21-044-KYANGOGOLO-4-165",
+  "station_name": "Kyangogolo Primary School",
+  "parish": "NAKA-SC-NABISWERA-P-KYANGOGOLO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NJERU-4-166",
+  "code": "EC21-044-NJERU-4-166",
+  "station_name": "Malombwe P. School",
+  "parish": "NAKA-SC-NAKITOMA-P-NJERU",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WAMPITI-4-167",
+  "code": "EC21-044-WAMPITI-4-167",
+  "station_name": "Mbalye R.C. School - Wantabya",
+  "parish": "NAKA-SC-WABINYONYI-P-WAMPITI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KAGERI-4-168",
+  "code": "EC21-044-KAGERI-4-168",
+  "station_name": "Mwolwe P/S",
+  "parish": "NAKA-SC-WABINYONYI-P-KAGERI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAKASONGOLA-CENTRAL--4-169",
+  "code": "EC21-044-NAKASONGOLA-CENTRAL--4-169",
+  "station_name": "Nakasongola Comm. Centre [N-Z]",
+  "parish": "NAKA-TC-NAKASONGOLA-P-NAKASONGOLA-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KISWEERA-MAYINDA-4-170",
+  "code": "EC21-044-KISWEERA-MAYINDA-4-170",
+  "station_name": "Nakinyama P/S",
+  "parish": "NAKA-SC-KALONGO-P-KISWEERA-MAYINDA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIGWERI-4-171",
+  "code": "EC21-044-KIGWERI-4-171",
+  "station_name": "Nakitoma Secondary",
+  "parish": "NAKA-SC-NAKITOMA-P-KIGWERI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-BUJJABE-4-172",
+  "code": "EC21-044-BUJJABE-4-172",
+  "station_name": "Nakitoma Trading Centre",
+  "parish": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NAMUNGOLO-4-173",
+  "code": "EC21-044-NAMUNGOLO-4-173",
+  "station_name": "Namungolo Playground",
+  "parish": "NAKA-SC-KALUNGI-P-NAMUNGOLO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KATUUGO-CENTRAL-WARD-4-174",
+  "code": "EC21-044-KATUUGO-CENTRAL-WARD-4-174",
+  "station_name": "Nfa Tree Shade",
+  "parish": "NAKA-TC-KATUUGO-P-KATUUGO-CENTRAL-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NALUKONGE-4-175",
+  "code": "EC21-044-NALUKONGE-4-175",
+  "station_name": "Tumba F/L",
+  "parish": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WAJJALA-40-176",
+  "code": "EC21-044-WAJJALA-40-176",
+  "station_name": "Airfield (A)",
+  "parish": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WAJJALA-41-177",
+  "code": "EC21-044-WAJJALA-41-177",
+  "station_name": "Airfield (B-L)",
+  "parish": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WAJJALA-42-178",
+  "code": "EC21-044-WAJJALA-42-178",
+  "station_name": "Airfield (M-N)",
+  "parish": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WAJJALA-43-179",
+  "code": "EC21-044-WAJJALA-43-179",
+  "station_name": "Airfield (O-Z)",
+  "parish": "NAKA-SC-LWAMPANGA-P-WAJJALA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-BUJJABE-5-180",
+  "code": "EC21-044-BUJJABE-5-180",
+  "station_name": "Bujjabe Pri. Sch.",
+  "parish": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-ZENGEBE-WARD-5-181",
+  "code": "EC21-044-ZENGEBE-WARD-5-181",
+  "station_name": "Ferry Parking Yard",
+  "parish": "NAKA-TC-LWAMPANGA-P-ZENGEBE-WARD",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIWEMBI-5-182",
+  "code": "EC21-044-KIWEMBI-5-182",
+  "station_name": "Kamabbala-Karora Church",
+  "parish": "NAKA-SC-LWAMPANGA-P-KIWEMBI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NALUKONGE-5-183",
+  "code": "EC21-044-NALUKONGE-5-183",
+  "station_name": "Kamuli F/L",
+  "parish": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WANZOGI-5-184",
+  "code": "EC21-044-WANZOGI-5-184",
+  "station_name": "Kawondwe Pri. Sch.",
+  "parish": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIKOIRO-5-185",
+  "code": "EC21-044-KIKOIRO-5-185",
+  "station_name": "Kikoiro Centre",
+  "parish": "NAKA-SC-LWAMPANGA-P-KIKOIRO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYAMBOGO-5-186",
+  "code": "EC21-044-KYAMBOGO-5-186",
+  "station_name": "Kyanika Pri. School",
+  "parish": "NAKA-SC-KAKOOGE-P-KYAMBOGO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KYABUTAIKA-5-187",
+  "code": "EC21-044-KYABUTAIKA-5-187",
+  "station_name": "Wakasimba Pentecostal Church",
+  "parish": "NAKA-SC-KAKOOGE-P-KYABUTAIKA",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-BUJJABE-6-188",
+  "code": "EC21-044-BUJJABE-6-188",
+  "station_name": "Kafu Primary School (Kyani-Kafu)",
+  "parish": "NAKA-SC-NAKITOMA-P-BUJJABE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIKOIRO-6-189",
+  "code": "EC21-044-KIKOIRO-6-189",
+  "station_name": "Kibuye F\\L A",
+  "parish": "NAKA-SC-LWAMPANGA-P-KIKOIRO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-NALUKONGE-6-190",
+  "code": "EC21-044-NALUKONGE-6-190",
+  "station_name": "Nalulongo Chance School",
+  "parish": "NAKA-SC-LWABIYATA-P-NALUKONGE",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WANZOGI-6-191",
+  "code": "EC21-044-WANZOGI-6-191",
+  "station_name": "Rukooge P/S",
+  "parish": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-KIKOIRO-7-192",
+  "code": "EC21-044-KIKOIRO-7-192",
+  "station_name": "Kibuye F\\L B",
+  "parish": "NAKA-SC-LWAMPANGA-P-KIKOIRO",
+  "status": "Active"
+ },
+ {
+  "doctype": "Polling Station",
+  "name": "EC21-044-WANZOGI-7-193",
+  "code": "EC21-044-WANZOGI-7-193",
+  "station_name": "Ninga P/S",
+  "parish": "NAKA-SC-KALUNGI-P-WANZOGI",
+  "status": "Active"
+ }
+]

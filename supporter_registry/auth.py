@@ -163,13 +163,8 @@ def update_password(
 
 @frappe.whitelist(allow_guest=True, methods=["POST"])
 def reset_password(user: str):
-	from frappe.core.doctype.user.user import reset_password as _reset_password
-
-	if frappe.db.exists("User", {"name": (user or "").strip().lower(), "sr_email_is_placeholder": 1}):
-		frappe.throw(
-			_("Password reset by email is not available for this account."),
-			frappe.PermissionError,
-			title=_("Use your administrator"),
-		)
-
-	return _reset_password(user)
+	frappe.throw(
+		_("Self-service password reset is disabled. Ask a registry administrator to reset your password."),
+		frappe.PermissionError,
+		title=_("Use your administrator"),
+	)

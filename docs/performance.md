@@ -16,7 +16,7 @@ DocType field indexes:
 - `Supporter.captured_at`
 - `Supporter.duplicate_score`
 - `Interaction.occurred_at`
-- `Export Log.timestamp`
+- `Registry Audit Log.timestamp`
 
 Composite indexes:
 
@@ -43,7 +43,6 @@ Composite indexes:
 | Field home | 32.56 ms |
 | Follow-up list | 3.26 ms |
 | Interaction list | 1.94 ms |
-| Excel export, about 5k rows | 412.93 ms |
 
 ## Query plans
 
@@ -59,4 +58,4 @@ No query required an additional code change after measurement. The search patter
 
 ## Cleanup
 
-All synthetic users, areas, supporters, interactions, consent text, export logs, and files were removed after the benchmark. Verified counts returned to zero.
+All synthetic users, areas, supporters, interactions, consent text, audit logs, and files were removed after the benchmark. Verified counts returned to zero.

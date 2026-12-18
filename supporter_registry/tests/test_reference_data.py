@@ -31,6 +31,19 @@ class TestReferenceData(SupporterRegistryTestCase):
 		checksums = get_reference_fixture_checksums()
 		self.assertIn("admin_area_fixture_sha256", checksums)
 		self.assertIn("polling_station_fixture_sha256", checksums)
+		self.assertIn("issue_fixture_sha256", checksums)
+		self.assertIn("consent_text_fixture_sha256", checksums)
+		self.assertTrue(all(checksums.values()))
+
+	def test_fixture_manifest_is_ready(self):
+		manifest = frappe.parse_json(
+			frappe.read_file(frappe.get_app_path("supporter_registry", "reference_data", "manifest.json"))
+		)
+		self.assertEqual(manifest["status"], "ready")
+		self.assertEqual(manifest["counts"]["admin_area_total"], 445)
+		self.assertEqual(manifest["counts"]["polling_station_total"], 193)
+		self.assertEqual(manifest["counts"]["issue_total"], 9)
+		self.assertEqual(manifest["counts"]["consent_text_total"], 1)
 
 	def test_import_is_enabled(self):
 		self.assertTrue(frappe.get_meta("Admin Area").allow_import)
